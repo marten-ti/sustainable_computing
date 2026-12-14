@@ -222,7 +222,7 @@ class Campaign:
                            interval_checkouts=trips, journey_tally=s['completed_journeys'],
                            timer_delta_s=s['end_epoch'] - s['end_epoch_target'])
             if self.arm_control:
-                self.arm_control.check_counts(acknowledgement, post, trips, seconds)
+                self.arm_control.check_counts(acknowledgement, post, trips)
             peak_cpu = max(float(v) for x in raw['node_usage'] for t, v in x['values']
                            if s['start_epoch'] <= float(t) < s['end_epoch_target'])
             quality = dict(checkouts=trips, requests=requests, failures=s['failures'],

@@ -357,6 +357,8 @@ class Analysis:
                 geometric_effect=change, effect_lower=effect_range[0], effect_upper=effect_range[1],
                 wall_s=elapsed, wall_s_per_100=100 * elapsed if elapsed is not None else None,
                 wall_covered=sum(r['full_decision_s'] is not None for r in incurred),
+                full_decision_wall_s_sum=sum(r['full_decision_s'] for r in incurred if r['full_decision_s'] is not None),
+                full_decision_package_j_sum=sum(costs) if costs else None,
                 package_j=cost, package_j_per_100=100 * cost if cost is not None else None,
                 energy_covered=len(costs), cost_p10=min_cost, cost_p90=max_cost,
                 ref_j_per_checkout=mean([r['ref_j_per_checkout'] for r in valid]),
@@ -663,12 +665,19 @@ class Analysis:
             metrics = self.selection['metrics']
             picked = self.selection['policies']
             winners = self.selection['winners']
+            methods = {'wall_s': 'lowest elapsed cost', 'cv': 'lowest package J/checkout CV',
+                       'efficiency': 'lowest elapsed cost × CV²'}
+            reasons = [methods[key] for key, t in winners.items() if t == 300]
+            if reasons:
+                reason_300 = 'The five-minute duration entered the policy set with ' + ', '.join(reasons) + '.'
+            elif any(t == 300 for t, _ in picked):
+                reason_300 = 'The five-minute duration filled the remaining vacancy as the second-ranked efficiency duration.'
+            else:
+                reason_300 = 'The five-minute duration won none of the ranking criteria and did not fill a vacancy.'
             lines += [f"The three ranked winners were {winners['wall_s']} s for elapsed cost, {winners['cv']} s for "
                       f"stability and {winners['efficiency']} s for elapsed cost × CV². The final policies were "
                       + ', '.join(f'{t} s × {k} per arm' for t, k in picked) + '.', '',
-                      ('Five minutes entered independent validation through the frozen ranking and vacancy rules.'
-                       if any(t == 300 for t, _ in picked) else
-                       'Five minutes fell outside the final policy set under the ranking and vacancy rules.'), '',
+                      reason_300, '',
                       table(['Duration s', 'Wall s', 'CV', 'Wall × CV²'],
                             [(t, fmt(metrics[str(t)]['wall_s']), pct(metrics[str(t)]['cv'], 3),
                               fmt(metrics[str(t)]['efficiency'], 6)) for t in DURATIONS]), '']
@@ -781,6 +790,9 @@ class Analysis:
                   '- Mutation-based exploration of test workloads for finding energy regressions. [Danglot, Falleri and Rouvoy, 2021](https://arxiv.org/abs/2108.05691)',
                   '- Injected energy mutations in Android testing. [μDroid](https://seal.ics.uci.edu/projects/mudroid/)',
                   '- Exact interval construction for proportions. [NIST Dataplot](https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/exacbici.htm)', '']
+        notes = self.data / 'operator-decisions.md'
+        if notes.exists():
+            lines += [notes.read_text().rstrip(), '']
         departures = [r for r in self.events if r['event'] in ('departure', 'infrastructure_diagnosis', 'fallback')]
         if departures:
             lines += ['## Departures and diagnostic actions', '']

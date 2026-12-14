@@ -110,14 +110,13 @@ class ArmControl:
     def verify(self, ack):
         return self.snapshot(ack, time.time_ns())
 
-    def check_counts(self, before, after, checkouts, duration):
+    def check_counts(self, before, after, checkouts):
         calls = after['calls'] - before['calls']
         ops = after['ops'] - before['ops']
         if (before['pid'] != after['pid'] or calls < checkouts or ops != calls * before['k']
                 or after['digest'] == before['digest']):
             raise RuntimeError(f'Work count validation failed: {calls=} {ops=} {checkouts=}')
-        if before['k']:
-            self.activate(0, 60)
+        self.activate(0, 60)
 
 
 def install(run):
