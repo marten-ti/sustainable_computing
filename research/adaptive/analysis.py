@@ -734,6 +734,25 @@ class Analysis:
                             [(r['comparison'], r['policy_left'], r['policy_right'], r['n'],
                               f"{pct(r['alert_rate_difference'])} ({pct(r['alert_rate_lower'])} to {pct(r['alert_rate_upper'])})")
                              for r in self.pair_differences]), '']
+        if measured:
+            test = self.rows['test']
+            arms = defaultdict(list)
+            for row in self.plans['test']:
+                key = row['id']
+                if row['comparison'] == 'AB' and test.get(key, {}).get('status') == 'ok':
+                    arm_row = self.quality[key]
+                    arms[(int(row['seconds']), int(row['pairs']), row['arm'])].append(arm_row)
+            lines += [table(['Policy', 'A/B arm', 'Runs', 'Package W', 'Checkout/s', 'HTTP p95 ms',
+                             'Generator CPU s/run', 'Failures'],
+                            [(f'{d} s × {k}', arm, len(group),
+                              fmt(mean([r['package_w'] for r in group])),
+                              fmt(mean([r['checkout_per_s'] for r in group])),
+                              fmt(mean([r['p95_latency_ms'] for r in group])),
+                              fmt(mean([r['generator_cpu_s'] for r in group])),
+                              sum(r['failures'] for r in group))
+                             for (d, k, arm), group in sorted(arms.items())]), '',
+                      'These run-level descriptive means show whether a change in energy per checkout coincided '
+                      'with a change in power or throughput.', '']
         lines += ['A two-sided exact 95% interval from 0/24 false alarms still reaches about 14.2% under independent '
                   'decisions. Serial dependence can further limit the information. Treat all observed point targets '
                   'as screening decisions and use a separate validation campaign.', '',
