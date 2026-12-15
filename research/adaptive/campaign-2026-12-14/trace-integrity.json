@@ -1,0 +1,24 @@
+{
+  "requested_start_epoch": 1797282120,
+  "requested_end_epoch": 1797310350.2846367,
+  "first_epoch": 1797282106.422,
+  "last_epoch": 1797310356.422,
+  "interval_package_j": 1152669.4167715998,
+  "native_samples": 5650,
+  "unmatched_native_timestamps": 0,
+  "broken_segments": [],
+  "metric_labels": [
+    {
+      "container": "kepler",
+      "endpoint": "http",
+      "instance": "10.1.119.67:28282",
+      "job": "kepler",
+      "namespace": "kepler",
+      "node_name": "debian-1305-trixie-amd64-base",
+      "path": "/host/sys/class/powercap/intel-rapl:0",
+      "pod": "kepler-ntr4r",
+      "service": "kepler",
+      "zone": "package"
+    }
+  ]
+}

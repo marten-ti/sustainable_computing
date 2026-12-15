@@ -1,0 +1,15 @@
+NEXT                                 LEFT LAST                                  PASSED UNIT                         ACTIVATES
+Mon 2026-12-14 22:26:39 CET      4min 27s Mon 2026-12-14 14:13:53 CET           8h ago apt-daily.timer              apt-daily.service
+Tue 2026-12-15 00:00:00 CET      1h 37min Mon 2026-12-14 00:00:03 CET          22h ago dpkg-db-backup.timer         dpkg-db-backup.service
+Tue 2026-12-15 00:00:57 CET      1h 38min Mon 2026-12-14 00:34:34 CET          21h ago logrotate.timer              logrotate.service
+Tue 2026-12-15 02:49:27 CET      4h 27min Mon 2026-12-14 16:12:54 CET           6h ago mdmonitor-oneshot.timer      mdmonitor-oneshot.service
+Tue 2026-12-15 06:49:28 CET            8h Mon 2026-12-14 06:48:33 CET          15h ago apt-daily-upgrade.timer      apt-daily-upgrade.service
+Tue 2026-12-15 11:41:51 CET           13h Mon 2026-12-14 08:31:08 CET          13h ago man-db.timer                 man-db.service
+Tue 2026-12-15 15:45:55 CET           17h Mon 2026-12-14 15:45:55 CET           6h ago systemd-tmpfiles-clean.timer systemd-tmpfiles-clean.service
+Sun 2026-12-20 03:10:17 CET        5 days Sun 2026-12-13 03:10:52 CET    1 day 19h ago xfs_scrub_all.timer          xfs_scrub_all.service
+Sun 2026-12-20 03:10:34 CET        5 days Sun 2026-12-13 03:10:20 CET    1 day 19h ago e2scrub_all.timer            e2scrub_all.service
+Mon 2026-12-21 00:55:35 CET        6 days Mon 2026-12-14 00:44:40 CET          21h ago fstrim.timer                 fstrim.service
+Wed 2027-01-06 10:31:04 CET 3 weeks 1 day Sun 2026-12-06 05:20:18 CET 1 week 1 day ago mdcheck_start.timer          mdcheck_start.service
+-                                       - Sun 2026-12-06 09:06:36 CET 1 week 1 day ago mdcheck_continue.timer       mdcheck_continue.service
+
+12 timers listed.

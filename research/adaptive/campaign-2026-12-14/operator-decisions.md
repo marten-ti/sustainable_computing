@@ -1,0 +1,9 @@
+## Execution notes
+
+- The two copies of the protocol matched, and the 80 supplied baseline rows matched the helper under the supplied seed. The study clock starts conservatively at the opening UTC minute, 21:02 on 14 December. The detached job watchdog uses the corresponding monotonic deadline.
+- The first baseline launcher passed a composite time string to GNU timeout, which rejected it before any benchmark ran. The replacement relies on the registered process group and monotonic deadline. The original smoke outputs were retained and smoke did not need to be rerun.
+- An older local checkout held the November collection. The isolated worktree uses the commit that matched GitHub main, while a separate collector directory retains the new run data. The baseline controller was launched before the adaptive wrapper was extended. baseline_controller.py records the initial implementation for reproduction.
+- The baseline launcher reused the installed Python and Locust environment from the pilot. Figure generation, Go compilation and statistical analysis are outside active measurement windows. Current application and monitoring configuration remained in place for Experiment 0.
+- The positive-control design uses a read-only mount in the existing checkout image, with a second local directory solely for acknowledgement and invocation counters. The armed checkout process has no network control endpoint. The original template and image digest are checked on restoration.
+- Package costs use Prometheus-native samples, with measured-window and full-run or full-decision intervals kept separate. The cost model uses per-change decisions with one recheck per alert. No release cadence or batched nightly savings were assumed.
+- Git commits use the local task identity Codex <codex@localhost>. The stored CRLF in the originally supplied plan remains byte-for-byte unchanged.

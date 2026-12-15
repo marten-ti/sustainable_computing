@@ -1,0 +1,38 @@
+NAME                                    READY   UP-TO-DATE   AVAILABLE   AGE   CONTAINERS   IMAGES                                                                                       SELECTOR
+deployment.apps/adservice               1/1     1            1           26d   server       us-central1-docker.pkg.dev/google-samples/microservices-demo/adservice:v0.10.4               app=adservice
+deployment.apps/cartservice             1/1     1            1           26d   server       us-central1-docker.pkg.dev/google-samples/microservices-demo/cartservice:v0.10.4             app=cartservice
+deployment.apps/checkoutservice         1/1     1            1           26d   server       us-central1-docker.pkg.dev/google-samples/microservices-demo/checkoutservice:v0.10.4         app=checkoutservice
+deployment.apps/currencyservice         1/1     1            1           26d   server       us-central1-docker.pkg.dev/google-samples/microservices-demo/currencyservice:v0.10.4         app=currencyservice
+deployment.apps/emailservice            1/1     1            1           26d   server       us-central1-docker.pkg.dev/google-samples/microservices-demo/emailservice:v0.10.4            app=emailservice
+deployment.apps/frontend                1/1     1            1           26d   server       us-central1-docker.pkg.dev/google-samples/microservices-demo/frontend:v0.10.4                app=frontend
+deployment.apps/paymentservice          1/1     1            1           26d   server       us-central1-docker.pkg.dev/google-samples/microservices-demo/paymentservice:v0.10.4          app=paymentservice
+deployment.apps/productcatalogservice   1/1     1            1           26d   server       us-central1-docker.pkg.dev/google-samples/microservices-demo/productcatalogservice:v0.10.4   app=productcatalogservice
+deployment.apps/recommendationservice   1/1     1            1           26d   server       us-central1-docker.pkg.dev/google-samples/microservices-demo/recommendationservice:v0.10.4   app=recommendationservice
+deployment.apps/redis-cart              1/1     1            1           26d   redis        redis:7.4.2-alpine                                                                           app=redis-cart
+deployment.apps/shippingservice         1/1     1            1           26d   server       us-central1-docker.pkg.dev/google-samples/microservices-demo/shippingservice:v0.10.4         app=shippingservice
+
+NAME                                         READY   STATUS    RESTARTS        AGE   IP            NODE                            NOMINATED NODE   READINESS GATES
+pod/adservice-7c58d4945c-vkgnj               1/1     Running   0               26d   10.1.119.83   debian-1305-trixie-amd64-base   <none>           <none>
+pod/cartservice-987688946-4k577              1/1     Running   0               26d   10.1.119.84   debian-1305-trixie-amd64-base   <none>           <none>
+pod/checkoutservice-745d4c484c-jktnn         1/1     Running   0               26d   10.1.119.82   debian-1305-trixie-amd64-base   <none>           <none>
+pod/currencyservice-7bbd4b79d9-qg8dz         1/1     Running   6 (3d11h ago)   26d   10.1.119.85   debian-1305-trixie-amd64-base   <none>           <none>
+pod/emailservice-9fd879dc9-4gm8p             1/1     Running   0               26d   10.1.119.86   debian-1305-trixie-amd64-base   <none>           <none>
+pod/frontend-7587bd6676-f7zcs                1/1     Running   0               26d   10.1.119.87   debian-1305-trixie-amd64-base   <none>           <none>
+pod/paymentservice-674685857f-fx6hj          1/1     Running   6 (3d11h ago)   26d   10.1.119.88   debian-1305-trixie-amd64-base   <none>           <none>
+pod/productcatalogservice-c7bdb7f55-h8x2m    1/1     Running   0               26d   10.1.119.89   debian-1305-trixie-amd64-base   <none>           <none>
+pod/recommendationservice-68845b76d7-wms7x   1/1     Running   0               26d   10.1.119.90   debian-1305-trixie-amd64-base   <none>           <none>
+pod/redis-cart-7884dff47d-cgzbj              1/1     Running   0               26d   10.1.119.91   debian-1305-trixie-amd64-base   <none>           <none>
+pod/shippingservice-c86ff979f-gtljn          1/1     Running   0               26d   10.1.119.92   debian-1305-trixie-amd64-base   <none>           <none>
+
+NAME                            TYPE        CLUSTER-IP       EXTERNAL-IP   PORT(S)     AGE   SELECTOR
+service/adservice               ClusterIP   10.152.183.146   <none>        9555/TCP    26d   app=adservice
+service/cartservice             ClusterIP   10.152.183.42    <none>        7070/TCP    26d   app=cartservice
+service/checkoutservice         ClusterIP   10.152.183.121   <none>        5050/TCP    26d   app=checkoutservice
+service/currencyservice         ClusterIP   10.152.183.65    <none>        7000/TCP    26d   app=currencyservice
+service/emailservice            ClusterIP   10.152.183.40    <none>        5000/TCP    26d   app=emailservice
+service/frontend                ClusterIP   10.152.183.142   <none>        80/TCP      26d   app=frontend
+service/paymentservice          ClusterIP   10.152.183.44    <none>        50051/TCP   26d   app=paymentservice
+service/productcatalogservice   ClusterIP   10.152.183.47    <none>        3550/TCP    26d   app=productcatalogservice
+service/recommendationservice   ClusterIP   10.152.183.219   <none>        8080/TCP    26d   app=recommendationservice
+service/redis-cart              ClusterIP   10.152.183.205   <none>        6379/TCP    26d   app=redis-cart
+service/shippingservice         ClusterIP   10.152.183.147   <none>        50051/TCP   26d   app=shippingservice

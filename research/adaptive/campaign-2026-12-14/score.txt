@@ -1,0 +1,6 @@
+('15', '1', 'AA'): 1/8 alerts, exact 95% CI [0.3%, 52.7%], geometric change +0.066%
+('15', '1', 'AB'): 6/8 alerts, exact 95% CI [34.9%, 96.8%], geometric change +2.007%
+('15', '2', 'AA'): 1/8 alerts, exact 95% CI [0.3%, 52.7%], geometric change +0.152%
+('15', '2', 'AB'): 8/8 alerts, exact 95% CI [63.1%, 100.0%], geometric change +1.818%
+('300', '1', 'AA'): 0/8 alerts, exact 95% CI [0.0%, 36.9%], geometric change +0.249%
+('300', '1', 'AB'): 8/8 alerts, exact 95% CI [63.1%, 100.0%], geometric change +1.613%

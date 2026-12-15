@@ -1,0 +1,6 @@
+{"event": "start", "id": "smoke-u1", "duration": 15, "users": 1, "epoch": 1797282267.382252}
+{"event": "complete", "id": "smoke-u1", "requests": 2156, "failures": 0, "rps": 143.73333333333332, "package_j": 432.4034967329353, "package_w": 28.82689978219569}
+{"event": "start", "id": "smoke-u3", "duration": 20, "users": 3, "epoch": 1797282308.8517578}
+{"event": "complete", "id": "smoke-u3", "requests": 6266, "failures": 0, "rps": 313.3, "package_j": 844.9446766488254, "package_w": 42.24723383244127}
+{"event": "start", "id": "smoke-u5", "duration": 30, "users": 5, "epoch": 1797282355.3752663}
+{"event": "complete", "id": "smoke-u5", "requests": 11166, "failures": 0, "rps": 372.2, "package_j": 1253.5984337963164, "package_w": 41.786614459877214}

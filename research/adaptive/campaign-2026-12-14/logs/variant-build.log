@@ -1,0 +1,60 @@
+go version go1.23.4 linux/amd64
+all modules verified
+goos: linux
+goarch: amd64
+pkg: github.com/GoogleCloudPlatform/microservices-demo/src/checkoutservice
+cpu: Intel(R) Core(TM) i7-6700 CPU @ 3.40GHz
+BenchmarkFixedSHA256-8   	   35643	     10016 ns/op
+BenchmarkFixedSHA256-8   	   37171	      9813 ns/op
+BenchmarkFixedSHA256-8   	   35690	     10125 ns/op
+PASS
+ok  	github.com/GoogleCloudPlatform/microservices-demo/src/checkoutservice	1.396s
+/root/Documents/Codex/2026-12-14/files-mentioned-by-the-user-adaptive/work/adaptive-20261214T210200Z/variant/binary-control/checkoutservice: go1.23.4
+	path	github.com/GoogleCloudPlatform/microservices-demo/src/checkoutservice
+	mod	github.com/GoogleCloudPlatform/microservices-demo/src/checkoutservice	(devel)	
+	dep	cloud.google.com/go	v0.116.0	h1:B3fRrSDkLRt5qSHWe40ERJvhvnQwdZiHu0bJOpldweE=
+	dep	cloud.google.com/go/auth	v0.11.0	h1:Ic5SZz2lsvbYcWT5dfjNWgw6tTlGi2Wc8hyQSC9BstA=
+	dep	cloud.google.com/go/auth/oauth2adapt	v0.2.6	h1:V6a6XDu2lTwPZWOawrAa9HUK+DB2zfJyTuciBG5hFkU=
+	dep	cloud.google.com/go/compute/metadata	v0.6.0	h1:A6hENjEsCDtC1k8byVsgwvVcioamEHvZ4j01OwKxG9I=
+	dep	cloud.google.com/go/profiler	v0.4.2	h1:KojCmZ+bEPIQrd7bo2UFvZ2xUPLHl55KzHl7iaR4V2I=
+	dep	github.com/cenkalti/backoff/v4	v4.3.0	h1:MyRJ/UdXutAwSAT+s3wNd7MfTIcy71VQueUuFK343L8=
+	dep	github.com/go-logr/logr	v1.4.2	h1:6pFjapn8bFcIbiKo3XT4j/BhANplGihG6tvd+8rYgrY=
+	dep	github.com/go-logr/stdr	v1.2.2	h1:hSWxHoqTgW2S2qGc0LTAI563KZ5YKYRhT3MFKZMbjag=
+	dep	github.com/golang/groupcache	v0.0.0-20210331224755-41bb18bfe9da	h1:oI5xCqsCo564l8iNU+DwB5epxmsaqB+rhGL0m5jtYqE=
+	dep	github.com/google/pprof	v0.0.0-20240903155634-a8630aee4ab9	h1:q5g0N9eal4bmJwXHC5z0QCKs8qhS35hFfq0BAYsIwZI=
+	dep	github.com/google/s2a-go	v0.1.8	h1:zZDs9gcbt9ZPLV0ndSyQk6Kacx2g/X+SKYovpnz3SMM=
+	dep	github.com/google/uuid	v1.6.0	h1:NIvaJDMOsjHA8n1jAhLSgzrAzy1Hgr+hNrb57e+94F0=
+	dep	github.com/googleapis/enterprise-certificate-proxy	v0.3.4	h1:XYIDZApgAnrN1c855gTgghdIA6Stxb52D5RnLI1SLyw=
+	dep	github.com/googleapis/gax-go/v2	v2.14.0	h1:f+jMrjBPl+DL9nI4IQzLUxMq7XrAqFYB7hBPqMNIe8o=
+	dep	github.com/grpc-ecosystem/grpc-gateway/v2	v2.26.1	h1:e9Rjr40Z98/clHv5Yg79Is0NtosR5LXRvdr7o/6NwbA=
+	dep	github.com/pkg/errors	v0.9.1	h1:FEBLx1zS214owpjy7qsBeixbURkuhQAwrK5UwLGTwt4=
+	dep	github.com/sirupsen/logrus	v1.9.3	h1:dueUQJ1C2q9oE3F7wvmSGAaVtTmUizReu6fjN8uqzbQ=
+	dep	go.opencensus.io	v0.24.0	h1:y73uSU6J157QMP2kn2r30vwW1A2W2WFwSCGnAVxeaD0=
+	dep	go.opentelemetry.io/auto/sdk	v1.1.0	h1:cH53jehLUN6UFLY71z+NDOiNJqDdPRaXzTel0sJySYA=
+	dep	go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc	v0.60.0	h1:x7wzEgXfnzJcHDwStJT+mxOz4etr2EcexjqhBvmoakw=
+	dep	go.opentelemetry.io/otel	v1.35.0	h1:xKWKPxrxB6OtMCbmMY021CqC45J+3Onta9MqjhnusiQ=
+	dep	go.opentelemetry.io/otel/exporters/otlp/otlptrace	v1.35.0	h1:1fTNlAIJZGWLP5FVu0fikVry1IsiUnXjf7QFvoNN3Xw=
+	dep	go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc	v1.35.0	h1:m639+BofXTvcY1q8CGs4ItwQarYtJPOWmVobfM1HpVI=
+	dep	go.opentelemetry.io/otel/metric	v1.35.0	h1:0znxYu2SNyuMSQT4Y9WDWej0VpcsxkuklLa4/siN90M=
+	dep	go.opentelemetry.io/otel/sdk	v1.35.0	h1:iPctf8iprVySXSKJffSS79eOjl9pvxV9ZqOWT0QejKY=
+	dep	go.opentelemetry.io/otel/trace	v1.35.0	h1:dPpEfJu1sDIqruz7BHFG3c7528f6ddfSWfFDVt/xgMs=
+	dep	go.opentelemetry.io/proto/otlp	v1.5.0	h1:xJvq7gMzB31/d406fB8U5CBdyQGw4P399D1aQWU/3i4=
+	dep	golang.org/x/crypto	v0.36.0	h1:AnAEvhDddvBdpY+uR+MyHmuZzzNqXSe/GvuDeob5L34=
+	dep	golang.org/x/net	v0.38.0	h1:vRMAPTMaeGqVhG5QyLJHqNDwecKTomGeqbnfZyKlBI8=
+	dep	golang.org/x/oauth2	v0.27.0	h1:da9Vo7/tDv5RH/7nZDz1eMGS/q1Vv1N/7FCrBhI9I3M=
+	dep	golang.org/x/sync	v0.12.0	h1:MHc5BpPuC30uJk597Ri8TV3CNZcTLu6B6z4lJy+g6Jw=
+	dep	golang.org/x/sys	v0.31.0	h1:ioabZlmFYtWhL+TRYpcnNlLwhyxaM9kWTDEmfnprqik=
+	dep	golang.org/x/text	v0.23.0	h1:D71I7dUrlY+VX0gQShAThNGHFxZ13dGLBHQLVl1mJlY=
+	dep	golang.org/x/time	v0.8.0	h1:9i3RxcPv3PZnitoVGMPDKZSq1xW1gK1Xy3ArNOGZfEg=
+	dep	google.golang.org/api	v0.210.0	h1:HMNffZ57OoZCRYSbdWVRoqOa8V8NIHLL0CzdBPLztWk=
+	dep	google.golang.org/genproto	v0.0.0-20241118233622-e639e219e697	h1:ToEetK57OidYuqD4Q5w+vfEnPvPpuTwedCNVohYJfNk=
+	dep	google.golang.org/genproto/googleapis/api	v0.0.0-20250218202821-56aae31c358a	h1:nwKuGPlUAt+aR+pcrkfFRrTU1BVrSmYyYMxYbUIVHr0=
+	dep	google.golang.org/genproto/googleapis/rpc	v0.0.0-20250218202821-56aae31c358a	h1:51aaUVRocpvUOSQKM6Q7VuoaktNIaMCLuhZB6DKksq4=
+	dep	google.golang.org/grpc	v1.71.0	h1:kF77BGdPTQ4/JZWMlb9VpJ5pa25aqvVqogsxNHHdeBg=
+	dep	google.golang.org/protobuf	v1.36.6	h1:z1NpPI8ku2WgiWnf+t9wTPsn6eP1L7ksHUlkfLvd9xY=
+	build	-buildmode=exe
+	build	-compiler=gc
+	build	CGO_ENABLED=0
+	build	GOARCH=amd64
+	build	GOOS=linux
+	build	GOAMD64=v1

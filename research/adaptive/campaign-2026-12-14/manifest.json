@@ -1,0 +1,524 @@
+{
+  "source_revision": "578ca64c840b79e410fa6796fcf860d955bf5dc2",
+  "source_checkout": "/root/.codex/worktrees/adaptive-2026-12-14/sustainable_computing",
+  "study_path": "/root/Documents/Codex/2026-12-14/files-mentioned-by-the-user-adaptive/work/adaptive-20261214T210200Z",
+  "raw_measurement_path": "/root/Documents/Codex/2026-12-14/files-mentioned-by-the-user-adaptive/work/adaptive-20261214T210200Z/collector/results",
+  "clock": {
+    "start_epoch": 1797282120,
+    "deadline_epoch": 1797325320,
+    "deadline_monotonic": 2485939.924639702,
+    "recorded_epoch": 1797282265.5551758,
+    "recorded_monotonic": 2442885.479821729,
+    "boot_id": "d01139df-bbae-4654-9117-94525adf40dd"
+  },
+  "completion_epoch": 1797310374.8658476,
+  "status": {
+    "adaptive_exit_code": 1,
+    "analysis_exit_code": 0,
+    "restoration_verified": true
+  },
+  "capture_started": {
+    "observed_epoch": 1797283353.559763,
+    "host": "Debian-1305-trixie-amd64-base",
+    "kernel": "6.12.94+deb13-amd64",
+    "machine": "x86_64",
+    "cpu_model": "Intel(R) Core(TM) i7-6700 CPU @ 3.40GHz",
+    "logical_cpus": 8,
+    "python": "3.13.5 (main, Aug 10 2026, 12:06:59) [GCC 14.2.0]",
+    "python_path": "/root/Documents/Codex/2026-11-18/files-pasted-by-the-user-codex/work/locust-venv/bin/python",
+    "locust_path": "/root/Documents/Codex/2026-11-18/files-pasted-by-the-user-codex/work/locust-venv/bin/locust",
+    "packages": [
+      "ConfigArgParse==1.10.1",
+      "Faker==40.11.0",
+      "Flask-Login==0.6.3",
+      "Flask==3.1.3",
+      "Jinja2==3.1.6",
+      "MarkupSafe==3.0.4",
+      "Pygments==2.21.0",
+      "Werkzeug==3.1.9",
+      "bidict==0.24.1",
+      "blinker==1.9.0",
+      "brotli==1.2.1",
+      "certifi==2026.10.23",
+      "charset-normalizer==3.5.2",
+      "click==8.5.1",
+      "contourpy==1.4.0",
+      "cycler==0.12.1",
+      "flask-cors==6.0.5",
+      "fonttools==4.68.0",
+      "gevent==26.9.0",
+      "geventhttpclient==2.6.2",
+      "greenlet==3.5.6",
+      "h11==0.16.0",
+      "idna==3.20",
+      "iniconfig==2.3.1",
+      "itsdangerous==2.2.0",
+      "kiwisolver==1.5.1",
+      "locust==2.47.0",
+      "lxml==6.1.3",
+      "matplotlib==3.11.2",
+      "msgpack==1.2.4",
+      "numpy==2.5.5",
+      "packaging==26.3",
+      "pandas==3.1.1",
+      "pillow==13.0.0",
+      "pluggy==1.7.0",
+      "psutil==7.2.2",
+      "pyparsing==3.3.3",
+      "pypdf==6.21.4",
+      "pytest==9.2.0",
+      "python-dateutil==4.0.0",
+      "python-engineio==4.15.1",
+      "python-socketio==5.18.1",
+      "pyzmq==27.3.0",
+      "requests==2.34.2",
+      "scipy==1.18.1",
+      "simple-websocket==1.1.0",
+      "tzdata==2026.6",
+      "urllib3==2.8.0",
+      "websocket-client==1.9.2",
+      "wsproto==1.3.2",
+      "zope.event==6.2",
+      "zope.interface==8.7"
+    ],
+    "boot_id": "d01139df-bbae-4654-9117-94525adf40dd",
+    "cpu_governor": "powersave",
+    "package_throttle_count": "0",
+    "core_throttle_count": "0",
+    "disk_free_bytes": 1999031734272,
+    "collector_sha256": {
+      "pipeline.py": "c7280ca2334fb499661544ea8dd9d9802b5582923e6b6e4802f84c8ac22fb5de",
+      "locustfile.py": "d140e0f482cd7bc1beb1964417a0d76cd992eae0cc4a6274d222d939e37e1b14",
+      "research/experiment.py": "154740bc2c2c8a74ce4db3264e27501cdffe3a2ee6263f984b53db864b6469e3",
+      "requirements.lock.txt": "1e862377e65ee78c05fca114102021f645e55fe55ab28b8f06feb15050270e24"
+    }
+  },
+  "capture_ended": {
+    "observed_epoch": 1797310374.8661408,
+    "host": "Debian-1305-trixie-amd64-base",
+    "kernel": "6.12.94+deb13-amd64",
+    "machine": "x86_64",
+    "cpu_model": "Intel(R) Core(TM) i7-6700 CPU @ 3.40GHz",
+    "logical_cpus": 8,
+    "python": "3.13.5 (main, Aug 10 2026, 12:06:59) [GCC 14.2.0]",
+    "python_path": "/root/Documents/Codex/2026-11-18/files-pasted-by-the-user-codex/work/locust-venv/bin/python",
+    "locust_path": "/root/Documents/Codex/2026-11-18/files-pasted-by-the-user-codex/work/locust-venv/bin/locust",
+    "packages": [
+      "ConfigArgParse==1.10.1",
+      "Faker==40.11.0",
+      "Flask-Login==0.6.3",
+      "Flask==3.1.3",
+      "Jinja2==3.1.6",
+      "MarkupSafe==3.0.4",
+      "Pygments==2.21.0",
+      "Werkzeug==3.1.9",
+      "bidict==0.24.1",
+      "blinker==1.9.0",
+      "brotli==1.2.1",
+      "certifi==2026.10.23",
+      "charset-normalizer==3.5.2",
+      "click==8.5.1",
+      "contourpy==1.4.0",
+      "cycler==0.12.1",
+      "flask-cors==6.0.5",
+      "fonttools==4.68.0",
+      "gevent==26.9.0",
+      "geventhttpclient==2.6.2",
+      "greenlet==3.5.6",
+      "h11==0.16.0",
+      "idna==3.20",
+      "iniconfig==2.3.1",
+      "itsdangerous==2.2.0",
+      "kiwisolver==1.5.1",
+      "locust==2.47.0",
+      "lxml==6.1.3",
+      "matplotlib==3.11.2",
+      "msgpack==1.2.4",
+      "numpy==2.5.5",
+      "packaging==26.3",
+      "pandas==3.1.1",
+      "pillow==13.0.0",
+      "pluggy==1.7.0",
+      "psutil==7.2.2",
+      "pyparsing==3.3.3",
+      "pypdf==6.21.4",
+      "pytest==9.2.0",
+      "python-dateutil==4.0.0",
+      "python-engineio==4.15.1",
+      "python-socketio==5.18.1",
+      "pyzmq==27.3.0",
+      "requests==2.34.2",
+      "scipy==1.18.1",
+      "simple-websocket==1.1.0",
+      "tzdata==2026.6",
+      "urllib3==2.8.0",
+      "websocket-client==1.9.2",
+      "wsproto==1.3.2",
+      "zope.event==6.2",
+      "zope.interface==8.7"
+    ],
+    "boot_id": "d01139df-bbae-4654-9117-94525adf40dd",
+    "cpu_governor": "powersave",
+    "package_throttle_count": "0",
+    "core_throttle_count": "0",
+    "disk_free_bytes": 1997135368192,
+    "collector_sha256": {
+      "pipeline.py": "c7280ca2334fb499661544ea8dd9d9802b5582923e6b6e4802f84c8ac22fb5de",
+      "locustfile.py": "d140e0f482cd7bc1beb1964417a0d76cd992eae0cc4a6274d222d939e37e1b14",
+      "research/experiment.py": "154740bc2c2c8a74ce4db3264e27501cdffe3a2ee6263f984b53db864b6469e3",
+      "requirements.lock.txt": "1e862377e65ee78c05fca114102021f645e55fe55ab28b8f06feb15050270e24"
+    }
+  },
+  "original_workload_image_state": {
+    "adservice": {
+      "pod": "adservice-7c58d4945c-vkgnj",
+      "uid": "c61108c7-a2b9-455f-b6c2-6bb02633e059",
+      "node": "debian-1305-trixie-amd64-base",
+      "containers": [
+        {
+          "name": "server",
+          "image": "us-central1-docker.pkg.dev/google-samples/microservices-demo/adservice:v0.10.4",
+          "imageID": "us-central1-docker.pkg.dev/google-samples/microservices-demo/adservice@sha256:5a6092151983bf98a05279ff5a64ae82e18f872a3a14b5eddd35da16434e20b8",
+          "restartCount": 0
+        }
+      ]
+    },
+    "cartservice": {
+      "pod": "cartservice-987688946-4k577",
+      "uid": "00d7e333-79a8-490f-87af-15d4e88d5041",
+      "node": "debian-1305-trixie-amd64-base",
+      "containers": [
+        {
+          "name": "server",
+          "image": "us-central1-docker.pkg.dev/google-samples/microservices-demo/cartservice:v0.10.4",
+          "imageID": "us-central1-docker.pkg.dev/google-samples/microservices-demo/cartservice@sha256:a48c617b36f12d755486b58feb4e04beeadf20216a017c4dbe5002c3bcd345b8",
+          "restartCount": 0
+        }
+      ]
+    },
+    "checkoutservice": {
+      "pod": "checkoutservice-745d4c484c-jktnn",
+      "uid": "6cbbf172-374a-4707-964c-44a999bcfc66",
+      "node": "debian-1305-trixie-amd64-base",
+      "containers": [
+        {
+          "name": "server",
+          "image": "us-central1-docker.pkg.dev/google-samples/microservices-demo/checkoutservice:v0.10.4",
+          "imageID": "us-central1-docker.pkg.dev/google-samples/microservices-demo/checkoutservice@sha256:51774b1e98dc0454ffcf3782f8a092ac5c440cbeaea25e1e0e416c92c7ba7b5b",
+          "restartCount": 0
+        }
+      ]
+    },
+    "currencyservice": {
+      "pod": "currencyservice-7bbd4b79d9-qg8dz",
+      "uid": "95d5438d-001a-46fc-b842-44661809ac20",
+      "node": "debian-1305-trixie-amd64-base",
+      "containers": [
+        {
+          "name": "server",
+          "image": "us-central1-docker.pkg.dev/google-samples/microservices-demo/currencyservice:v0.10.4",
+          "imageID": "us-central1-docker.pkg.dev/google-samples/microservices-demo/currencyservice@sha256:475209eabe92828ec843d24dce59738cfe48def54eadcca807b26c0fd39158db",
+          "restartCount": 6
+        }
+      ]
+    },
+    "emailservice": {
+      "pod": "emailservice-9fd879dc9-4gm8p",
+      "uid": "03df2e10-13fe-4497-87a9-e896defea0c2",
+      "node": "debian-1305-trixie-amd64-base",
+      "containers": [
+        {
+          "name": "server",
+          "image": "us-central1-docker.pkg.dev/google-samples/microservices-demo/emailservice:v0.10.4",
+          "imageID": "us-central1-docker.pkg.dev/google-samples/microservices-demo/emailservice@sha256:17cffb78f3d8383b0ee1ad8875fc0ef87b920a912302995ad127a5585f2160e2",
+          "restartCount": 0
+        }
+      ]
+    },
+    "frontend": {
+      "pod": "frontend-7587bd6676-f7zcs",
+      "uid": "5b675728-3500-407f-b319-c0a4154eb603",
+      "node": "debian-1305-trixie-amd64-base",
+      "containers": [
+        {
+          "name": "server",
+          "image": "us-central1-docker.pkg.dev/google-samples/microservices-demo/frontend:v0.10.4",
+          "imageID": "us-central1-docker.pkg.dev/google-samples/microservices-demo/frontend@sha256:4ed23083391deed59d3dab4a3c72d6c49120f6100f45593b87a537dc094397cd",
+          "restartCount": 0
+        }
+      ]
+    },
+    "paymentservice": {
+      "pod": "paymentservice-674685857f-fx6hj",
+      "uid": "d2522798-3eb1-4d63-bbea-7fc6f8da626d",
+      "node": "debian-1305-trixie-amd64-base",
+      "containers": [
+        {
+          "name": "server",
+          "image": "us-central1-docker.pkg.dev/google-samples/microservices-demo/paymentservice:v0.10.4",
+          "imageID": "us-central1-docker.pkg.dev/google-samples/microservices-demo/paymentservice@sha256:38912ba85fabc875a57cf981a691cfd3dca96c500ffd03b276bbf65ab6e98d08",
+          "restartCount": 6
+        }
+      ]
+    },
+    "productcatalogservice": {
+      "pod": "productcatalogservice-c7bdb7f55-h8x2m",
+      "uid": "7c919d95-9b1c-41be-91b0-7498da60b5be",
+      "node": "debian-1305-trixie-amd64-base",
+      "containers": [
+        {
+          "name": "server",
+          "image": "us-central1-docker.pkg.dev/google-samples/microservices-demo/productcatalogservice:v0.10.4",
+          "imageID": "us-central1-docker.pkg.dev/google-samples/microservices-demo/productcatalogservice@sha256:efa78eeacc26d7de07388c9c3eb90aeb0dfa8324fce33deb157393d5c1f39119",
+          "restartCount": 0
+        }
+      ]
+    },
+    "recommendationservice": {
+      "pod": "recommendationservice-68845b76d7-wms7x",
+      "uid": "865587b7-e966-48ac-a6f6-6387e206d5c2",
+      "node": "debian-1305-trixie-amd64-base",
+      "containers": [
+        {
+          "name": "server",
+          "image": "us-central1-docker.pkg.dev/google-samples/microservices-demo/recommendationservice:v0.10.4",
+          "imageID": "us-central1-docker.pkg.dev/google-samples/microservices-demo/recommendationservice@sha256:3f6cf3f0625b56d05e49741202167d0fcaf6c065ef386f66307e3e1a9dc895b8",
+          "restartCount": 0
+        }
+      ]
+    },
+    "redis-cart": {
+      "pod": "redis-cart-7884dff47d-cgzbj",
+      "uid": "2fd70b63-9610-4d52-b89a-16a000fbed67",
+      "node": "debian-1305-trixie-amd64-base",
+      "containers": [
+        {
+          "name": "redis",
+          "image": "docker.io/library/redis:7.4.2-alpine",
+          "imageID": "docker.io/library/redis@sha256:02419de7eddf55aa5bcf49efb74e88fa8d931b4d77c07eff8a6b2144472b6952",
+          "restartCount": 0
+        }
+      ]
+    },
+    "shippingservice": {
+      "pod": "shippingservice-c86ff979f-gtljn",
+      "uid": "de14033f-d321-4cc5-85b3-13b1837ba01d",
+      "node": "debian-1305-trixie-amd64-base",
+      "containers": [
+        {
+          "name": "server",
+          "image": "us-central1-docker.pkg.dev/google-samples/microservices-demo/shippingservice:v0.10.4",
+          "imageID": "us-central1-docker.pkg.dev/google-samples/microservices-demo/shippingservice@sha256:ec32ef03a874640dbdceb7850327a3f38a7f20b06479be27786ff3fe25569ce2",
+          "restartCount": 0
+        }
+      ]
+    }
+  },
+  "variant": {
+    "go_version": "go1.23.4",
+    "go_archive_sha256": "6924efde5de86fe277676e929dc9917d466efa02fb934197bc2eba35d5680971",
+    "upstream_revision": "5f4ccc7d1c4312c72e97cba777c4f6a586026e59",
+    "upstream_main_sha256": "862b2c7bba24205db7ed81ec8af7fd9abb960245e3df1c56a1b497d34d4b39c0",
+    "binary_sha256": "8bb03f4acc3b4b9995a209f245a90e69dd06c224f8e78eeb16ed9282007e336d"
+  },
+  "deployment_restoration": {
+    "verified_epoch": 1797310342.1066818,
+    "spec_equal": true,
+    "synthetic_checkout_healthy": true,
+    "injected_work_present": false,
+    "pods": {
+      "adservice": {
+        "pod": "adservice-7c58d4945c-vkgnj",
+        "uid": "c61108c7-a2b9-455f-b6c2-6bb02633e059",
+        "node": "debian-1305-trixie-amd64-base",
+        "containers": [
+          {
+            "name": "server",
+            "image": "us-central1-docker.pkg.dev/google-samples/microservices-demo/adservice:v0.10.4",
+            "imageID": "us-central1-docker.pkg.dev/google-samples/microservices-demo/adservice@sha256:5a6092151983bf98a05279ff5a64ae82e18f872a3a14b5eddd35da16434e20b8",
+            "restartCount": 0
+          }
+        ]
+      },
+      "cartservice": {
+        "pod": "cartservice-987688946-4k577",
+        "uid": "00d7e333-79a8-490f-87af-15d4e88d5041",
+        "node": "debian-1305-trixie-amd64-base",
+        "containers": [
+          {
+            "name": "server",
+            "image": "us-central1-docker.pkg.dev/google-samples/microservices-demo/cartservice:v0.10.4",
+            "imageID": "us-central1-docker.pkg.dev/google-samples/microservices-demo/cartservice@sha256:a48c617b36f12d755486b58feb4e04beeadf20216a017c4dbe5002c3bcd345b8",
+            "restartCount": 0
+          }
+        ]
+      },
+      "checkoutservice": {
+        "pod": "checkoutservice-745d4c484c-7prl4",
+        "uid": "5e6fe986-e39c-404d-b88d-577394690b7c",
+        "node": "debian-1305-trixie-amd64-base",
+        "containers": [
+          {
+            "name": "server",
+            "image": "us-central1-docker.pkg.dev/google-samples/microservices-demo/checkoutservice:v0.10.4",
+            "imageID": "us-central1-docker.pkg.dev/google-samples/microservices-demo/checkoutservice@sha256:51774b1e98dc0454ffcf3782f8a092ac5c440cbeaea25e1e0e416c92c7ba7b5b",
+            "restartCount": 0
+          }
+        ]
+      },
+      "currencyservice": {
+        "pod": "currencyservice-7bbd4b79d9-qg8dz",
+        "uid": "95d5438d-001a-46fc-b842-44661809ac20",
+        "node": "debian-1305-trixie-amd64-base",
+        "containers": [
+          {
+            "name": "server",
+            "image": "us-central1-docker.pkg.dev/google-samples/microservices-demo/currencyservice:v0.10.4",
+            "imageID": "us-central1-docker.pkg.dev/google-samples/microservices-demo/currencyservice@sha256:475209eabe92828ec843d24dce59738cfe48def54eadcca807b26c0fd39158db",
+            "restartCount": 7
+          }
+        ]
+      },
+      "emailservice": {
+        "pod": "emailservice-9fd879dc9-4gm8p",
+        "uid": "03df2e10-13fe-4497-87a9-e896defea0c2",
+        "node": "debian-1305-trixie-amd64-base",
+        "containers": [
+          {
+            "name": "server",
+            "image": "us-central1-docker.pkg.dev/google-samples/microservices-demo/emailservice:v0.10.4",
+            "imageID": "us-central1-docker.pkg.dev/google-samples/microservices-demo/emailservice@sha256:17cffb78f3d8383b0ee1ad8875fc0ef87b920a912302995ad127a5585f2160e2",
+            "restartCount": 0
+          }
+        ]
+      },
+      "frontend": {
+        "pod": "frontend-7587bd6676-f7zcs",
+        "uid": "5b675728-3500-407f-b319-c0a4154eb603",
+        "node": "debian-1305-trixie-amd64-base",
+        "containers": [
+          {
+            "name": "server",
+            "image": "us-central1-docker.pkg.dev/google-samples/microservices-demo/frontend:v0.10.4",
+            "imageID": "us-central1-docker.pkg.dev/google-samples/microservices-demo/frontend@sha256:4ed23083391deed59d3dab4a3c72d6c49120f6100f45593b87a537dc094397cd",
+            "restartCount": 0
+          }
+        ]
+      },
+      "paymentservice": {
+        "pod": "paymentservice-674685857f-fx6hj",
+        "uid": "d2522798-3eb1-4d63-bbea-7fc6f8da626d",
+        "node": "debian-1305-trixie-amd64-base",
+        "containers": [
+          {
+            "name": "server",
+            "image": "us-central1-docker.pkg.dev/google-samples/microservices-demo/paymentservice:v0.10.4",
+            "imageID": "us-central1-docker.pkg.dev/google-samples/microservices-demo/paymentservice@sha256:38912ba85fabc875a57cf981a691cfd3dca96c500ffd03b276bbf65ab6e98d08",
+            "restartCount": 7
+          }
+        ]
+      },
+      "productcatalogservice": {
+        "pod": "productcatalogservice-c7bdb7f55-h8x2m",
+        "uid": "7c919d95-9b1c-41be-91b0-7498da60b5be",
+        "node": "debian-1305-trixie-amd64-base",
+        "containers": [
+          {
+            "name": "server",
+            "image": "us-central1-docker.pkg.dev/google-samples/microservices-demo/productcatalogservice:v0.10.4",
+            "imageID": "us-central1-docker.pkg.dev/google-samples/microservices-demo/productcatalogservice@sha256:efa78eeacc26d7de07388c9c3eb90aeb0dfa8324fce33deb157393d5c1f39119",
+            "restartCount": 0
+          }
+        ]
+      },
+      "recommendationservice": {
+        "pod": "recommendationservice-68845b76d7-wms7x",
+        "uid": "865587b7-e966-48ac-a6f6-6387e206d5c2",
+        "node": "debian-1305-trixie-amd64-base",
+        "containers": [
+          {
+            "name": "server",
+            "image": "us-central1-docker.pkg.dev/google-samples/microservices-demo/recommendationservice:v0.10.4",
+            "imageID": "us-central1-docker.pkg.dev/google-samples/microservices-demo/recommendationservice@sha256:3f6cf3f0625b56d05e49741202167d0fcaf6c065ef386f66307e3e1a9dc895b8",
+            "restartCount": 0
+          }
+        ]
+      },
+      "redis-cart": {
+        "pod": "redis-cart-7884dff47d-cgzbj",
+        "uid": "2fd70b63-9610-4d52-b89a-16a000fbed67",
+        "node": "debian-1305-trixie-amd64-base",
+        "containers": [
+          {
+            "name": "redis",
+            "image": "docker.io/library/redis:7.4.2-alpine",
+            "imageID": "docker.io/library/redis@sha256:02419de7eddf55aa5bcf49efb74e88fa8d931b4d77c07eff8a6b2144472b6952",
+            "restartCount": 0
+          }
+        ]
+      },
+      "shippingservice": {
+        "pod": "shippingservice-c86ff979f-gtljn",
+        "uid": "de14033f-d321-4cc5-85b3-13b1837ba01d",
+        "node": "debian-1305-trixie-amd64-base",
+        "containers": [
+          {
+            "name": "server",
+            "image": "us-central1-docker.pkg.dev/google-samples/microservices-demo/shippingservice:v0.10.4",
+            "imageID": "us-central1-docker.pkg.dev/google-samples/microservices-demo/shippingservice@sha256:ec32ef03a874640dbdceb7850327a3f38a7f20b06479be27786ff3fe25569ce2",
+            "restartCount": 0
+          }
+        ]
+      }
+    }
+  },
+  "endpoints": {
+    "host": "http://10.152.183.142",
+    "prometheus": "http://10.152.183.218:9090",
+    "locust": "/root/Documents/Codex/2026-11-18/files-pasted-by-the-user-codex/work/locust-venv/bin/locust",
+    "warmup": 15,
+    "seed": 20261119
+  },
+  "trace_integrity": {
+    "requested_start_epoch": 1797282120,
+    "requested_end_epoch": 1797310350.2846367,
+    "first_epoch": 1797282106.422,
+    "last_epoch": 1797310356.422,
+    "interval_package_j": 1152669.4167715998,
+    "native_samples": 5650,
+    "unmatched_native_timestamps": 0,
+    "broken_segments": [],
+    "metric_labels": [
+      {
+        "container": "kepler",
+        "endpoint": "http",
+        "instance": "10.1.119.67:28282",
+        "job": "kepler",
+        "namespace": "kepler",
+        "node_name": "debian-1305-trixie-amd64-base",
+        "path": "/host/sys/class/powercap/intel-rapl:0",
+        "pod": "kepler-ntr4r",
+        "service": "kepler",
+        "zone": "package"
+      }
+    ]
+  },
+  "code_sha256": {
+    "REPRODUCE.md": "4aacc6d1ad26ac2c38789e9b104c53b6054e9dbbd6be8156bc71de9e632d8d9d",
+    "START-HERE.md": "099f6040c35c4fe204a01c8a5b35675432f108b3dd5d6c120196862bbc45f967",
+    "adaptive.py": "228da9dd94cb133b47a5687eab5791463cd19b212a8ea6c21366100ec903e930",
+    "analysis.py": "b45264467342ea3cba9ea69cbe16fe15746e4c56436615e413fcac477cc955be",
+    "baseline-plan.csv": "88a03bd7b79e0beee90367ac9724606c0d7707f82d1fbc36a7fe4490c9627a3d",
+    "baseline_controller.py": "4b3eb817969cf8fb6a7974e5753d4e6705f3467be1089825799dfecdcf7cbb4c",
+    "campaign.py": "b193f85e5824794112e432b28dd2d56745e6513dbc28b89b6ed24bdf7f0edd0b",
+    "checkout/build.py": "aa73080b5ffefd26bff6462a4cd912d73ef115757d570d6a5f9c656c956af719",
+    "checkout/work.go": "24ec602707d1ac0465b8ca7a78dc32fde9743331446c90655cfc3916df22b2a6",
+    "checkout/work_test.go": "a75ef47363de51d7544916b2ee2476a06fefde5f2825561b1bba1e74c53909d4",
+    "deployment.py": "d5423949f79a9ce51812837a5422ce0fb6f337faed612632cf9932cd32c1ee66",
+    "package_trace.py": "910fc8c5653f96b06dc5c09c105a6eb63b42d352c6f6e68b1f8794657babf755",
+    "study.py": "3b9ca99a88a42d2f0a60c9d995d16854b849a8895a42ebbfe6d1ee62b8a3c44e",
+    "supervise.py": "a305060eb357ab2d0e25c4a50b25f3cc1c5efc52a1db6987e90b2fab82afb193",
+    "test_adaptive.py": "d17aa7820fa7f732d91be5b7fd05c57cb9d07939dcf9765ced4c6fc33eaab6d2",
+    "watchdog.py": "1e6b42b3b9454b6f3fcf65e87aae1600137ae18072742c37c9c3ab9afb8f4cc1"
+  }
+}

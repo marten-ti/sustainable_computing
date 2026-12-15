@@ -1,0 +1,69 @@
+{
+  "original": {
+    "run_id": "smoke-u3",
+    "users": 3,
+    "failures": 0,
+    "rps": 313.3,
+    "p95_latency_ms": 12.475424911826849,
+    "peak_node_cpu_fraction": 0.6451786193750726
+  },
+  "instrumented": {
+    "event": "run_end",
+    "stage": "parity",
+    "epoch": 1797293507.3060513,
+    "monotonic": 2454127.230672978,
+    "row": {
+      "id": "parity-20",
+      "block": "1",
+      "seconds": "20",
+      "arm": "A",
+      "role": "ref",
+      "seed": "20261119"
+    },
+    "group": "instrumented-sham-smoke",
+    "attempt": 1,
+    "run_id": "night1-parity-b001-parity-20-attempt1",
+    "raw_path": "/root/Documents/Codex/2026-12-14/files-mentioned-by-the-user-adaptive/work/adaptive-20261214T210200Z/collector/results/night1-parity-b001-parity-20-attempt1",
+    "k": 0,
+    "status": "ok",
+    "reason": "",
+    "verified_arm": "A",
+    "readiness": true,
+    "switch_s": 0.6471428209915757,
+    "wall_seconds": 48.265688702929765,
+    "temperature": {
+      "pch_skylake/temp1_input": 39.0,
+      "coretemp/temp3_input": 41.0,
+      "coretemp/temp4_input": 39.0,
+      "coretemp/temp1_input": 42.0,
+      "coretemp/temp5_input": 41.0,
+      "coretemp/temp2_input": 41.0
+    },
+    "checkouts": 1254,
+    "requests": 6264,
+    "failures": 0,
+    "package_j": 837.8432940095663,
+    "app_j": 414.2728284257464,
+    "wall_s": 46.49820041656494,
+    "package_w": 41.89216470047832,
+    "checkout_per_s": 62.7,
+    "generator_cpu_s": 12.396186999999998,
+    "peak_cpu_fraction": 0.6394630872442496,
+    "p95_latency_ms": 12.302177026867867,
+    "start_epoch": 1797293475.0585175,
+    "end_epoch_target": 1797293495.0585175,
+    "guard_end_epoch": 1797293506.0603416,
+    "post_activation": {
+      "token": "d6981902a874426088b1b0b9ace65cc4",
+      "k": 0,
+      "expires_ns": 1797293579533157582,
+      "expired": false,
+      "calls": 2856,
+      "ops": 0,
+      "digest": 2856,
+      "sampled_ns": 1797293506422113561,
+      "pid": 1
+    }
+  },
+  "passed": true
+}

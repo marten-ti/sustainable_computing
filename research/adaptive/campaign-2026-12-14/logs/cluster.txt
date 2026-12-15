@@ -1,0 +1,11 @@
+NAME                                 STATUS   ROLES    AGE   VERSION   INTERNAL-IP       EXTERNAL-IP   OS-IMAGE                       KERNEL-VERSION        CONTAINER-RUNTIME
+node/debian-1305-trixie-amd64-base   Ready    <none>   28d   v1.35.6   138.201.121.190   <none>        Debian GNU/Linux 13 (trixie)   6.12.94+deb13-amd64   containerd://2.1.6
+
+NAME                        STATUS   AGE
+namespace/default           Active   28d
+namespace/kepler            Active   28d
+namespace/kube-node-lease   Active   28d
+namespace/kube-public       Active   28d
+namespace/kube-system       Active   28d
+namespace/monitoring        Active   28d
+namespace/online-boutique   Active   26d

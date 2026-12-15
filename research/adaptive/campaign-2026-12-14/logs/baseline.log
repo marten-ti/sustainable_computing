@@ -1,0 +1,160 @@
+{"event": "start", "id": "night1-baseline-b001-b01-15-attempt1", "duration": 15, "users": 3, "epoch": 1797282431.400244}
+{"event": "complete", "id": "night1-baseline-b001-b01-15-attempt1", "requests": 4711, "failures": 0, "rps": 314.06666666666666, "package_j": 632.5242904666811, "package_w": 42.168286031112075}
+{"event": "start", "id": "night1-baseline-b001-b01-60-attempt1", "duration": 60, "users": 3, "epoch": 1797282473.9232953}
+{"event": "complete", "id": "night1-baseline-b001-b01-60-attempt1", "requests": 18729, "failures": 0, "rps": 312.15, "package_j": 2562.775693193078, "package_w": 42.71292821988463}
+{"event": "start", "id": "night1-baseline-b001-b01-30-attempt1", "duration": 30, "users": 3, "epoch": 1797282561.545738}
+{"event": "complete", "id": "night1-baseline-b001-b01-30-attempt1", "requests": 9398, "failures": 0, "rps": 313.26666666666665, "package_j": 1262.7896020673215, "package_w": 42.092986735577384}
+{"event": "start", "id": "night1-baseline-b001-b01-300-attempt1", "duration": 300, "users": 3, "epoch": 1797282619.0135531}
+{"event": "complete", "id": "night1-baseline-b001-b01-300-attempt1", "requests": 93411, "failures": 0, "rps": 311.37, "package_j": 12720.413508901373, "package_w": 42.401378363004575}
+{"event": "start", "id": "night1-baseline-b001-b01-120-attempt1", "duration": 120, "users": 3, "epoch": 1797282947.463602}
+{"event": "complete", "id": "night1-baseline-b001-b01-120-attempt1", "requests": 37276, "failures": 0, "rps": 310.6333333333333, "package_j": 5084.1528267376125, "package_w": 42.36794022281344}
+{"event": "start", "id": "night1-baseline-b002-b02-30-attempt1", "duration": 30, "users": 3, "epoch": 1797283095.3544579}
+{"event": "complete", "id": "night1-baseline-b002-b02-30-attempt1", "requests": 9351, "failures": 0, "rps": 311.7, "package_j": 1275.905135879293, "package_w": 42.530171195976436}
+{"event": "start", "id": "night1-baseline-b002-b02-300-attempt1", "duration": 300, "users": 3, "epoch": 1797283153.0136602}
+{"event": "complete", "id": "night1-baseline-b002-b02-300-attempt1", "requests": 93096, "failures": 0, "rps": 310.32, "package_j": 12683.686215527356, "package_w": 42.27895405175785}
+{"event": "start", "id": "night1-baseline-b002-b02-60-attempt1", "duration": 60, "users": 3, "epoch": 1797283481.2287562}
+{"event": "complete", "id": "night1-baseline-b002-b02-60-attempt1", "requests": 18683, "failures": 0, "rps": 311.3833333333333, "package_j": 2537.7242101412266, "package_w": 42.29540350235378}
+{"event": "start", "id": "night1-baseline-b002-b02-15-attempt1", "duration": 15, "users": 3, "epoch": 1797283568.865883}
+{"event": "complete", "id": "night1-baseline-b002-b02-15-attempt1", "requests": 4650, "failures": 0, "rps": 310.0, "package_j": 634.3231140710413, "package_w": 42.28820760473609}
+{"event": "start", "id": "night1-baseline-b002-b02-120-attempt1", "duration": 120, "users": 3, "epoch": 1797283611.3338094}
+{"event": "complete", "id": "night1-baseline-b002-b02-120-attempt1", "requests": 37341, "failures": 0, "rps": 311.175, "package_j": 5097.754845064133, "package_w": 42.48129037553444}
+{"event": "start", "id": "night1-baseline-b003-b03-300-attempt1", "duration": 300, "users": 3, "epoch": 1797283759.3771732}
+{"event": "complete", "id": "night1-baseline-b003-b03-300-attempt1", "requests": 92992, "failures": 0, "rps": 309.97333333333336, "package_j": 12665.912835888565, "package_w": 42.21970945296188}
+{"event": "start", "id": "night1-baseline-b003-b03-15-attempt1", "duration": 15, "users": 3, "epoch": 1797284087.6028721}
+{"event": "complete", "id": "night1-baseline-b003-b03-15-attempt1", "requests": 4693, "failures": 0, "rps": 312.8666666666667, "package_j": 639.2375049926341, "package_w": 42.615833666175604}
+{"event": "start", "id": "night1-baseline-b003-b03-60-attempt1", "duration": 60, "users": 3, "epoch": 1797284130.181847}
+{"event": "complete", "id": "night1-baseline-b003-b03-60-attempt1", "requests": 18703, "failures": 0, "rps": 311.71666666666664, "package_j": 2552.969654262066, "package_w": 42.5494942377011}
+{"event": "start", "id": "night1-baseline-b003-b03-120-attempt1", "duration": 120, "users": 3, "epoch": 1797284217.8528776}
+{"event": "complete", "id": "night1-baseline-b003-b03-120-attempt1", "requests": 37324, "failures": 0, "rps": 311.03333333333336, "package_j": 5099.000554570928, "package_w": 42.49167128809107}
+{"event": "start", "id": "night1-baseline-b003-b03-30-attempt1", "duration": 30, "users": 3, "epoch": 1797284365.5868716}
+{"event": "complete", "id": "night1-baseline-b003-b03-30-attempt1", "requests": 9313, "failures": 0, "rps": 310.43333333333334, "package_j": 1260.3957578912377, "package_w": 42.01319192970792}
+{"event": "start", "id": "night1-baseline-b004-b04-15-attempt1", "duration": 15, "users": 3, "epoch": 1797284423.3081152}
+{"event": "complete", "id": "night1-baseline-b004-b04-15-attempt1", "requests": 4689, "failures": 0, "rps": 312.6, "package_j": 638.6208144836128, "package_w": 42.57472096557419}
+{"event": "start", "id": "night1-baseline-b004-b04-300-attempt1", "duration": 300, "users": 3, "epoch": 1797284465.8156838}
+{"event": "complete", "id": "night1-baseline-b004-b04-300-attempt1", "requests": 92906, "failures": 0, "rps": 309.68666666666667, "package_j": 12698.779420407489, "package_w": 42.32926473469163}
+{"event": "start", "id": "night1-baseline-b004-b04-60-attempt1", "duration": 60, "users": 3, "epoch": 1797284793.9685469}
+{"event": "complete", "id": "night1-baseline-b004-b04-60-attempt1", "requests": 18593, "failures": 0, "rps": 309.8833333333333, "package_j": 2535.3582480903715, "package_w": 42.255970801506194}
+{"event": "start", "id": "night1-baseline-b004-b04-30-attempt1", "duration": 30, "users": 3, "epoch": 1797284881.639085}
+{"event": "complete", "id": "night1-baseline-b004-b04-30-attempt1", "requests": 9325, "failures": 0, "rps": 310.8333333333333, "package_j": 1272.867009492591, "package_w": 42.4289003164197}
+{"event": "start", "id": "night1-baseline-b004-b04-120-attempt1", "duration": 120, "users": 3, "epoch": 1797284939.129097}
+{"event": "complete", "id": "night1-baseline-b004-b04-120-attempt1", "requests": 37214, "failures": 0, "rps": 310.1166666666667, "package_j": 5081.22682483308, "package_w": 42.343556873609}
+{"event": "start", "id": "night1-baseline-b005-b05-15-attempt1", "duration": 15, "users": 3, "epoch": 1797285087.0257201}
+{"event": "complete", "id": "night1-baseline-b005-b05-15-attempt1", "requests": 4669, "failures": 0, "rps": 311.26666666666665, "package_j": 633.6760318242013, "package_w": 42.245068788280086}
+{"event": "start", "id": "night1-baseline-b005-b05-30-attempt1", "duration": 30, "users": 3, "epoch": 1797285129.6503935}
+{"event": "complete", "id": "night1-baseline-b005-b05-30-attempt1", "requests": 9349, "failures": 0, "rps": 311.6333333333333, "package_j": 1263.5009020697325, "package_w": 42.116696735657754}
+{"event": "start", "id": "night1-baseline-b005-b05-300-attempt1", "duration": 300, "users": 3, "epoch": 1797285187.20324}
+{"event": "complete", "id": "night1-baseline-b005-b05-300-attempt1", "requests": 93346, "failures": 0, "rps": 311.1533333333333, "package_j": 12713.753999449313, "package_w": 42.379179998164375}
+{"event": "start", "id": "night1-baseline-b005-b05-60-attempt1", "duration": 60, "users": 3, "epoch": 1797285515.2849278}
+{"event": "complete", "id": "night1-baseline-b005-b05-60-attempt1", "requests": 18678, "failures": 0, "rps": 311.3, "package_j": 2548.122629247606, "package_w": 42.46871048746009}
+{"event": "start", "id": "night1-baseline-b005-b05-120-attempt1", "duration": 120, "users": 3, "epoch": 1797285602.9748836}
+{"event": "complete", "id": "night1-baseline-b005-b05-120-attempt1", "requests": 37289, "failures": 0, "rps": 310.7416666666667, "package_j": 5087.3174382559955, "package_w": 42.39431198546663}
+{"event": "start", "id": "night1-baseline-b006-b06-300-attempt1", "duration": 300, "users": 3, "epoch": 1797285750.9012935}
+{"event": "complete", "id": "night1-baseline-b006-b06-300-attempt1", "requests": 93371, "failures": 0, "rps": 311.2366666666667, "package_j": 12734.497623590752, "package_w": 42.44832541196917}
+{"event": "start", "id": "night1-baseline-b006-b06-15-attempt1", "duration": 15, "users": 3, "epoch": 1797286078.9143891}
+{"event": "complete", "id": "night1-baseline-b006-b06-15-attempt1", "requests": 4636, "failures": 0, "rps": 309.06666666666666, "package_j": 634.5627409890294, "package_w": 42.30418273260196}
+{"event": "start", "id": "night1-baseline-b006-b06-120-attempt1", "duration": 120, "users": 3, "epoch": 1797286121.5100462}
+{"event": "complete", "id": "night1-baseline-b006-b06-120-attempt1", "requests": 37268, "failures": 0, "rps": 310.56666666666666, "package_j": 5084.148184768856, "package_w": 42.367901539740465}
+{"event": "start", "id": "night1-baseline-b006-b06-60-attempt1", "duration": 60, "users": 3, "epoch": 1797286269.0617516}
+{"event": "complete", "id": "night1-baseline-b006-b06-60-attempt1", "requests": 18621, "failures": 0, "rps": 310.35, "package_j": 2540.588931694627, "package_w": 42.34314886157711}
+{"event": "start", "id": "night1-baseline-b006-b06-30-attempt1", "duration": 30, "users": 3, "epoch": 1797286356.7143066}
+{"event": "complete", "id": "night1-baseline-b006-b06-30-attempt1", "requests": 9335, "failures": 0, "rps": 311.1666666666667, "package_j": 1268.4136552046984, "package_w": 42.28045517348995}
+{"event": "start", "id": "night1-baseline-b007-b07-60-attempt1", "duration": 60, "users": 3, "epoch": 1797286414.4525504}
+{"event": "complete", "id": "night1-baseline-b007-b07-60-attempt1", "requests": 18648, "failures": 0, "rps": 310.8, "package_j": 2550.14709238708, "package_w": 42.50245153978467}
+{"event": "start", "id": "night1-baseline-b007-b07-120-attempt1", "duration": 120, "users": 3, "epoch": 1797286502.172891}
+{"event": "complete", "id": "night1-baseline-b007-b07-120-attempt1", "requests": 37328, "failures": 0, "rps": 311.06666666666666, "package_j": 5100.4625056907535, "package_w": 42.503854214089614}
+{"event": "start", "id": "night1-baseline-b007-b07-300-attempt1", "duration": 300, "users": 3, "epoch": 1797286649.9372756}
+{"event": "complete", "id": "night1-baseline-b007-b07-300-attempt1", "requests": 93184, "failures": 0, "rps": 310.61333333333334, "package_j": 12660.151230448857, "package_w": 42.20050410149619}
+{"event": "start", "id": "night1-baseline-b007-b07-15-attempt1", "duration": 15, "users": 3, "epoch": 1797286978.128601}
+{"event": "complete", "id": "night1-baseline-b007-b07-15-attempt1", "requests": 4655, "failures": 0, "rps": 310.3333333333333, "package_j": 639.1216678321362, "package_w": 42.608111188809076}
+{"event": "start", "id": "night1-baseline-b007-b07-30-attempt1", "duration": 30, "users": 3, "epoch": 1797287020.6981976}
+{"event": "complete", "id": "night1-baseline-b007-b07-30-attempt1", "requests": 9272, "failures": 0, "rps": 309.06666666666666, "package_j": 1271.5955677889287, "package_w": 42.386518926297626}
+{"event": "start", "id": "night1-baseline-b008-b08-60-attempt1", "duration": 60, "users": 3, "epoch": 1797287078.3605595}
+{"event": "complete", "id": "night1-baseline-b008-b08-60-attempt1", "requests": 18601, "failures": 0, "rps": 310.01666666666665, "package_j": 2522.286272369325, "package_w": 42.03810453948875}
+{"event": "start", "id": "night1-baseline-b008-b08-15-attempt1", "duration": 15, "users": 3, "epoch": 1797287165.96569}
+{"event": "complete", "id": "night1-baseline-b008-b08-15-attempt1", "requests": 4638, "failures": 0, "rps": 309.2, "package_j": 642.1600716598332, "package_w": 42.81067144398888}
+{"event": "start", "id": "night1-baseline-b008-b08-30-attempt1", "duration": 30, "users": 3, "epoch": 1797287208.6904705}
+{"event": "complete", "id": "night1-baseline-b008-b08-30-attempt1", "requests": 9270, "failures": 0, "rps": 309.0, "package_j": 1268.9868112634867, "package_w": 42.29956037544956}
+{"event": "start", "id": "night1-baseline-b008-b08-300-attempt1", "duration": 300, "users": 3, "epoch": 1797287266.1574178}
+{"event": "complete", "id": "night1-baseline-b008-b08-300-attempt1", "requests": 93235, "failures": 0, "rps": 310.78333333333336, "package_j": 12684.41702417098, "package_w": 42.281390080569935}
+{"event": "start", "id": "night1-baseline-b008-b08-120-attempt1", "duration": 120, "users": 3, "epoch": 1797287594.2283635}
+{"event": "complete", "id": "night1-baseline-b008-b08-120-attempt1", "requests": 37269, "failures": 0, "rps": 310.575, "package_j": 5069.979893174022, "package_w": 42.24983244311685}
+{"event": "start", "id": "night1-baseline-b009-b09-300-attempt1", "duration": 300, "users": 3, "epoch": 1797287742.28194}
+{"event": "complete", "id": "night1-baseline-b009-b09-300-attempt1", "requests": 93206, "failures": 0, "rps": 310.68666666666667, "package_j": 12669.237749561667, "package_w": 42.23079249853889}
+{"event": "start", "id": "night1-baseline-b009-b09-60-attempt1", "duration": 60, "users": 3, "epoch": 1797288070.514982}
+{"event": "complete", "id": "night1-baseline-b009-b09-60-attempt1", "requests": 18684, "failures": 0, "rps": 311.4, "package_j": 2531.0831252057105, "package_w": 42.184718753428506}
+{"event": "start", "id": "night1-baseline-b009-b09-120-attempt1", "duration": 120, "users": 3, "epoch": 1797288158.1199205}
+{"event": "complete", "id": "night1-baseline-b009-b09-120-attempt1", "requests": 37291, "failures": 0, "rps": 310.7583333333333, "package_j": 5093.166564164683, "package_w": 42.44305470137236}
+{"event": "start", "id": "night1-baseline-b009-b09-15-attempt1", "duration": 15, "users": 3, "epoch": 1797288305.7972047}
+{"event": "complete", "id": "night1-baseline-b009-b09-15-attempt1", "requests": 4633, "failures": 0, "rps": 308.8666666666667, "package_j": 636.5870675370097, "package_w": 42.43913783580065}
+{"event": "start", "id": "night1-baseline-b009-b09-30-attempt1", "duration": 30, "users": 3, "epoch": 1797288348.38028}
+{"event": "complete", "id": "night1-baseline-b009-b09-30-attempt1", "requests": 9361, "failures": 0, "rps": 312.03333333333336, "package_j": 1267.4860004093498, "package_w": 42.249533346978325}
+{"event": "start", "id": "night1-baseline-b010-b10-30-attempt1", "duration": 30, "users": 3, "epoch": 1797288406.0517404}
+{"event": "complete", "id": "night1-baseline-b010-b10-30-attempt1", "requests": 9280, "failures": 0, "rps": 309.3333333333333, "package_j": 1260.0919630005956, "package_w": 42.003065433353186}
+{"event": "start", "id": "night1-baseline-b010-b10-120-attempt1", "duration": 120, "users": 3, "epoch": 1797288463.6934826}
+{"event": "complete", "id": "night1-baseline-b010-b10-120-attempt1", "requests": 37275, "failures": 0, "rps": 310.625, "package_j": 5072.339242154732, "package_w": 42.269493684622766}
+{"event": "start", "id": "night1-baseline-b010-b10-60-attempt1", "duration": 60, "users": 3, "epoch": 1797288611.2933135}
+{"event": "complete", "id": "night1-baseline-b010-b10-60-attempt1", "requests": 18560, "failures": 0, "rps": 309.3333333333333, "package_j": 2544.4158155377954, "package_w": 42.40693025896326}
+{"event": "start", "id": "night1-baseline-b010-b10-15-attempt1", "duration": 15, "users": 3, "epoch": 1797288698.8658676}
+{"event": "complete", "id": "night1-baseline-b010-b10-15-attempt1", "requests": 4613, "failures": 0, "rps": 307.53333333333336, "package_j": 625.5551334768534, "package_w": 41.70367556512356}
+{"event": "start", "id": "night1-baseline-b010-b10-300-attempt1", "duration": 300, "users": 3, "epoch": 1797288741.577218}
+{"event": "complete", "id": "night1-baseline-b010-b10-300-attempt1", "requests": 93051, "failures": 0, "rps": 310.17, "package_j": 12660.796246921644, "package_w": 42.20265415640548}
+{"event": "start", "id": "night1-baseline-b011-b11-30-attempt1", "duration": 30, "users": 3, "epoch": 1797289069.8234086}
+{"event": "complete", "id": "night1-baseline-b011-b11-30-attempt1", "requests": 9327, "failures": 0, "rps": 310.9, "package_j": 1267.7684889379889, "package_w": 42.2589496312663}
+{"event": "start", "id": "night1-baseline-b011-b11-60-attempt1", "duration": 60, "users": 3, "epoch": 1797289127.3220901}
+{"event": "complete", "id": "night1-baseline-b011-b11-60-attempt1", "requests": 18627, "failures": 0, "rps": 310.45, "package_j": 2556.8177767079324, "package_w": 42.61362961179887}
+{"event": "start", "id": "night1-baseline-b011-b11-300-attempt1", "duration": 300, "users": 3, "epoch": 1797289215.290688}
+{"event": "complete", "id": "night1-baseline-b011-b11-300-attempt1", "requests": 93115, "failures": 0, "rps": 310.3833333333333, "package_j": 12678.53397365287, "package_w": 42.26177991217623}
+{"event": "start", "id": "night1-baseline-b011-b11-15-attempt1", "duration": 15, "users": 3, "epoch": 1797289543.4269688}
+{"event": "complete", "id": "night1-baseline-b011-b11-15-attempt1", "requests": 4640, "failures": 0, "rps": 309.3333333333333, "package_j": 624.1710897851735, "package_w": 41.61140598567824}
+{"event": "start", "id": "night1-baseline-b011-b11-120-attempt1", "duration": 120, "users": 3, "epoch": 1797289585.9812887}
+{"event": "complete", "id": "night1-baseline-b011-b11-120-attempt1", "requests": 37325, "failures": 0, "rps": 311.0416666666667, "package_j": 5091.797777349129, "package_w": 42.43164814457608}
+{"event": "start", "id": "night1-baseline-b012-b12-300-attempt1", "duration": 300, "users": 3, "epoch": 1797289733.7872646}
+{"event": "complete", "id": "night1-baseline-b012-b12-300-attempt1", "requests": 93117, "failures": 0, "rps": 310.39, "package_j": 12716.871462946758, "package_w": 42.38957154315586}
+{"event": "start", "id": "night1-baseline-b012-b12-60-attempt1", "duration": 60, "users": 3, "epoch": 1797290061.8292356}
+{"event": "complete", "id": "night1-baseline-b012-b12-60-attempt1", "requests": 18636, "failures": 0, "rps": 310.6, "package_j": 2541.896862886846, "package_w": 42.36494771478077}
+{"event": "start", "id": "night1-baseline-b012-b12-15-attempt1", "duration": 15, "users": 3, "epoch": 1797290149.3973045}
+{"event": "complete", "id": "night1-baseline-b012-b12-15-attempt1", "requests": 4624, "failures": 0, "rps": 308.26666666666665, "package_j": 628.5237529799342, "package_w": 41.90158353199561}
+{"event": "start", "id": "night1-baseline-b012-b12-30-attempt1", "duration": 30, "users": 3, "epoch": 1797290192.0029898}
+{"event": "complete", "id": "night1-baseline-b012-b12-30-attempt1", "requests": 9345, "failures": 0, "rps": 311.5, "package_j": 1280.2835288848728, "package_w": 42.67611762949576}
+{"event": "start", "id": "night1-baseline-b012-b12-120-attempt1", "duration": 120, "users": 3, "epoch": 1797290249.5932755}
+{"event": "complete", "id": "night1-baseline-b012-b12-120-attempt1", "requests": 37270, "failures": 0, "rps": 310.5833333333333, "package_j": 5054.25440550223, "package_w": 42.118786712518585}
+{"event": "start", "id": "night1-baseline-b013-b13-30-attempt1", "duration": 30, "users": 3, "epoch": 1797290397.4303584}
+{"event": "complete", "id": "night1-baseline-b013-b13-30-attempt1", "requests": 9345, "failures": 0, "rps": 311.5, "package_j": 1271.0208004675806, "package_w": 42.367360015586016}
+{"event": "start", "id": "night1-baseline-b013-b13-15-attempt1", "duration": 15, "users": 3, "epoch": 1797290455.1641693}
+{"event": "complete", "id": "night1-baseline-b013-b13-15-attempt1", "requests": 4639, "failures": 0, "rps": 309.26666666666665, "package_j": 627.5391777399927, "package_w": 41.83594518266618}
+{"event": "start", "id": "night1-baseline-b013-b13-60-attempt1", "duration": 60, "users": 3, "epoch": 1797290497.7882967}
+{"event": "complete", "id": "night1-baseline-b013-b13-60-attempt1", "requests": 18631, "failures": 0, "rps": 310.51666666666665, "package_j": 2526.0622369237244, "package_w": 42.10103728206207}
+{"event": "start", "id": "night1-baseline-b013-b13-300-attempt1", "duration": 300, "users": 3, "epoch": 1797290585.441382}
+{"event": "complete", "id": "night1-baseline-b013-b13-300-attempt1", "requests": 93085, "failures": 0, "rps": 310.28333333333336, "package_j": 12650.841834997758, "package_w": 42.16947278332586}
+{"event": "start", "id": "night1-baseline-b013-b13-120-attempt1", "duration": 120, "users": 3, "epoch": 1797290913.5496085}
+{"event": "complete", "id": "night1-baseline-b013-b13-120-attempt1", "requests": 37153, "failures": 0, "rps": 309.60833333333335, "package_j": 5033.176065379754, "package_w": 41.943133878164616}
+{"event": "start", "id": "night1-baseline-b014-b14-60-attempt1", "duration": 60, "users": 3, "epoch": 1797291061.5000696}
+{"event": "complete", "id": "night1-baseline-b014-b14-60-attempt1", "requests": 18722, "failures": 0, "rps": 312.03333333333336, "package_j": 2542.7822778858244, "package_w": 42.37970463143041}
+{"event": "start", "id": "night1-baseline-b014-b14-300-attempt1", "duration": 300, "users": 3, "epoch": 1797291149.126959}
+{"event": "complete", "id": "night1-baseline-b014-b14-300-attempt1", "requests": 93001, "failures": 0, "rps": 310.00333333333333, "package_j": 12627.518154898658, "package_w": 42.09172718299553}
+{"event": "start", "id": "night1-baseline-b014-b14-30-attempt1", "duration": 30, "users": 3, "epoch": 1797291477.2645931}
+{"event": "complete", "id": "night1-baseline-b014-b14-30-attempt1", "requests": 9309, "failures": 0, "rps": 310.3, "package_j": 1253.5602000318468, "package_w": 41.785340001061556}
+{"event": "start", "id": "night1-baseline-b014-b14-15-attempt1", "duration": 15, "users": 3, "epoch": 1797291534.8820963}
+{"event": "complete", "id": "night1-baseline-b014-b14-15-attempt1", "requests": 4679, "failures": 0, "rps": 311.93333333333334, "package_j": 628.5087613258511, "package_w": 41.90058408839007}
+{"event": "start", "id": "night1-baseline-b014-b14-120-attempt1", "duration": 120, "users": 3, "epoch": 1797291577.3386347}
+{"event": "complete", "id": "night1-baseline-b014-b14-120-attempt1", "requests": 37133, "failures": 0, "rps": 309.44166666666666, "package_j": 5027.329722572118, "package_w": 41.89441435476765}
+{"event": "start", "id": "night1-baseline-b015-b15-300-attempt1", "duration": 300, "users": 3, "epoch": 1797291725.0197208}
+{"event": "complete", "id": "night1-baseline-b015-b15-300-attempt1", "requests": 92867, "failures": 0, "rps": 309.5566666666667, "package_j": 12620.129783695564, "package_w": 42.06709927898521}
+{"event": "start", "id": "night1-baseline-b015-b15-30-attempt1", "duration": 30, "users": 3, "epoch": 1797292053.120851}
+{"event": "complete", "id": "night1-baseline-b015-b15-30-attempt1", "requests": 9291, "failures": 0, "rps": 309.7, "package_j": 1269.0456696376204, "package_w": 42.30152232125401}
+{"event": "start", "id": "night1-baseline-b015-b15-60-attempt1", "duration": 60, "users": 3, "epoch": 1797292110.7423084}
+{"event": "complete", "id": "night1-baseline-b015-b15-60-attempt1", "requests": 18542, "failures": 0, "rps": 309.03333333333336, "package_j": 2526.7826624196023, "package_w": 42.11304437366004}
+{"event": "start", "id": "night1-baseline-b015-b15-15-attempt1", "duration": 15, "users": 3, "epoch": 1797292198.2843606}
+{"event": "complete", "id": "night1-baseline-b015-b15-15-attempt1", "requests": 4611, "failures": 0, "rps": 307.4, "package_j": 635.3017359953374, "package_w": 42.35344906635582}
+{"event": "start", "id": "night1-baseline-b015-b15-120-attempt1", "duration": 120, "users": 3, "epoch": 1797292240.9025917}
+{"event": "complete", "id": "night1-baseline-b015-b15-120-attempt1", "requests": 37145, "failures": 0, "rps": 309.5416666666667, "package_j": 5066.213942501694, "package_w": 42.21844952084745}
+{"event": "start", "id": "night1-baseline-b016-b16-300-attempt1", "duration": 300, "users": 3, "epoch": 1797292388.8315246}
+{"event": "complete", "id": "night1-baseline-b016-b16-300-attempt1", "requests": 92880, "failures": 0, "rps": 309.6, "package_j": 12628.827064994723, "package_w": 42.096090216649074}
+{"event": "start", "id": "night1-baseline-b016-b16-60-attempt1", "duration": 60, "users": 3, "epoch": 1797292717.2222326}
+{"event": "complete", "id": "night1-baseline-b016-b16-60-attempt1", "requests": 18583, "failures": 0, "rps": 309.71666666666664, "package_j": 2519.866347566247, "package_w": 41.99777245943745}
+{"event": "start", "id": "night1-baseline-b016-b16-30-attempt1", "duration": 30, "users": 3, "epoch": 1797292804.8780503}
+{"event": "complete", "id": "night1-baseline-b016-b16-30-attempt1", "requests": 9342, "failures": 0, "rps": 311.4, "package_j": 1267.6708444897085, "package_w": 42.25569481632362}
+{"event": "start", "id": "night1-baseline-b016-b16-120-attempt1", "duration": 120, "users": 3, "epoch": 1797292862.3132393}
+{"event": "complete", "id": "night1-baseline-b016-b16-120-attempt1", "requests": 37228, "failures": 0, "rps": 310.23333333333335, "package_j": 5059.417625458911, "package_w": 42.16181354549092}
+{"event": "start", "id": "night1-baseline-b016-b16-15-attempt1", "duration": 15, "users": 3, "epoch": 1797293009.9120204}
+{"event": "complete", "id": "night1-baseline-b016-b16-15-attempt1", "requests": 4653, "failures": 0, "rps": 310.2, "package_j": 633.1213022172451, "package_w": 42.208086814483}

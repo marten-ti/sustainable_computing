@@ -1,0 +1,42 @@
+{
+  "target_low_pct": 1.5,
+  "target_high_pct": 2.5,
+  "tuning": [
+    {
+      "k": 150,
+      "pairs": [
+        0.030585717196604634,
+        0.04943367151089939
+      ],
+      "geometric_fraction": 0.039966996113014276
+    },
+    {
+      "k": 75,
+      "pairs": [
+        0.031093558897394402,
+        0.027178292750716704
+      ],
+      "geometric_fraction": 0.02913406390736389
+    },
+    {
+      "k": 51,
+      "pairs": [
+        0.01965579980866572,
+        0.023544685276112757
+      ],
+      "geometric_fraction": 0.021598392082291692
+    }
+  ],
+  "status": "positive",
+  "k_initial": 150,
+  "confirmed_k": 51,
+  "confirmation_pair_fractions": [
+    0.021606734323073917,
+    0.013930167839705465,
+    0.016885693608190255,
+    0.021831640125425045
+  ],
+  "confirmed_fraction": 0.01855812829596152,
+  "confirmation_sample_sd_log": 0.0037712442018832063,
+  "in_target": true
+}
