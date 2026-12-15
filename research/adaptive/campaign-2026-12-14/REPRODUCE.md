@@ -44,5 +44,6 @@ Give the baseline and adaptive controller their own process groups with the same
 - journal.jsonl, run-attempts.csv, decisions.csv, policies.csv, paired-policy-differences.csv and score.txt record attempts and decisions.
 - baseline-metrics.csv, baseline-cv-ratios.csv, baseline-drift.csv and baseline-long-bins.csv support the duration analysis.
 - package-trace.csv, trace-raw, trace-integrity.json, job-cost-periods.csv and break-even-scenarios.csv support the cost analysis.
-- raw-measurements.zip contains the original collector artifacts, including requests.csv, each run's raw native Prometheus samples, timed-window data and console logs.
+- raw-measurements.zip contains the original collector artifacts, including requests.csv, native Prometheus samples, timed-window data and console logs. The failed test run has a separately labeled retrospective export from its exact recorded interval.
+- incident.md and incident-evidence.json describe the service restarts that stopped the test. The read-only incident_audit.py can reproduce the evidence retrieval on the benchmark host while historical Prometheus and journal records are retained.
 - SHA256SUMS verifies the files in the local commit. The separate raw-measurements archive has its own checksum in the list.

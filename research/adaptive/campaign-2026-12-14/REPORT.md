@@ -7,12 +7,18 @@
 1. **Did five minutes improve stability?** The 300 s to 120 s CV ratio for package J/checkout was **0.60** (95% block-bootstrap interval 0.37 to 0.94). The interval favors 300 s. The protocol specified no materiality margin.
 2. **How large was the injected effect?** Four fresh 60 s confirmation pairs estimated **1.86%** at K = 51. The estimate fell inside the +1.5% to +2.5% target.
 3. **How often did alerts fire?** 15 s × 1 AA 1/8, 15 s × 1 AB 6/8, 15 s × 2 AA 1/8, 15 s × 2 AB 8/8, 300 s × 1 AA 0/8, 300 s × 1 AB 8/8
-4. **Which policy merits independent validation?** **300 s × 1 per arm**, averaging roughly 640.1 s and 26,749 package J per decision across A/A and A/B. It met both point targets and had the lowest mean observed wall cost among qualifying policies.
+4. **Which policy merits independent validation?** **300 s × 1 per arm**, averaging roughly 658.5 s and 27,502 package J per complete decision across A/A and A/B. It met both point targets and had the lowest mean observed wall cost among qualifying policies.
 5. **What remains uncertain?** False alarms are sparsely estimated, runs share one host and session, and a checkout CPU intervention represents one regression mechanism. Package energy includes background work and the co-located generator.
 
 ## Execution and accounting
 
-The trace spans the study from 2026-12-14T21:02:00+00:00 through 2026-12-15T04:52:30.284637+00:00 (7.842 h). The monotonic deadline was set to correspond to 2026-12-15T09:02:00+00:00. Verified original checkout spec, running image IDs, application readiness and frontend health. The second system was deferred.
+### Why testing ended after eight complete blocks
+
+The first run of block 9 was a 300-second B arm. It recorded 12,162 failed HTTP requests out of 104,879 (11.60%), mostly homepage requests, with a separate burst of 277 checkout failures. Kubernetes recorded a new restart of both currencyservice and paymentservice. Their previous containers exited with code 137. Containerd recorded kill events matching their container IDs at 04:47:40 UTC and 04:48:11 UTC, aligned with the two error bursts. The available evidence does not establish who or what initiated the kills. The journal and the exact operation breakdown are preserved in incident-evidence.json. A retrospective native Prometheus export is included with the failed run and excluded from effect estimation.
+
+The next two scheduled runs failed the pinned pod-state check before any load started. The registered diagnosis still found the changed restart state, so the controller stopped load and preserved all remaining schedule rows as unrun. Eight complete independent blocks are available. The protocol does not authorize replaying a functional failure or pooling results across the changed service state. Restoration verified the original checkout template, image digests, one replica per service, application readiness, and a successful mock checkout. Only the checkout template was changed by the study.
+
+The trace spans the study from 2026-12-14T21:02:00+00:00 through 2026-12-15T05:17:40.535347+00:00 (8.261 h). The monotonic deadline was set to correspond to 2026-12-15T09:02:00+00:00. Verified original checkout spec, running image IDs, application readiness and frontend health. The second system was deferred.
 
 The ZIP’s START-HERE.md and the separate protocol attachment were byte-identical. The supplied baseline schedule and adaptive scoring helper were preserved. The run used the locally verified public main revision 578ca64c840b79e410fa6796fcf860d955bf5dc2, an isolated collector with a fresh results directory, and the existing pilot Locust and Prometheus collection code. Pilot results played no part in selection or testing.
 
@@ -31,16 +37,17 @@ The controller checks pod IDs, deployment generation, restart counts, replicas, 
 
 | Interval | Wall s | Package J |
 | --- | --- | --- |
-| Whole job through trace cutoff | 28,230 | 1,152,669 |
+| Whole job through trace cutoff | 29,741 | 1,160,277 |
 | Initial setup and smoke | 310 | 6,445 |
 | Experiment 0 including waits and failed attempts | 10,622 | 445,207 |
 | Selection through last guard and stock scoring | 17,278 | 700,730 |
 | Adaptive policy selection | 1 | 16 |
 | Tuning and confirmation only | 1,773 | 73,425 |
 | Independent decisions including inter-decision waits and scoring | 15,053 | 622,093 |
-| Restoration and final analysis through trace cutoff | 17 | 226 |
+| Restoration | 8 | 86 |
+| Post-restoration verification and reporting through trace cutoff | 1,518 | 7,748 |
 
-The trace integrity audit records 5650 native package observations and 0 flagged segment breaks. Interval costs spanning a gap, counter reset, label change or unbracketed boundary are reported as unavailable. Package measurements do not measure electricity at the wall. Final file packaging follows the last trace cutoff.
+The trace integrity audit records 5952 native package observations and 0 flagged segment breaks. Interval costs spanning a gap, counter reset, label change or unbracketed boundary are reported as unavailable. Package measurements do not measure electricity at the wall. Final file packaging follows the last trace cutoff.
 
 Independent interpolation from the archived trace cross-checks 229 measured intervals. The largest absolute difference from the original collector was 0.000000 J.
 
@@ -177,43 +184,45 @@ A two-sided exact 95% interval from 0/24 false alarms still reaches about 14.2% 
 
 ## Experiment 4. Decision cost and illustrative break-even
 
-| Policy | Type | Full s/decision | Wall s/100 | Package J/decision | Package J/100 | Cost trace coverage |
-| --- | --- | --- | --- | --- | --- | --- |
-| 15 s × 1 | AA | 77.80 | 7,780 | 3,115 | 311,458 | 9/9 |
-| 15 s × 1 | AB | 87.17 | 8,717 | 3,504 | 350,377 | 8/8 |
-| 15 s × 2 | AA | 174.43 | 17,443 | 6,983 | 698,254 | 8/8 |
-| 15 s × 2 | AB | 174.21 | 17,421 | 7,007 | 700,707 | 8/8 |
-| 300 s × 1 | AA | 658.48 | 65,848 | 27,439 | 2,743,891 | 8/8 |
-| 300 s × 1 | AB | 621.72 | 62,172 | 26,058 | 2,605,833 | 9/9 |
+| Policy | Type | Valid s/decision | Valid wall s/100 | Valid package J/decision | Valid package J/100 | All attempts wall s | All attempts package J | Cost trace coverage |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 15 s × 1 | AA | 87.45 | 8,745 | 3,503 | 350,292 | 700 | 28,031 | 9/9 |
+| 15 s × 1 | AB | 87.17 | 8,717 | 3,504 | 350,377 | 697 | 28,030 | 8/8 |
+| 15 s × 2 | AA | 174.43 | 17,443 | 6,983 | 698,254 | 1,395 | 55,860 | 8/8 |
+| 15 s × 2 | AB | 174.21 | 17,421 | 7,007 | 700,707 | 1,394 | 56,057 | 8/8 |
+| 300 s × 1 | AA | 658.48 | 65,848 | 27,439 | 2,743,891 | 5,268 | 219,511 | 8/8 |
+| 300 s × 1 | AB | 658.43 | 65,843 | 27,564 | 2,756,437 | 5,595 | 234,525 | 9/9 |
 
-Full decision cost covers readiness, arm switches, startup, warm-up, measured windows, guards, collection, and replays within the decision. Measured-window joules remain separately available in the run data. The per-100 values scale the observed mean decision cost. Selection, deployment, calibration and scoring are separately timed in the job intervals.
+Full decision cost covers readiness, arm switches, startup, warm-up, measured windows, guards, collection, and replays within the decision. Measured-window joules remain separately available in the run data. The per-decision and per-100 values use full valid decisions. All-attempt totals include the partial decisions and their costs. Selection, deployment, calibration and scoring are separately timed in the job intervals.
 
-The illustrative per-change model uses the observed gross package joules as a proxy for incremental test cost and charges one same-policy recheck per initial alert. It assumes that the fraction fixed includes follow-up triage, that each change triggers one decision, and that the observed real and sham alert rates apply at the corresponding achieved shift. Local reference joules per checkout stand in for unknown production energy. Break-even operations equal cost per change divided by regression prevalence × detection probability × fraction fixed × reference energy per operation × achieved fractional regression. The favorable and adverse columns combine decision-cost percentiles, alert limits and achieved-effect limits as scenarios rather than joint confidence bounds.
+The illustrative per-change model uses the gross package joules of complete decisions as a proxy for incremental test cost and charges one same-policy recheck per initial alert. It assumes that the fraction fixed includes follow-up triage, that each change triggers one decision, and that the observed real and sham alert rates apply at the corresponding achieved shift. Local reference joules per checkout stand in for unknown production energy. Break-even operations equal cost per change divided by regression prevalence × detection probability × fraction fixed × reference energy per operation × achieved fractional regression. The favorable and adverse columns combine decision-cost percentiles, alert limits and achieved-effect limits. They are illustrative scenarios.
 
 | Policy | Prevalence | Fixed | J/change with rechecks | Operations | Favorable | Adverse |
 | --- | --- | --- | --- | --- | --- | --- |
-| 15 s × 1 | 0.1% | 50.0% | 3,506 | 685,352,365 | 307,715,387 | 3,501,396,044 |
-| 15 s × 1 | 0.1% | 100.0% | 3,506 | 342,676,182 | 153,857,694 | 1,750,698,022 |
-| 15 s × 1 | 1.0% | 50.0% | 3,528 | 68,955,174 | 30,938,901 | 351,045,042 |
-| 15 s × 1 | 1.0% | 100.0% | 3,528 | 34,477,587 | 15,469,450 | 175,522,521 |
-| 15 s × 1 | 5.0% | 50.0% | 3,624 | 14,166,176 | 6,337,622 | 71,013,766 |
-| 15 s × 1 | 5.0% | 100.0% | 3,624 | 7,083,088 | 3,168,811 | 35,506,883 |
+| 15 s × 1 | 0.1% | 50.0% | 3,943 | 770,707,675 | 386,409,858 | 3,502,018,981 |
+| 15 s × 1 | 0.1% | 100.0% | 3,943 | 385,353,838 | 193,204,929 | 1,751,009,490 |
+| 15 s × 1 | 1.0% | 50.0% | 3,963 | 77,456,078 | 38,761,650 | 351,106,935 |
+| 15 s × 1 | 1.0% | 100.0% | 3,963 | 38,728,039 | 19,380,825 | 175,553,467 |
+| 15 s × 1 | 5.0% | 50.0% | 4,050 | 15,833,718 | 7,859,599 | 71,025,782 |
+| 15 s × 1 | 5.0% | 100.0% | 4,050 | 7,916,859 | 3,929,799 | 35,512,891 |
 | 15 s × 2 | 0.1% | 50.0% | 7,861 | 1,274,001,720 | 955,574,694 | 3,357,194,075 |
 | 15 s × 2 | 0.1% | 100.0% | 7,861 | 637,000,860 | 477,787,347 | 1,678,597,038 |
 | 15 s × 2 | 1.0% | 50.0% | 7,917 | 128,295,336 | 96,097,151 | 336,664,993 |
 | 15 s × 2 | 1.0% | 100.0% | 7,917 | 64,147,668 | 48,048,576 | 168,332,497 |
 | 15 s × 2 | 5.0% | 50.0% | 8,162 | 26,454,905 | 19,699,205 | 68,173,636 |
 | 15 s × 2 | 5.0% | 100.0% | 8,162 | 13,227,453 | 9,849,602 | 34,086,818 |
-| 300 s × 1 | 0.1% | 50.0% | 27,465 | 5,011,134,462 | 4,567,345,996 | 12,291,683,393 |
-| 300 s × 1 | 0.1% | 100.0% | 27,465 | 2,505,567,231 | 2,283,672,998 | 6,145,841,696 |
-| 300 s × 1 | 1.0% | 50.0% | 27,699 | 505,389,989 | 458,936,667 | 1,234,294,291 |
-| 300 s × 1 | 1.0% | 100.0% | 27,699 | 252,694,994 | 229,468,334 | 617,147,145 |
-| 300 s × 1 | 5.0% | 50.0% | 28,738 | 104,869,495 | 93,734,127 | 251,415,944 |
-| 300 s × 1 | 5.0% | 100.0% | 28,738 | 52,434,747 | 46,867,063 | 125,707,972 |
+| 300 s × 1 | 0.1% | 50.0% | 27,466 | 5,011,409,521 | 4,567,802,697 | 12,291,687,224 |
+| 300 s × 1 | 0.1% | 100.0% | 27,466 | 2,505,704,761 | 2,283,901,348 | 6,145,843,612 |
+| 300 s × 1 | 1.0% | 50.0% | 27,715 | 505,667,521 | 459,395,958 | 1,234,298,137 |
+| 300 s × 1 | 1.0% | 100.0% | 27,715 | 252,833,761 | 229,697,979 | 617,149,069 |
+| 300 s × 1 | 5.0% | 50.0% | 28,817 | 105,158,019 | 94,204,930 | 251,419,861 |
+| 300 s × 1 | 5.0% | 100.0% | 28,817 | 52,579,009 | 47,102,465 | 125,709,930 |
 
 ## Limitations and next experiments
 
 - Validate the chosen alert rule on unseen sessions, a wider range of hosts and several realistic regression classes. With zero false alerts, at least 72 independent A/A decisions are needed for a two-sided exact 95% upper limit under 5%. Dependence or one false alert requires more evidence.
+- Establish why the currency and payment containers were killed before another long campaign. Keep container lifecycle evidence alongside the next run journal.
+
 - Replicate the 120 s and 300 s contrast across independent sessions and prespecify a practical stability margin. Track throughput and latency as co-outcomes when changing the generator or load.
 - Measure production operations and wall-plug or whole-machine energy separately. The co-located generator, single machine, resource contention, five-second counter cadence and modeled pod attribution constrain interpretation.
 - A single randomized session reduces systematic order effects but cannot isolate background maintenance, temperature, exporter overhead or slower drift. The efficiency ranking assumes independent observations and is sensitive to small differences in estimated CV.

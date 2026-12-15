@@ -1,0 +1,7 @@
+./root/.codex/worktrees/adaptive-2026-12-14/sustainable_computing/research/adaptive/analysis.py:462: UserWarning: No artists with labels found to put in legend.  Note that artists whose label start with an underscore are ignored when legend() is called with no argument.
+  axs[0].legend(frameon=False, fontsize='small')
+.
+----------------------------------------------------------------------
+Ran 2 tests in 0.392s
+
+OK

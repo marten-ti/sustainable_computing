@@ -11,11 +11,14 @@
     "recorded_monotonic": 2442885.479821729,
     "boot_id": "d01139df-bbae-4654-9117-94525adf40dd"
   },
-  "completion_epoch": 1797310374.8658476,
+  "completion_epoch": 1797311913.976906,
   "status": {
     "adaptive_exit_code": 1,
     "analysis_exit_code": 0,
-    "restoration_verified": true
+    "restoration_verified": true,
+    "baseline_complete_blocks": 16,
+    "test_complete_blocks": 8,
+    "test_stop_reason": "service restart and unresolved pinned-state verification"
   },
   "capture_started": {
     "observed_epoch": 1797283353.559763,
@@ -94,7 +97,7 @@
     }
   },
   "capture_ended": {
-    "observed_epoch": 1797310374.8661408,
+    "observed_epoch": 1797311913.9771347,
     "host": "Debian-1305-trixie-amd64-base",
     "kernel": "6.12.94+deb13-amd64",
     "machine": "x86_64",
@@ -161,7 +164,7 @@
     "cpu_governor": "powersave",
     "package_throttle_count": "0",
     "core_throttle_count": "0",
-    "disk_free_bytes": 1997135368192,
+    "disk_free_bytes": 1996958023680,
     "collector_sha256": {
       "pipeline.py": "c7280ca2334fb499661544ea8dd9d9802b5582923e6b6e4802f84c8ac22fb5de",
       "locustfile.py": "d140e0f482cd7bc1beb1964417a0d76cd992eae0cc4a6274d222d939e37e1b14",
@@ -481,11 +484,11 @@
   },
   "trace_integrity": {
     "requested_start_epoch": 1797282120,
-    "requested_end_epoch": 1797310350.2846367,
+    "requested_end_epoch": 1797311860.5353472,
     "first_epoch": 1797282106.422,
-    "last_epoch": 1797310356.422,
-    "interval_package_j": 1152669.4167715998,
-    "native_samples": 5650,
+    "last_epoch": 1797311866.422,
+    "interval_package_j": 1160277.324101389,
+    "native_samples": 5952,
     "unmatched_native_timestamps": 0,
     "broken_segments": [],
     "metric_labels": [
@@ -504,10 +507,10 @@
     ]
   },
   "code_sha256": {
-    "REPRODUCE.md": "4aacc6d1ad26ac2c38789e9b104c53b6054e9dbbd6be8156bc71de9e632d8d9d",
+    "REPRODUCE.md": "3af81c7a392e3dc5c32530019379e26d73e68f04035ab7a09dc8810d5fe0b248",
     "START-HERE.md": "099f6040c35c4fe204a01c8a5b35675432f108b3dd5d6c120196862bbc45f967",
     "adaptive.py": "228da9dd94cb133b47a5687eab5791463cd19b212a8ea6c21366100ec903e930",
-    "analysis.py": "b45264467342ea3cba9ea69cbe16fe15746e4c56436615e413fcac477cc955be",
+    "analysis.py": "dc4a6a987843f6fbcad6d87db5ff11ed70d027aa41cb3be5b99813d201297288",
     "baseline-plan.csv": "88a03bd7b79e0beee90367ac9724606c0d7707f82d1fbc36a7fe4490c9627a3d",
     "baseline_controller.py": "4b3eb817969cf8fb6a7974e5753d4e6705f3467be1089825799dfecdcf7cbb4c",
     "campaign.py": "b193f85e5824794112e432b28dd2d56745e6513dbc28b89b6ed24bdf7f0edd0b",
@@ -515,10 +518,32 @@
     "checkout/work.go": "24ec602707d1ac0465b8ca7a78dc32fde9743331446c90655cfc3916df22b2a6",
     "checkout/work_test.go": "a75ef47363de51d7544916b2ee2476a06fefde5f2825561b1bba1e74c53909d4",
     "deployment.py": "d5423949f79a9ce51812837a5422ce0fb6f337faed612632cf9932cd32c1ee66",
+    "incident_audit.py": "af797c936e4309efae5cb6102364d13f2e6112be4709c407597f93c3fd955323",
     "package_trace.py": "910fc8c5653f96b06dc5c09c105a6eb63b42d352c6f6e68b1f8794657babf755",
     "study.py": "3b9ca99a88a42d2f0a60c9d995d16854b849a8895a42ebbfe6d1ee62b8a3c44e",
     "supervise.py": "a305060eb357ab2d0e25c4a50b25f3cc1c5efc52a1db6987e90b2fab82afb193",
     "test_adaptive.py": "d17aa7820fa7f732d91be5b7fd05c57cb9d07939dcf9765ced4c6fc33eaab6d2",
     "watchdog.py": "1e6b42b3b9454b6f3fcf65e87aae1600137ae18072742c37c9c3ab9afb8f4cc1"
+  },
+  "original_automatic_completion_epoch": 1797310374.8658476,
+  "incident_evidence_sha256": "aa3e7fa703991c42e214b7967b361b6eb7296635f7925f0bddc9af8bd7f6f272",
+  "counts": {
+    "baseline-results.csv": {
+      "ok": 80
+    },
+    "test-results.csv": {
+      "ok": 128,
+      "functional": 1,
+      "infrastructure": 2,
+      "not_run": 253
+    },
+    "calibration-results.csv": {
+      "ok": 20
+    },
+    "decisions.csv": {
+      "valid": 48,
+      "invalid": 2,
+      "not_run": 94
+    }
   }
 }

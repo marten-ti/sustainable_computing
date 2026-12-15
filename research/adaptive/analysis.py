@@ -346,7 +346,8 @@ class Analysis:
             change = math.expm1(effect_array.mean()) if n else None
             effect_range = interval(np.expm1(effect_array[rng.integers(0, n, size=(BOOTSTRAPS, n))].mean(axis=1))) if n >= 2 else (None, None)
             costs = [r['full_decision_package_j'] for r in incurred if r['full_decision_package_j'] is not None]
-            min_cost, max_cost = np.percentile(costs, [10, 90]) if costs else (None, None)
+            complete_costs = [r['full_decision_package_j'] for r in valid if r['full_decision_package_j'] is not None]
+            min_cost, max_cost = np.percentile(complete_costs, [10, 90]) if complete_costs else (None, None)
             invalid = attempted - n
             elapsed = mean([r['full_decision_s'] for r in incurred])
             cost = mean(costs)
@@ -359,6 +360,9 @@ class Analysis:
                 wall_covered=sum(r['full_decision_s'] is not None for r in incurred),
                 full_decision_wall_s_sum=sum(r['full_decision_s'] for r in incurred if r['full_decision_s'] is not None),
                 full_decision_package_j_sum=sum(costs) if costs else None,
+                complete_valid_wall_s=mean([r['full_decision_s'] for r in valid]),
+                complete_valid_package_j=mean(complete_costs),
+                valid_energy_covered=len(complete_costs),
                 package_j=cost, package_j_per_100=100 * cost if cost is not None else None,
                 energy_covered=len(costs), cost_p10=min_cost, cost_p90=max_cost,
                 ref_j_per_checkout=mean([r['ref_j_per_checkout'] for r in valid]),
@@ -416,7 +420,7 @@ class Analysis:
                         denom = prevalence * q_ * fixed * energy_ref * r_
                         return cost_ / denom if denom > 0 else math.inf
 
-                    c = cost(aa['package_j'], ab['package_j'], q, alpha)
+                    c = cost(aa['complete_valid_package_j'], ab['complete_valid_package_j'], q, alpha)
                     lo = cost(aa['cost_p10'], ab['cost_p10'], ab['exact_lower'], aa['exact_lower'])
                     hi = cost(aa['cost_p90'], ab['cost_p90'], ab['exact_upper'], aa['exact_upper'])
                     self.scenarios.append(dict(duration_s=t, pairs=k, prevalence=prevalence, fraction_fixed=fixed,
@@ -471,7 +475,8 @@ class Analysis:
             ('Adaptive policy selection', at('selection_start'), at('selection_end')),
             ('Tuning and confirmation only', at('calibration_start'), at('calibration_end')),
             ('Independent decisions including inter-decision waits and scoring', at('test_start'), at('test_end_after_score')),
-            ('Restoration and final analysis through trace cutoff', at('test_end_after_score'), end),
+            ('Restoration', at('test_end_after_score'), at('restored')),
+            ('Post-restoration verification and reporting through trace cutoff', at('restored'), end),
         ]
         rows = [dict(period=name, begin_epoch=a, end_epoch=b, wall_s=b-a if a and b else None,
                      package_j=self.energy(a, b)) for name, a, b in bounds]
@@ -523,8 +528,8 @@ class Analysis:
             aa = next(s for s in self.policy if s['comparison'] == 'AA' and
                       (s['duration_s'], s['pairs']) == (r['duration_s'], r['pairs']))
             if aa['rate'] is not None and r['rate'] >= .8 and aa['rate'] <= .05:
-                prospect.append((mean([r['wall_s'], aa['wall_s']]) or math.inf,
-                                 mean([r['package_j'], aa['package_j']]), r))
+                prospect.append((mean([r['complete_valid_wall_s'], aa['complete_valid_wall_s']]) or math.inf,
+                                 mean([r['complete_valid_package_j'], aa['complete_valid_package_j']]), r))
         winner = min(prospect, key=lambda x: (x[0], x[2]['duration_s'], x[2]['pairs'])) if prospect else None
         r_point, r_low, r_high = (ratio.get(key) for key in ('estimate', 'lower_95', 'upper_95'))
         if r_point is None or not math.isfinite(r_point):
@@ -543,7 +548,7 @@ class Analysis:
         observed = ', '.join(f"{r['duration_s']} s × {r['pairs']} {r['comparison']} {r['alerts']}/{r['valid']}"
                              for r in self.policy if r['valid'])
         nomination = (f"**{winner[2]['duration_s']} s × {winner[2]['pairs']} per arm**, averaging roughly "
-                      f"{fmt(winner[0], 1)} s and {fmt(winner[1], 0)} package J per decision across A/A and A/B. "
+                      f"{fmt(winner[0], 1)} s and {fmt(winner[1], 0)} package J per complete decision across A/A and A/B. "
                       "It met both point targets and had the lowest mean observed wall cost among qualifying policies."
                       if winner else 'No policy qualified for nomination under the two observed point targets.')
         restoration = ('Verified original checkout spec, running image IDs, application readiness and frontend health.'
@@ -588,6 +593,10 @@ class Analysis:
             'and its raw location. journal.jsonl additionally records interrupted and planned work, switch acknowledgements, '
             'cutoff discrepancies, stage boundaries and retry reasons.', '',
         ]
+        incident = self.data / 'incident.md'
+        if incident.exists():
+            lines[lines.index('## Execution and accounting') + 2:lines.index('## Execution and accounting') + 2] = [
+                incident.read_text().rstrip(), '']
         if smoke:
             three, five = smoke['three'], smoke['five']
             lines += [
@@ -758,23 +767,28 @@ class Analysis:
                   'as screening decisions and use a separate validation campaign.', '',
                   '## Experiment 4. Decision cost and illustrative break-even', '']
         if self.policy:
-            lines += [table(['Policy', 'Type', 'Full s/decision', 'Wall s/100', 'Package J/decision', 'Package J/100',
-                             'Cost trace coverage'],
-                            [(f"{r['duration_s']} s × {r['pairs']}", r['comparison'], fmt(r['wall_s']),
-                              fmt(r['wall_s_per_100'], 0), fmt(r['package_j'], 0), fmt(r['package_j_per_100'], 0),
+            def scale(value):
+                return value * 100 if value is not None else None
+            lines += [table(['Policy', 'Type', 'Valid s/decision', 'Valid wall s/100', 'Valid package J/decision',
+                             'Valid package J/100', 'All attempts wall s', 'All attempts package J', 'Cost trace coverage'],
+                            [(f"{r['duration_s']} s × {r['pairs']}", r['comparison'],
+                              fmt(r['complete_valid_wall_s']), fmt(scale(r['complete_valid_wall_s']), 0),
+                              fmt(r['complete_valid_package_j'], 0), fmt(scale(r['complete_valid_package_j']), 0),
+                              fmt(r['full_decision_wall_s_sum'], 0), fmt(r['full_decision_package_j_sum'], 0),
                               f"{r['energy_covered']}/{r['attempted']}") for r in self.policy]), '']
         lines += ['Full decision cost covers readiness, arm switches, startup, warm-up, measured windows, guards, '
                   'collection, and replays within the decision. Measured-window joules remain separately available '
-                  'in the run data. The per-100 values scale the observed mean decision cost. '
-                  'Selection, deployment, calibration and scoring are separately timed in the job intervals.', '',
-                  'The illustrative per-change model uses the observed gross package joules as a proxy for incremental '
-                  'test cost and charges one same-policy recheck per initial alert. It assumes that the fraction fixed '
+                  'in the run data. The per-decision and per-100 values use full valid decisions. All-attempt totals '
+                  'include the partial decisions and their costs. Selection, deployment, calibration and scoring '
+                  'are separately timed in the job intervals.', '',
+                  'The illustrative per-change model uses the gross package joules of complete decisions as a proxy for '
+                  'incremental test cost and charges one same-policy recheck per initial alert. It assumes that the fraction fixed '
                   'includes follow-up triage, that each change triggers one decision, and that the observed real and '
                   'sham alert rates apply at the corresponding achieved shift. Local reference joules per checkout '
                   'stand in for unknown production energy. Break-even operations equal cost per change divided by '
                   'regression prevalence × detection probability × fraction fixed × reference energy per operation '
                   '× achieved fractional regression. The favorable and adverse columns combine decision-cost '
-                  'percentiles, alert limits and achieved-effect limits as scenarios rather than joint confidence bounds.', '']
+                  'percentiles, alert limits and achieved-effect limits. They are illustrative scenarios.', '']
         def operations(x):
             return 'No finite payback' if x is not None and math.isinf(x) else fmt(x, 0)
         if self.scenarios:
@@ -789,6 +803,8 @@ class Analysis:
                   '- Validate the chosen alert rule on unseen sessions, a wider range of hosts and several realistic '
                   'regression classes. With zero false alerts, at least 72 independent A/A decisions are needed for a '
                   'two-sided exact 95% upper limit under 5%. Dependence or one false alert requires more evidence.',
+                  '- Establish why the currency and payment containers were killed before another long campaign. '
+                  'Keep container lifecycle evidence alongside the next run journal.', '',
                   '- Replicate the 120 s and 300 s contrast across independent sessions and prespecify a practical '
                   'stability margin. Track throughput and latency as co-outcomes when changing the generator or load.',
                   '- Measure production operations and wall-plug or whole-machine energy separately. The co-located '

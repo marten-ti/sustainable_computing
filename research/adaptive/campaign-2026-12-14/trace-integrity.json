@@ -1,10 +1,10 @@
 {
   "requested_start_epoch": 1797282120,
-  "requested_end_epoch": 1797310350.2846367,
+  "requested_end_epoch": 1797311860.5353472,
   "first_epoch": 1797282106.422,
-  "last_epoch": 1797310356.422,
-  "interval_package_j": 1152669.4167715998,
-  "native_samples": 5650,
+  "last_epoch": 1797311866.422,
+  "interval_package_j": 1160277.324101389,
+  "native_samples": 5952,
   "unmatched_native_timestamps": 0,
   "broken_segments": [],
   "metric_labels": [

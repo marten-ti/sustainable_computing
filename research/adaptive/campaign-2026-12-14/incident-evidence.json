@@ -1,0 +1,129 @@
+{
+  "audited_epoch": 1797311846.8287146,
+  "changed_non_checkout_pods": {
+    "currencyservice": {
+      "test": {
+        "pod": "currencyservice-7bbd4b79d9-qg8dz",
+        "uid": "95d5438d-001a-46fc-b842-44661809ac20",
+        "node": "debian-1305-trixie-amd64-base",
+        "containers": [
+          {
+            "name": "server",
+            "image": "us-central1-docker.pkg.dev/google-samples/microservices-demo/currencyservice:v0.10.4",
+            "imageID": "us-central1-docker.pkg.dev/google-samples/microservices-demo/currencyservice@sha256:475209eabe92828ec843d24dce59738cfe48def54eadcca807b26c0fd39158db",
+            "restartCount": 6
+          }
+        ]
+      },
+      "restored": {
+        "pod": "currencyservice-7bbd4b79d9-qg8dz",
+        "uid": "95d5438d-001a-46fc-b842-44661809ac20",
+        "node": "debian-1305-trixie-amd64-base",
+        "containers": [
+          {
+            "name": "server",
+            "image": "us-central1-docker.pkg.dev/google-samples/microservices-demo/currencyservice:v0.10.4",
+            "imageID": "us-central1-docker.pkg.dev/google-samples/microservices-demo/currencyservice@sha256:475209eabe92828ec843d24dce59738cfe48def54eadcca807b26c0fd39158db",
+            "restartCount": 7
+          }
+        ]
+      },
+      "last_termination": [
+        {
+          "reason": "Error",
+          "exitCode": 137,
+          "startedAt": "2026-12-11T09:47:41Z",
+          "finishedAt": "2026-12-15T04:47:40Z",
+          "signal": null,
+          "containerID": "containerd://1ce51b9f9216b5ccdf4557a4d940b969d40bab0034757c21fb4a6e78ae399434"
+        }
+      ]
+    },
+    "paymentservice": {
+      "test": {
+        "pod": "paymentservice-674685857f-fx6hj",
+        "uid": "d2522798-3eb1-4d63-bbea-7fc6f8da626d",
+        "node": "debian-1305-trixie-amd64-base",
+        "containers": [
+          {
+            "name": "server",
+            "image": "us-central1-docker.pkg.dev/google-samples/microservices-demo/paymentservice:v0.10.4",
+            "imageID": "us-central1-docker.pkg.dev/google-samples/microservices-demo/paymentservice@sha256:38912ba85fabc875a57cf981a691cfd3dca96c500ffd03b276bbf65ab6e98d08",
+            "restartCount": 6
+          }
+        ]
+      },
+      "restored": {
+        "pod": "paymentservice-674685857f-fx6hj",
+        "uid": "d2522798-3eb1-4d63-bbea-7fc6f8da626d",
+        "node": "debian-1305-trixie-amd64-base",
+        "containers": [
+          {
+            "name": "server",
+            "image": "us-central1-docker.pkg.dev/google-samples/microservices-demo/paymentservice:v0.10.4",
+            "imageID": "us-central1-docker.pkg.dev/google-samples/microservices-demo/paymentservice@sha256:38912ba85fabc875a57cf981a691cfd3dca96c500ffd03b276bbf65ab6e98d08",
+            "restartCount": 7
+          }
+        ]
+      },
+      "last_termination": [
+        {
+          "reason": "Error",
+          "exitCode": 137,
+          "startedAt": "2026-12-11T09:48:03Z",
+          "finishedAt": "2026-12-15T04:48:12Z",
+          "signal": null,
+          "containerID": "containerd://04ff75441711fef36e9a6659635a649493f061fca61dfa919e0d349207f7d6db"
+        }
+      ]
+    }
+  },
+  "functional_runs": [
+    {
+      "run_id": "night1-test-b009-t0129-attempt1",
+      "measured_start_epoch": 1797310020.9698238,
+      "measured_end_epoch": 1797310320.9698238,
+      "requests": 104879,
+      "failures": 12162,
+      "failed_fraction": 0.11596220406373059,
+      "failed_operations": {
+        "add_to_cart": {
+          "count": 1,
+          "first_epoch": 1797310060.4434822,
+          "last_epoch": 1797310060.4434822
+        },
+        "checkout": {
+          "count": 277,
+          "first_epoch": 1797310091.8238008,
+          "last_epoch": 1797310097.235231
+        },
+        "home": {
+          "count": 11883,
+          "first_epoch": 1797310060.444301,
+          "last_epoch": 1797310065.855963
+        },
+        "product": {
+          "count": 1,
+          "first_epoch": 1797310060.4431987,
+          "last_epoch": 1797310060.4431987
+        }
+      },
+      "retrospective_prometheus": "collector/results/night1-test-b009-t0129-attempt1/prometheus_retrospective.json",
+      "runtime_entries": [
+        "2026-12-15T04:47:35+00:00 Debian-1305-trixie-amd64-base microk8s.daemon-containerd[13793]: time=\"2026-12-15T05:47:35.296192209+01:00\" level=info msg=\"StopContainer for \\\"1ce51b9f9216b5ccdf4557a4d940b969d40bab0034757c21fb4a6e78ae399434\\\" with timeout 5 (s)\"",
+        "2026-12-15T04:47:35+00:00 Debian-1305-trixie-amd64-base microk8s.daemon-containerd[13793]: time=\"2026-12-15T05:47:35.296783377+01:00\" level=info msg=\"Stop container \\\"1ce51b9f9216b5ccdf4557a4d940b969d40bab0034757c21fb4a6e78ae399434\\\" with signal terminated\"",
+        "2026-12-15T04:47:40+00:00 Debian-1305-trixie-amd64-base microk8s.daemon-containerd[13793]: time=\"2026-12-15T05:47:40.303849473+01:00\" level=info msg=\"Kill container \\\"1ce51b9f9216b5ccdf4557a4d940b969d40bab0034757c21fb4a6e78ae399434\\\"\"",
+        "2026-12-15T04:47:40+00:00 Debian-1305-trixie-amd64-base microk8s.daemon-containerd[13793]: time=\"2026-12-15T05:47:40.662289699+01:00\" level=info msg=\"received container exit event container_id:\\\"1ce51b9f9216b5ccdf4557a4d940b969d40bab0034757c21fb4a6e78ae399434\\\" id:\\\"1ce51b9f9216b5ccdf4557a4d940b969d40bab0034757c21fb4a6e78ae399434\\\" pid:1578422 exit_status:137 exited_at:{seconds:1797310060 nanos:662142294}\"",
+        "2026-12-15T04:47:41+00:00 Debian-1305-trixie-amd64-base microk8s.daemon-containerd[13793]: time=\"2026-12-15T05:47:41.636569331+01:00\" level=info msg=\"StopContainer for \\\"1ce51b9f9216b5ccdf4557a4d940b969d40bab0034757c21fb4a6e78ae399434\\\" returns successfully\"",
+        "2026-12-15T04:48:06+00:00 Debian-1305-trixie-amd64-base microk8s.daemon-containerd[13793]: time=\"2026-12-15T05:48:06.662700058+01:00\" level=info msg=\"StopContainer for \\\"04ff75441711fef36e9a6659635a649493f061fca61dfa919e0d349207f7d6db\\\" with timeout 5 (s)\"",
+        "2026-12-15T04:48:06+00:00 Debian-1305-trixie-amd64-base microk8s.daemon-containerd[13793]: time=\"2026-12-15T05:48:06.663733903+01:00\" level=info msg=\"Stop container \\\"04ff75441711fef36e9a6659635a649493f061fca61dfa919e0d349207f7d6db\\\" with signal terminated\"",
+        "2026-12-15T04:48:11+00:00 Debian-1305-trixie-amd64-base microk8s.daemon-containerd[13793]: time=\"2026-12-15T05:48:11.671468158+01:00\" level=info msg=\"Kill container \\\"04ff75441711fef36e9a6659635a649493f061fca61dfa919e0d349207f7d6db\\\"\"",
+        "2026-12-15T04:48:12+00:00 Debian-1305-trixie-amd64-base microk8s.daemon-containerd[13793]: time=\"2026-12-15T05:48:12.098257691+01:00\" level=info msg=\"received container exit event container_id:\\\"04ff75441711fef36e9a6659635a649493f061fca61dfa919e0d349207f7d6db\\\" id:\\\"04ff75441711fef36e9a6659635a649493f061fca61dfa919e0d349207f7d6db\\\" pid:1579025 exit_status:137 exited_at:{seconds:1797310092 nanos:98092048}\"",
+        "2026-12-15T04:48:13+00:00 Debian-1305-trixie-amd64-base microk8s.daemon-containerd[13793]: time=\"2026-12-15T05:48:13.182366487+01:00\" level=info msg=\"StopContainer for \\\"04ff75441711fef36e9a6659635a649493f061fca61dfa919e0d349207f7d6db\\\" returns successfully\""
+      ],
+      "kubelet_entries": [
+        "2026-12-15T04:47:43+00:00 Debian-1305-trixie-amd64-base microk8s.daemon-kubelite[15106]: I1215 05:47:43.207239   15106 status_manager.go:462] \"Container readiness changed for unknown container\" pod=\"online-boutique/currencyservice-7bbd4b79d9-qg8dz\" containerID=\"containerd://1ce51b9f9216b5ccdf4557a4d940b969d40bab0034757c21fb4a6e78ae399434\""
+      ]
+    }
+  ]
+}
