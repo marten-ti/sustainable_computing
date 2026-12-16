@@ -67,7 +67,9 @@ def main():
                     break
                 time.sleep(3)
             assert (RUN/'design.ready').exists()
-            if (RUN/"followup.json").exists():
+            if (RUN/'transfer.json').exists():
+                from workload import conduct
+            elif (RUN/"followup.json").exists():
                 from confirm import conduct
             else:
                 from design import conduct

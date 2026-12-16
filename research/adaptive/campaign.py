@@ -199,7 +199,7 @@ class Campaign:
             verified = row['arm']
             launch = self.event('load_start', run_id=rid, verified_arm=verified,
                                 temperature=self.experiment.temperatures(), activation=acknowledgement)
-            s = self.experiment.one_run(self.args, rid, self.stage, seconds, 3, int(row['block']))
+            s = self.experiment.one_run(self.args, rid, self.stage, seconds, int(row.get('users', 3)), int(row['block']))
             post = self.arm_control.verify(acknowledgement) if self.arm_control else None
             self.verify_state()
             raw = json.loads((out / 'prometheus_raw.json').read_text())['metrics']
