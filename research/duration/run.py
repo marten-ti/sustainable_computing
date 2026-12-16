@@ -67,7 +67,10 @@ def main():
                     break
                 time.sleep(3)
             assert (RUN/'design.ready').exists()
-            from design import conduct
+            if (RUN/"followup.json").exists():
+                from confirm import conduct
+            else:
+                from design import conduct
             conduct()
         finally:
             cleanup()

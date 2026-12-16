@@ -34,7 +34,10 @@ class DurationCampaign(Campaign):
         if result['status']!='ok':
             self.verify_state()
             if result['status']=='functional':
-                raise Halt('Functional failure, stopping without replay')
+                if self.stage!='validation':
+                    raise Halt('Functional failure outside validation')
+                deployment.verify_shopping(self.args.host)
+                self.event('functional_review',failed=row['id'],health_check='passed',replay=False)
         return result
 
 
@@ -107,7 +110,15 @@ def conduct():
     c.gate()
     c.pin_state()
     schedule=plan()
-    study.write(DATA/'plan.csv',schedule)
+    resume=(RUN/'continue.json').exists()
+    if resume:
+        freeze=json.loads((DATA/'frozen.json').read_text())
+        assert hashlib.sha256((DATA/'plan.csv').read_bytes()).hexdigest()==freeze['plan_sha256']
+        assert study.read(DATA/'plan.csv')==[{k:str(v) for k,v in x.items()} for x in schedule]
+        start=json.loads((RUN/'continue.json').read_text())['start_block']
+    else:
+        study.write(DATA/'plan.csv',schedule)
+        start=1
     c.event('frozen_design',protocol_hash=hashlib.sha256((HERE/'PROTOCOL.md').read_bytes()).hexdigest())
     deployment.install(RUN)
     c.arm_control=deployment.ArmControl(RUN/'variant')
@@ -120,13 +131,13 @@ def conduct():
     smoke=next(r for r in reversed([json.loads(s) for s in (DATA/'journal.jsonl').read_text().splitlines()])
                if r['event']=='run_end')
     assert smoke['failures']==0 and smoke['peak_cpu_fraction']<=.75 and smoke['p95_latency_ms']<100
-    params=calibrate(c)
+    params=freeze['k'] if resume else calibrate(c)
     c.stage='validation'
     results={}
     c.export_all=results
     c.event('validation_started',k=params)
     try:
-        for block in range(1,13):
+        for block in range(start,13):
             rows=[r for r in schedule if r['block']==block]
             if not c.fits(rows):
                 c.event('deadline_stop',next_block=block)
