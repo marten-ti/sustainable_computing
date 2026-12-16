@@ -1,0 +1,19 @@
+{
+  "k": {
+    "low": 139,
+    "high": 176,
+    "sham": 0,
+    "mid": 158
+  },
+  "confirmed": {
+    "low": 0.04365258381880771,
+    "high": 0.05466681888752866
+  },
+  "threshold": 0.05,
+  "plan_sha256": "362fa848a2af1df9f8ad56ef1d415e3349ce0abe2a129c49be9461dc922fcfe5",
+  "epoch": 1797342959.6693842,
+  "parent_plan_sha256": "ffc300a9697ecc2edcf6756d6f1b3e2f915c787820cae59a4f5e1765cbc12ba2",
+  "policy_epoch": 1797380987.535882,
+  "recheck_above": 0.04,
+  "seconds": 45
+}

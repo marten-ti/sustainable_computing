@@ -1,0 +1,196 @@
+{
+  "result": "abstain",
+  "seconds": null,
+  "curve": [
+    {
+      "seconds": 10,
+      "wall_s": 77.74460377153973,
+      "joules": 3197.982200298607,
+      "low": {
+        "n": 53,
+        "alerts": 13,
+        "rate": 0.24528301886792453,
+        "criterion": 0.3828246582268734
+      },
+      "high": {
+        "n": 34,
+        "alerts": 25,
+        "rate": 0.7352941176470589,
+        "criterion": 0.5563846316948934
+      },
+      "sustained": false,
+      "eligible": false
+    },
+    {
+      "seconds": 15,
+      "wall_s": 87.74460377153973,
+      "joules": 3631.064847156709,
+      "low": {
+        "n": 53,
+        "alerts": 10,
+        "rate": 0.18867924528301888,
+        "criterion": 0.3197243523420625
+      },
+      "high": {
+        "n": 34,
+        "alerts": 26,
+        "rate": 0.7647058823529411,
+        "criterion": 0.5882921580928333
+      },
+      "sustained": false,
+      "eligible": false
+    },
+    {
+      "seconds": 20,
+      "wall_s": 97.74460377153973,
+      "joules": 4064.6862933771954,
+      "low": {
+        "n": 53,
+        "alerts": 9,
+        "rate": 0.16981132075471697,
+        "criterion": 0.2980216681054024
+      },
+      "high": {
+        "n": 34,
+        "alerts": 27,
+        "rate": 0.7941176470588235,
+        "criterion": 0.6210222514603168
+      },
+      "sustained": false,
+      "eligible": false
+    },
+    {
+      "seconds": 30,
+      "wall_s": 117.74460377153973,
+      "joules": 4931.789706292636,
+      "low": {
+        "n": 53,
+        "alerts": 8,
+        "rate": 0.1509433962264151,
+        "criterion": 0.2759211788547169
+      },
+      "high": {
+        "n": 34,
+        "alerts": 29,
+        "rate": 0.8529411764705882,
+        "criterion": 0.6894342696048746
+      },
+      "sustained": false,
+      "eligible": false
+    },
+    {
+      "seconds": 45,
+      "wall_s": 147.74460377153972,
+      "joules": 6231.54799649924,
+      "low": {
+        "n": 53,
+        "alerts": 6,
+        "rate": 0.11320754716981132,
+        "criterion": 0.23028991637086313
+      },
+      "high": {
+        "n": 34,
+        "alerts": 29,
+        "rate": 0.8529411764705882,
+        "criterion": 0.6894342696048746
+      },
+      "sustained": false,
+      "eligible": false
+    },
+    {
+      "seconds": 60,
+      "wall_s": 177.74460377153972,
+      "joules": 7531.352837029989,
+      "low": {
+        "n": 53,
+        "alerts": 4,
+        "rate": 0.07547169811320754,
+        "criterion": 0.18210783638486017
+      },
+      "high": {
+        "n": 34,
+        "alerts": 28,
+        "rate": 0.8235294117647058,
+        "criterion": 0.6546848689318661
+      },
+      "sustained": false,
+      "eligible": false
+    },
+    {
+      "seconds": 70,
+      "wall_s": 197.74460377153972,
+      "joules": 8398.07104520571,
+      "low": {
+        "n": 53,
+        "alerts": 4,
+        "rate": 0.07547169811320754,
+        "criterion": 0.18210783638486017
+      },
+      "high": {
+        "n": 34,
+        "alerts": 30,
+        "rate": 0.8823529411764706,
+        "criterion": 0.7254965128576445
+      },
+      "sustained": false,
+      "eligible": false
+    },
+    {
+      "seconds": 80,
+      "wall_s": 217.74460377153972,
+      "joules": 9264.639688755922,
+      "low": {
+        "n": 53,
+        "alerts": 4,
+        "rate": 0.07547169811320754,
+        "criterion": 0.18210783638486017
+      },
+      "high": {
+        "n": 34,
+        "alerts": 30,
+        "rate": 0.8823529411764706,
+        "criterion": 0.7254965128576445
+      },
+      "sustained": false,
+      "eligible": false
+    },
+    {
+      "seconds": 90,
+      "wall_s": 237.74460377153972,
+      "joules": 10130.929899081348,
+      "low": {
+        "n": 53,
+        "alerts": 4,
+        "rate": 0.07547169811320754,
+        "criterion": 0.18210783638486017
+      },
+      "high": {
+        "n": 34,
+        "alerts": 32,
+        "rate": 0.9411764705882353,
+        "criterion": 0.8032267906644245
+      },
+      "sustained": false,
+      "eligible": false
+    },
+    {
+      "seconds": 100,
+      "wall_s": 257.74460377153974,
+      "joules": 10997.095183412699,
+      "low": {
+        "n": 53,
+        "alerts": 4,
+        "rate": 0.07547169811320754,
+        "criterion": 0.18210783638486017
+      },
+      "high": {
+        "n": 34,
+        "alerts": 31,
+        "rate": 0.9117647058823529,
+        "criterion": 0.7632247257130624
+      },
+      "sustained": false,
+      "eligible": false
+    }
+  ]
+}

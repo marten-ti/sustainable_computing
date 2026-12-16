@@ -1,0 +1,56 @@
+{
+  "revision": "7c160ea4f22d1583f98e53f891f5136c3caf14d9",
+  "kernel": "6.12.94+deb13-amd64",
+  "host": "Debian-1305-trixie-amd64-base",
+  "python": "3.13.5 (main, Aug 10 2026, 12:06:59) [GCC 14.2.0]",
+  "go": {
+    "go_version": "go1.23.4",
+    "go_archive_sha256": "6924efde5de86fe277676e929dc9917d466efa02fb934197bc2eba35d5680971",
+    "upstream_revision": "5f4ccc7d1c4312c72e97cba777c4f6a586026e59",
+    "upstream_main_sha256": "862b2c7bba24205db7ed81ec8af7fd9abb960245e3df1c56a1b497d34d4b39c0",
+    "binary_sha256": "8bb03f4acc3b4b9995a209f245a90e69dd06c224f8e78eeb16ed9282007e336d"
+  },
+  "versions": {
+    "locust": "2.47.0",
+    "scipy": "1.18.1",
+    "numpy": "2.5.5",
+    "matplotlib": "3.11.2"
+  },
+  "governor": "powersave",
+  "session": "C",
+  "clock": {
+    "start_epoch": 1797380647.0037515,
+    "deadline_epoch": 1797406200.0,
+    "deadline_monotonic": 2566819.9246201515,
+    "boot_id": "d01139df-bbae-4654-9117-94525adf40dd"
+  },
+  "cpu": "Intel Core i7-6700 at 3.40 GHz",
+  "placement": "single node with local Locust",
+  "frequency_hz": 1,
+  "run_directory": "/root/Documents/Codex/2026-12-14/files-mentioned-by-the-user-adaptive/work/duration-20261216-confirm",
+  "controller_sources": {
+    "run.py": {
+      "revision": "2cbb4ad",
+      "sha256": "cb8a0e3af2fad506d0a5b3a4408ffa6d418a972cb4c0a59a7ef1ce96a3268b6b"
+    },
+    "control.py": {
+      "revision": "2cbb4ad",
+      "sha256": "d2ed76c043863eacc8d9ef531270698e6c5951fe89249b2501efb984eed20278"
+    },
+    "design.py": {
+      "revision": "2cbb4ad",
+      "sha256": "3951465b339d8f693671400f291143cf85c5a73b5fdfd520b2af43c4bde93976"
+    },
+    "confirm.py": {
+      "revision": "2cbb4ad",
+      "sha256": "d9d57225222f67028ae752603971c177d365727f2324848a653681b9db20bee1"
+    }
+  },
+  "collector_sha256": {
+    "pipeline.py": "c7280ca2334fb499661544ea8dd9d9802b5582923e6b6e4802f84c8ac22fb5de",
+    "research/experiment.py": "154740bc2c2c8a74ce4db3264e27501cdffe3a2ee6263f984b53db864b6469e3",
+    "locustfile.py": "d140e0f482cd7bc1beb1964417a0d76cd992eae0cc4a6274d222d939e37e1b14",
+    "requirements.lock.txt": "1e862377e65ee78c05fca114102021f645e55fe55ab28b8f06feb15050270e24"
+  },
+  "notes": "The initial environment snapshot refers to session A. These controller revisions supersede its hashes. Deployment manifests and binary settings are excluded."
+}

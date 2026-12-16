@@ -1,0 +1,145 @@
+{
+  "adservice": {
+    "pod": "adservice-7c58d4945c-vkgnj",
+    "uid": "c61108c7-a2b9-455f-b6c2-6bb02633e059",
+    "node": "debian-1305-trixie-amd64-base",
+    "containers": [
+      {
+        "name": "server",
+        "image": "us-central1-docker.pkg.dev/google-samples/microservices-demo/adservice:v0.10.4",
+        "imageID": "us-central1-docker.pkg.dev/google-samples/microservices-demo/adservice@sha256:5a6092151983bf98a05279ff5a64ae82e18f872a3a14b5eddd35da16434e20b8",
+        "restartCount": 0
+      }
+    ]
+  },
+  "cartservice": {
+    "pod": "cartservice-987688946-4k577",
+    "uid": "00d7e333-79a8-490f-87af-15d4e88d5041",
+    "node": "debian-1305-trixie-amd64-base",
+    "containers": [
+      {
+        "name": "server",
+        "image": "us-central1-docker.pkg.dev/google-samples/microservices-demo/cartservice:v0.10.4",
+        "imageID": "us-central1-docker.pkg.dev/google-samples/microservices-demo/cartservice@sha256:a48c617b36f12d755486b58feb4e04beeadf20216a017c4dbe5002c3bcd345b8",
+        "restartCount": 0
+      }
+    ]
+  },
+  "checkoutservice": {
+    "pod": "checkoutservice-745d4c484c-sfg26",
+    "uid": "91ec1933-20a3-44e6-9625-c243f91680e7",
+    "node": "debian-1305-trixie-amd64-base",
+    "containers": [
+      {
+        "name": "server",
+        "image": "us-central1-docker.pkg.dev/google-samples/microservices-demo/checkoutservice:v0.10.4",
+        "imageID": "us-central1-docker.pkg.dev/google-samples/microservices-demo/checkoutservice@sha256:51774b1e98dc0454ffcf3782f8a092ac5c440cbeaea25e1e0e416c92c7ba7b5b",
+        "restartCount": 0
+      }
+    ]
+  },
+  "currencyservice": {
+    "pod": "currencyservice-7bbd4b79d9-qg8dz",
+    "uid": "95d5438d-001a-46fc-b842-44661809ac20",
+    "node": "debian-1305-trixie-amd64-base",
+    "containers": [
+      {
+        "name": "server",
+        "image": "us-central1-docker.pkg.dev/google-samples/microservices-demo/currencyservice:v0.10.4",
+        "imageID": "us-central1-docker.pkg.dev/google-samples/microservices-demo/currencyservice@sha256:475209eabe92828ec843d24dce59738cfe48def54eadcca807b26c0fd39158db",
+        "restartCount": 7
+      }
+    ]
+  },
+  "emailservice": {
+    "pod": "emailservice-9fd879dc9-4gm8p",
+    "uid": "03df2e10-13fe-4497-87a9-e896defea0c2",
+    "node": "debian-1305-trixie-amd64-base",
+    "containers": [
+      {
+        "name": "server",
+        "image": "us-central1-docker.pkg.dev/google-samples/microservices-demo/emailservice:v0.10.4",
+        "imageID": "us-central1-docker.pkg.dev/google-samples/microservices-demo/emailservice@sha256:17cffb78f3d8383b0ee1ad8875fc0ef87b920a912302995ad127a5585f2160e2",
+        "restartCount": 0
+      }
+    ]
+  },
+  "frontend": {
+    "pod": "frontend-7587bd6676-f7zcs",
+    "uid": "5b675728-3500-407f-b319-c0a4154eb603",
+    "node": "debian-1305-trixie-amd64-base",
+    "containers": [
+      {
+        "name": "server",
+        "image": "us-central1-docker.pkg.dev/google-samples/microservices-demo/frontend:v0.10.4",
+        "imageID": "us-central1-docker.pkg.dev/google-samples/microservices-demo/frontend@sha256:4ed23083391deed59d3dab4a3c72d6c49120f6100f45593b87a537dc094397cd",
+        "restartCount": 0
+      }
+    ]
+  },
+  "paymentservice": {
+    "pod": "paymentservice-674685857f-fx6hj",
+    "uid": "d2522798-3eb1-4d63-bbea-7fc6f8da626d",
+    "node": "debian-1305-trixie-amd64-base",
+    "containers": [
+      {
+        "name": "server",
+        "image": "us-central1-docker.pkg.dev/google-samples/microservices-demo/paymentservice:v0.10.4",
+        "imageID": "us-central1-docker.pkg.dev/google-samples/microservices-demo/paymentservice@sha256:38912ba85fabc875a57cf981a691cfd3dca96c500ffd03b276bbf65ab6e98d08",
+        "restartCount": 7
+      }
+    ]
+  },
+  "productcatalogservice": {
+    "pod": "productcatalogservice-c7bdb7f55-h8x2m",
+    "uid": "7c919d95-9b1c-41be-91b0-7498da60b5be",
+    "node": "debian-1305-trixie-amd64-base",
+    "containers": [
+      {
+        "name": "server",
+        "image": "us-central1-docker.pkg.dev/google-samples/microservices-demo/productcatalogservice:v0.10.4",
+        "imageID": "us-central1-docker.pkg.dev/google-samples/microservices-demo/productcatalogservice@sha256:efa78eeacc26d7de07388c9c3eb90aeb0dfa8324fce33deb157393d5c1f39119",
+        "restartCount": 0
+      }
+    ]
+  },
+  "recommendationservice": {
+    "pod": "recommendationservice-68845b76d7-wms7x",
+    "uid": "865587b7-e966-48ac-a6f6-6387e206d5c2",
+    "node": "debian-1305-trixie-amd64-base",
+    "containers": [
+      {
+        "name": "server",
+        "image": "us-central1-docker.pkg.dev/google-samples/microservices-demo/recommendationservice:v0.10.4",
+        "imageID": "us-central1-docker.pkg.dev/google-samples/microservices-demo/recommendationservice@sha256:3f6cf3f0625b56d05e49741202167d0fcaf6c065ef386f66307e3e1a9dc895b8",
+        "restartCount": 0
+      }
+    ]
+  },
+  "redis-cart": {
+    "pod": "redis-cart-7884dff47d-cgzbj",
+    "uid": "2fd70b63-9610-4d52-b89a-16a000fbed67",
+    "node": "debian-1305-trixie-amd64-base",
+    "containers": [
+      {
+        "name": "redis",
+        "image": "docker.io/library/redis:7.4.2-alpine",
+        "imageID": "docker.io/library/redis@sha256:02419de7eddf55aa5bcf49efb74e88fa8d931b4d77c07eff8a6b2144472b6952",
+        "restartCount": 0
+      }
+    ]
+  },
+  "shippingservice": {
+    "pod": "shippingservice-c86ff979f-gtljn",
+    "uid": "de14033f-d321-4cc5-85b3-13b1837ba01d",
+    "node": "debian-1305-trixie-amd64-base",
+    "containers": [
+      {
+        "name": "server",
+        "image": "us-central1-docker.pkg.dev/google-samples/microservices-demo/shippingservice:v0.10.4",
+        "imageID": "us-central1-docker.pkg.dev/google-samples/microservices-demo/shippingservice@sha256:ec32ef03a874640dbdceb7850327a3f38a7f20b06479be27786ff3fe25569ce2",
+        "restartCount": 0
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "fixed_users": 3,
+  "three": {
+    "run_id": "smoke-u3",
+    "users": 3,
+    "failures": 0,
+    "rps": 309.9,
+    "p95_latency_ms": 12.76172511279583,
+    "peak_node_cpu_fraction": 0.6785225718333847
+  },
+  "five": {
+    "run_id": "smoke-u5",
+    "users": 5,
+    "failures": 0,
+    "rps": 369.0,
+    "p95_latency_ms": 18.477146979421377,
+    "peak_node_cpu_fraction": 0.8005284017568043
+  },
+  "five_also_eligible": false,
+  "stock_selected": 3
+}

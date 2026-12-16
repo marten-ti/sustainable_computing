@@ -1,0 +1,38 @@
+{
+  "revision": "7c160ea4f22d1583f98e53f891f5136c3caf14d9",
+  "kernel": "6.12.94+deb13-amd64",
+  "host": "Debian-1305-trixie-amd64-base",
+  "python": "3.13.5 (main, Aug 10 2026, 12:06:59) [GCC 14.2.0]",
+  "go": {
+    "go_version": "go1.23.4",
+    "go_archive_sha256": "6924efde5de86fe277676e929dc9917d466efa02fb934197bc2eba35d5680971",
+    "upstream_revision": "5f4ccc7d1c4312c72e97cba777c4f6a586026e59",
+    "upstream_main_sha256": "862b2c7bba24205db7ed81ec8af7fd9abb960245e3df1c56a1b497d34d4b39c0",
+    "binary_sha256": "8bb03f4acc3b4b9995a209f245a90e69dd06c224f8e78eeb16ed9282007e336d"
+  },
+  "clock": {
+    "start_epoch": 1797338940.0,
+    "deadline_epoch": 1797382140.0,
+    "deadline_monotonic": 2542759.9246197296,
+    "boot_id": "d01139df-bbae-4654-9117-94525adf40dd"
+  },
+  "versions": {
+    "locust": "2.47.0",
+    "scipy": "1.18.1",
+    "numpy": "2.5.5",
+    "matplotlib": "3.11.2"
+  },
+  "governor": "powersave",
+  "sha256": {
+    "research/duration/design.py": "1852bfa3d906cac632e83103f9b59d69d84036950d84c6336fbe3ff4c49c0f82",
+    "research/duration/control.py": "d2ed76c043863eacc8d9ef531270698e6c5951fe89249b2501efb984eed20278",
+    "research/duration/analyze.py": "25161abd45eb1208133af13fffe17e7ac83f2eff5d366d73f7a41d49f93b825b",
+    "research/duration/run.py": "4cb49829cfbe87b07fd5930bb2e0ca2fad18814345cd2e89890f74269c6b93c4",
+    "research/duration/PROTOCOL.md": "6ed43016683fffbf458b2e02c378fd47cb1dc22707518d83534c6ac6c436237a",
+    "research/adaptive/campaign.py": "b193f85e5824794112e432b28dd2d56745e6513dbc28b89b6ed24bdf7f0edd0b",
+    "research/adaptive/deployment.py": "d5423949f79a9ce51812837a5422ce0fb6f337faed612632cf9932cd32c1ee66",
+    "research/adaptive/study.py": "3b9ca99a88a42d2f0a60c9d995d16854b849a8895a42ebbfe6d1ee62b8a3c44e",
+    "research/experiment.py": "154740bc2c2c8a74ce4db3264e27501cdffe3a2ee6263f984b53db864b6469e3",
+    "locustfile.py": "d140e0f482cd7bc1beb1964417a0d76cd992eae0cc4a6274d222d939e37e1b14"
+  }
+}

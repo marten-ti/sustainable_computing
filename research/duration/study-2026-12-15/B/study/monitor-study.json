@@ -1,0 +1,25 @@
+{
+  "target": {
+    "scrapeInterval": "1s",
+    "scrapeTimeout": "900ms",
+    "health": "up",
+    "lastScrapeDuration": 0.138805975
+  },
+  "spec": {
+    "endpoints": [
+      {
+        "interval": "1s",
+        "path": "/metrics",
+        "port": "http",
+        "scrapeTimeout": "900ms"
+      }
+    ],
+    "selector": {
+      "matchLabels": {
+        "app.kubernetes.io/instance": "kepler",
+        "app.kubernetes.io/name": "kepler"
+      }
+    }
+  },
+  "epoch": 1797352397.9795446
+}

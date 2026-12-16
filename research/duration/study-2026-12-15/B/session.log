@@ -1,0 +1,451 @@
+.......
+----------------------------------------------------------------------
+Ran 7 tests in 0.001s
+
+OK
+......
+----------------------------------------------------------------------
+Ran 6 tests in 0.003s
+
+OK
+preflight passed 1797352360.173653
+active target {'scrapeInterval': '1s', 'scrapeTimeout': '900ms', 'health': 'up', 'lastScrapeDuration': 0.139592862} 1797352372.7479088
+{"event": "start", "id": "smoke-u1", "duration": 15, "users": 1, "epoch": 1797352398.1462884}
+{"event": "complete", "id": "smoke-u1", "requests": 2137, "failures": 0, "rps": 142.46666666666667, "package_j": 445.4055771678686, "package_w": 29.693705144524575}
+{"event": "start", "id": "smoke-u3", "duration": 20, "users": 3, "epoch": 1797352439.6148958}
+{"event": "complete", "id": "smoke-u3", "requests": 6218, "failures": 0, "rps": 310.9, "package_j": 856.5397582966834, "package_w": 42.82698791483417}
+{"event": "start", "id": "smoke-u5", "duration": 30, "users": 5, "epoch": 1797352486.0994208}
+{"event": "complete", "id": "smoke-u5", "requests": 11116, "failures": 0, "rps": 370.53333333333336, "package_j": 1261.3744161780924, "package_w": 42.04581387260308}
+smoke gate {'passed': True, 'users_selected': 3, 'candidates': [{'run_id': 'smoke-u1', 'users': 1, 'failures': 0, 'rps': 142.46666666666667, 'p95_latency_ms': 9.19312983751297, 'peak_node_cpu_fraction': 0.3428201811836242}, {'run_id': 'smoke-u3', 'users': 3, 'failures': 0, 'rps': 310.9, 'p95_latency_ms': 12.562135234475136, 'peak_node_cpu_fraction': 0.6760000001712353}, {'run_id': 'smoke-u5', 'users': 5, 'failures': 0, 'rps': 370.53333333333336, 'p95_latency_ms': 18.33287999033928, 'peak_node_cpu_fraction': 0.7911227152515311}], 'selection_rule': 'Highest tested user count with zero failures, observed peak node CPU <=75%, p95 latency <100 ms', 'checks': ['complete shopping flows', 'zero failures', 'real energy data bracketing measurement', 'counter continuity', 'timing within 0.5 seconds']}
+{"event": "start", "id": "night1-parity-b000-parity-attempt1", "duration": 20, "users": 3, "epoch": 1797352592.669445}
+{"event": "complete", "id": "night1-parity-b000-parity-attempt1", "requests": 6186, "failures": 0, "rps": 309.3, "package_j": 862.0111409109086, "package_w": 43.10055704554543}
+{"event": "start", "id": "night1-validation-b003-b03-p01-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797352641.2116926}
+{"event": "complete", "id": "night1-validation-b003-b03-p01-ref-attempt1", "requests": 30983, "failures": 0, "rps": 309.83, "package_j": 4361.528961967677, "package_w": 43.615289619676766}
+{"event": "start", "id": "night1-validation-b003-b03-p01-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797352770.6585197}
+{"event": "complete", "id": "night1-validation-b003-b03-p01-cand-attempt1", "requests": 30131, "failures": 0, "rps": 301.31, "package_j": 4437.276642162353, "package_w": 44.37276642162353}
+{"event": "start", "id": "night1-validation-b003-b03-p02-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797352899.4579215}
+{"event": "complete", "id": "night1-validation-b003-b03-p02-ref-attempt1", "requests": 30773, "failures": 0, "rps": 307.73, "package_j": 4347.244860406965, "package_w": 43.47244860406965}
+{"event": "start", "id": "night1-validation-b003-b03-p02-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797353027.9213245}
+{"event": "complete", "id": "night1-validation-b003-b03-p02-cand-attempt1", "requests": 29915, "failures": 0, "rps": 299.15, "package_j": 4436.321011362597, "package_w": 44.363210113625975}
+{"event": "start", "id": "night1-validation-b003-b03-p03-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797353156.9864185}
+{"event": "complete", "id": "night1-validation-b003-b03-p03-cand-attempt1", "requests": 30117, "failures": 0, "rps": 301.17, "package_j": 4415.005603723228, "package_w": 44.15005603723228}
+{"event": "start", "id": "night1-validation-b003-b03-p03-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797353286.0072534}
+{"event": "complete", "id": "night1-validation-b003-b03-p03-ref-attempt1", "requests": 30635, "failures": 0, "rps": 306.35, "package_j": 4304.87242933549, "package_w": 43.0487242933549}
+{"event": "start", "id": "night1-validation-b003-b03-p04-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797353415.2069767}
+{"event": "complete", "id": "night1-validation-b003-b03-p04-ref-attempt1", "requests": 30592, "failures": 0, "rps": 305.92, "package_j": 4320.160416819155, "package_w": 43.20160416819155}
+{"event": "start", "id": "night1-validation-b003-b03-p04-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797353543.6694028}
+{"event": "complete", "id": "night1-validation-b003-b03-p04-cand-attempt1", "requests": 30125, "failures": 0, "rps": 301.25, "package_j": 4411.335645174608, "package_w": 44.11335645174608}
+{"event": "start", "id": "night1-validation-b003-b03-p05-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797353672.2698383}
+{"event": "complete", "id": "night1-validation-b003-b03-p05-ref-attempt1", "requests": 30727, "failures": 0, "rps": 307.27, "package_j": 4306.516737638041, "package_w": 43.065167376380415}
+{"event": "start", "id": "night1-validation-b003-b03-p05-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797353800.6792817}
+{"event": "complete", "id": "night1-validation-b003-b03-p05-cand-attempt1", "requests": 30021, "failures": 0, "rps": 300.21, "package_j": 4434.574662940577, "package_w": 44.34574662940577}
+{"event": "start", "id": "night1-validation-b003-b03-p06-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797353930.14418}
+{"event": "complete", "id": "night1-validation-b003-b03-p06-cand-attempt1", "requests": 29756, "failures": 0, "rps": 297.56, "package_j": 4464.032706191763, "package_w": 44.64032706191763}
+{"event": "start", "id": "night1-validation-b003-b03-p06-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797354058.9215305}
+{"event": "complete", "id": "night1-validation-b003-b03-p06-ref-attempt1", "requests": 30621, "failures": 0, "rps": 306.21, "package_j": 4276.632283274084, "package_w": 42.76632283274084}
+{"event": "start", "id": "night1-validation-b003-b03-p07-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797354187.6844456}
+{"event": "complete", "id": "night1-validation-b003-b03-p07-cand-attempt1", "requests": 30688, "failures": 0, "rps": 306.88, "package_j": 4285.025111636147, "package_w": 42.85025111636147}
+{"event": "start", "id": "night1-validation-b003-b03-p07-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797354317.0253181}
+{"event": "complete", "id": "night1-validation-b003-b03-p07-ref-attempt1", "requests": 30705, "failures": 0, "rps": 307.05, "package_j": 4306.579169129953, "package_w": 43.06579169129953}
+{"event": "start", "id": "night1-validation-b003-b03-p08-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797354445.7394536}
+{"event": "complete", "id": "night1-validation-b003-b03-p08-ref-attempt1", "requests": 30735, "failures": 0, "rps": 307.35, "package_j": 4310.846452502534, "package_w": 43.10846452502534}
+{"event": "start", "id": "night1-validation-b003-b03-p08-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797354574.2549276}
+{"event": "complete", "id": "night1-validation-b003-b03-p08-cand-attempt1", "requests": 30118, "failures": 0, "rps": 301.18, "package_j": 4407.885849379003, "package_w": 44.07885849379003}
+{"event": "start", "id": "night1-validation-b003-b03-p09-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797354703.1988826}
+{"event": "complete", "id": "night1-validation-b003-b03-p09-cand-attempt1", "requests": 30056, "failures": 0, "rps": 300.56, "package_j": 4390.508970526978, "package_w": 43.90508970526978}
+{"event": "start", "id": "night1-validation-b003-b03-p09-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797354831.9976106}
+{"event": "complete", "id": "night1-validation-b003-b03-p09-ref-attempt1", "requests": 30665, "failures": 0, "rps": 306.65, "package_j": 4286.571281328797, "package_w": 42.86571281328797}
+{"event": "start", "id": "night1-validation-b003-b03-p10-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797354960.5018322}
+{"event": "complete", "id": "night1-validation-b003-b03-p10-ref-attempt1", "requests": 30689, "failures": 0, "rps": 306.89, "package_j": 4301.120837673545, "package_w": 43.011208376735446}
+{"event": "start", "id": "night1-validation-b003-b03-p10-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797355089.4014723}
+{"event": "complete", "id": "night1-validation-b003-b03-p10-cand-attempt1", "requests": 30051, "failures": 0, "rps": 300.51, "package_j": 4398.632079262286, "package_w": 43.98632079262286}
+{"event": "start", "id": "night1-validation-b003-b03-p11-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797355217.7024612}
+{"event": "complete", "id": "night1-validation-b003-b03-p11-cand-attempt1", "requests": 30004, "failures": 0, "rps": 300.04, "package_j": 4386.486799072474, "package_w": 43.86486799072474}
+{"event": "start", "id": "night1-validation-b003-b03-p11-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797355346.4530077}
+{"event": "complete", "id": "night1-validation-b003-b03-p11-ref-attempt1", "requests": 30576, "failures": 0, "rps": 305.76, "package_j": 4287.653015781194, "package_w": 42.87653015781194}
+{"event": "start", "id": "night1-validation-b003-b03-p12-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797355475.2039795}
+{"event": "start", "id": "night1-validation-b003-b03-p12-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797355602.9634273}
+{"event": "complete", "id": "night1-validation-b003-b03-p12-ref-attempt1", "requests": 30657, "failures": 0, "rps": 306.57, "package_j": 4300.201471749693, "package_w": 43.002014717496934}
+{"event": "start", "id": "night1-validation-b004-b04-p01-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797355731.786433}
+{"event": "complete", "id": "night1-validation-b004-b04-p01-ref-attempt1", "requests": 30625, "failures": 0, "rps": 306.25, "package_j": 4290.03513899073, "package_w": 42.9003513899073}
+{"event": "start", "id": "night1-validation-b004-b04-p01-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797355860.6892664}
+{"event": "complete", "id": "night1-validation-b004-b04-p01-cand-attempt1", "requests": 29914, "failures": 0, "rps": 299.14, "package_j": 4421.472439939156, "package_w": 44.214724399391564}
+{"event": "start", "id": "night1-validation-b004-b04-p02-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797355989.4389179}
+{"event": "complete", "id": "night1-validation-b004-b04-p02-cand-attempt1", "requests": 29943, "failures": 0, "rps": 299.43, "package_j": 4400.500613048673, "package_w": 44.00500613048673}
+{"event": "start", "id": "night1-validation-b004-b04-p02-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797356117.750703}
+{"event": "complete", "id": "night1-validation-b004-b04-p02-ref-attempt1", "requests": 30487, "failures": 0, "rps": 304.87, "package_j": 4264.964162027463, "package_w": 42.649641620274636}
+{"event": "start", "id": "night1-validation-b004-b04-p03-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797356246.5293424}
+{"event": "complete", "id": "night1-validation-b004-b04-p03-cand-attempt1", "requests": 29887, "failures": 0, "rps": 298.87, "package_j": 4400.104694586247, "package_w": 44.00104694586247}
+{"event": "start", "id": "night1-validation-b004-b04-p03-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797356375.633339}
+{"event": "complete", "id": "night1-validation-b004-b04-p03-ref-attempt1", "requests": 30609, "failures": 0, "rps": 306.09, "package_j": 4297.507695559412, "package_w": 42.97507695559412}
+{"event": "start", "id": "night1-validation-b004-b04-p04-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797356505.0092006}
+{"event": "complete", "id": "night1-validation-b004-b04-p04-cand-attempt1", "requests": 30058, "failures": 0, "rps": 300.58, "package_j": 4397.362436383963, "package_w": 43.973624363839626}
+{"event": "start", "id": "night1-validation-b004-b04-p04-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797356633.691829}
+{"event": "complete", "id": "night1-validation-b004-b04-p04-ref-attempt1", "requests": 30609, "failures": 0, "rps": 306.09, "package_j": 4282.652599507943, "package_w": 42.82652599507943}
+{"event": "start", "id": "night1-validation-b004-b04-p05-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797356763.0288029}
+{"event": "complete", "id": "night1-validation-b004-b04-p05-ref-attempt1", "requests": 30613, "failures": 0, "rps": 306.13, "package_j": 4286.754026640207, "package_w": 42.86754026640207}
+{"event": "start", "id": "night1-validation-b004-b04-p05-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797356891.7368283}
+{"event": "complete", "id": "night1-validation-b004-b04-p05-cand-attempt1", "requests": 30061, "failures": 0, "rps": 300.61, "package_j": 4388.217634052038, "package_w": 43.88217634052038}
+{"event": "start", "id": "night1-validation-b004-b04-p06-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797357020.9673703}
+{"event": "complete", "id": "night1-validation-b004-b04-p06-cand-attempt1", "requests": 30077, "failures": 0, "rps": 300.77, "package_j": 4394.279646527022, "package_w": 43.94279646527022}
+{"event": "start", "id": "night1-validation-b004-b04-p06-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797357149.7463334}
+{"event": "complete", "id": "night1-validation-b004-b04-p06-ref-attempt1", "requests": 30615, "failures": 0, "rps": 306.15, "package_j": 4286.8387667015195, "package_w": 42.86838766701519}
+{"event": "start", "id": "night1-validation-b004-b04-p07-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797357278.1557722}
+{"event": "complete", "id": "night1-validation-b004-b04-p07-ref-attempt1", "requests": 30662, "failures": 0, "rps": 306.62, "package_j": 4286.93189997226, "package_w": 42.8693189997226}
+{"event": "start", "id": "night1-validation-b004-b04-p07-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797357406.485651}
+{"event": "complete", "id": "night1-validation-b004-b04-p07-cand-attempt1", "requests": 30036, "failures": 0, "rps": 300.36, "package_j": 4388.8688679002225, "package_w": 43.88868867900223}
+{"event": "start", "id": "night1-validation-b004-b04-p08-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797357535.0103905}
+{"event": "complete", "id": "night1-validation-b004-b04-p08-cand-attempt1", "requests": 30036, "failures": 0, "rps": 300.36, "package_j": 4386.188174782321, "package_w": 43.86188174782321}
+{"event": "start", "id": "night1-validation-b004-b04-p08-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797357663.9816723}
+{"event": "complete", "id": "night1-validation-b004-b04-p08-ref-attempt1", "requests": 30644, "failures": 0, "rps": 306.44, "package_j": 4280.185181191191, "package_w": 42.80185181191191}
+{"event": "start", "id": "night1-validation-b004-b04-p09-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797357792.7095037}
+{"event": "complete", "id": "night1-validation-b004-b04-p09-cand-attempt1", "requests": 29930, "failures": 0, "rps": 299.3, "package_j": 4421.005552625284, "package_w": 44.21005552625284}
+{"event": "start", "id": "night1-validation-b004-b04-p09-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797357921.9734364}
+{"event": "complete", "id": "night1-validation-b004-b04-p09-ref-attempt1", "requests": 30631, "failures": 0, "rps": 306.31, "package_j": 4298.050796292722, "package_w": 42.98050796292722}
+{"event": "start", "id": "night1-validation-b004-b04-p10-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797358050.450513}
+{"event": "complete", "id": "night1-validation-b004-b04-p10-ref-attempt1", "requests": 30554, "failures": 0, "rps": 305.54, "package_j": 4278.717905031517, "package_w": 42.787179050315174}
+{"event": "start", "id": "night1-validation-b004-b04-p10-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797358179.4315205}
+{"event": "complete", "id": "night1-validation-b004-b04-p10-cand-attempt1", "requests": 30046, "failures": 0, "rps": 300.46, "package_j": 4383.221342204139, "package_w": 43.832213422041384}
+{"event": "start", "id": "night1-validation-b004-b04-p11-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797358308.4548872}
+{"event": "complete", "id": "night1-validation-b004-b04-p11-ref-attempt1", "requests": 30652, "failures": 0, "rps": 306.52, "package_j": 4289.705260291696, "package_w": 42.89705260291696}
+{"event": "start", "id": "night1-validation-b004-b04-p11-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797358436.9706345}
+{"event": "complete", "id": "night1-validation-b004-b04-p11-cand-attempt1", "requests": 30589, "failures": 0, "rps": 305.89, "package_j": 4293.641856983304, "package_w": 42.93641856983304}
+{"event": "start", "id": "night1-validation-b004-b04-p12-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797358566.021518}
+{"event": "complete", "id": "night1-validation-b004-b04-p12-ref-attempt1", "requests": 30603, "failures": 0, "rps": 306.03, "package_j": 4301.722310787067, "package_w": 43.01722310787067}
+{"event": "start", "id": "night1-validation-b004-b04-p12-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797358695.2692895}
+{"event": "complete", "id": "night1-validation-b004-b04-p12-cand-attempt1", "requests": 29855, "failures": 0, "rps": 298.55, "package_j": 4424.998885171488, "package_w": 44.24998885171488}
+{"event": "start", "id": "night1-validation-b005-b05-p01-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797358824.5019524}
+{"event": "complete", "id": "night1-validation-b005-b05-p01-ref-attempt1", "requests": 30528, "failures": 0, "rps": 305.28, "package_j": 4260.38167189993, "package_w": 42.6038167189993}
+{"event": "start", "id": "night1-validation-b005-b05-p01-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797358953.3819773}
+{"event": "complete", "id": "night1-validation-b005-b05-p01-cand-attempt1", "requests": 29974, "failures": 0, "rps": 299.74, "package_j": 4376.528763221577, "package_w": 43.76528763221577}
+{"event": "start", "id": "night1-validation-b005-b05-p02-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797359082.1999097}
+{"event": "complete", "id": "night1-validation-b005-b05-p02-cand-attempt1", "requests": 29875, "failures": 0, "rps": 298.75, "package_j": 4410.421010615304, "package_w": 44.10421010615304}
+{"event": "start", "id": "night1-validation-b005-b05-p02-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797359210.6739216}
+{"event": "complete", "id": "night1-validation-b005-b05-p02-ref-attempt1", "requests": 30553, "failures": 0, "rps": 305.53, "package_j": 4244.826145045459, "package_w": 42.448261450454595}
+{"event": "start", "id": "night1-validation-b005-b05-p03-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797359339.4597702}
+{"event": "start", "id": "night1-validation-b005-b05-p03-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797359467.5049882}
+{"event": "complete", "id": "night1-validation-b005-b05-p03-ref-attempt1", "requests": 30523, "failures": 0, "rps": 305.23, "package_j": 4257.414407080039, "package_w": 42.57414407080039}
+{"event": "start", "id": "night1-validation-b005-b05-p04-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797359597.2122326}
+{"event": "complete", "id": "night1-validation-b005-b05-p04-ref-attempt1", "requests": 30604, "failures": 0, "rps": 306.04, "package_j": 4291.852998526767, "package_w": 42.91852998526767}
+{"event": "start", "id": "night1-validation-b005-b05-p04-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797359726.4600935}
+{"event": "complete", "id": "night1-validation-b005-b05-p04-cand-attempt1", "requests": 30031, "failures": 0, "rps": 300.31, "package_j": 4372.897771732882, "package_w": 43.72897771732882}
+{"event": "start", "id": "night1-validation-b005-b05-p05-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797359854.9685578}
+{"event": "complete", "id": "night1-validation-b005-b05-p05-ref-attempt1", "requests": 30634, "failures": 0, "rps": 306.34, "package_j": 4280.488602425903, "package_w": 42.804886024259034}
+{"event": "start", "id": "night1-validation-b005-b05-p05-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797359983.4470925}
+{"event": "complete", "id": "night1-validation-b005-b05-p05-cand-attempt1", "requests": 29921, "failures": 0, "rps": 299.21, "package_j": 4418.196679761633, "package_w": 44.18196679761633}
+{"event": "start", "id": "night1-validation-b005-b05-p06-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797360111.9984913}
+{"event": "complete", "id": "night1-validation-b005-b05-p06-ref-attempt1", "requests": 30583, "failures": 0, "rps": 305.83, "package_j": 4263.746949438006, "package_w": 42.637469494380056}
+{"event": "start", "id": "night1-validation-b005-b05-p06-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797360240.4563506}
+{"event": "complete", "id": "night1-validation-b005-b05-p06-cand-attempt1", "requests": 29901, "failures": 0, "rps": 299.01, "package_j": 4414.9604475051165, "package_w": 44.14960447505116}
+{"event": "start", "id": "night1-validation-b005-b05-p07-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797360369.2627585}
+{"event": "complete", "id": "night1-validation-b005-b05-p07-ref-attempt1", "requests": 30545, "failures": 0, "rps": 305.45, "package_j": 4265.601386347786, "package_w": 42.65601386347785}
+{"event": "start", "id": "night1-validation-b005-b05-p07-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797360498.416982}
+{"event": "complete", "id": "night1-validation-b005-b05-p07-cand-attempt1", "requests": 29999, "failures": 0, "rps": 299.99, "package_j": 4399.532247127965, "package_w": 43.99532247127965}
+{"event": "start", "id": "night1-validation-b005-b05-p08-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797360626.9620786}
+{"event": "complete", "id": "night1-validation-b005-b05-p08-cand-attempt1", "requests": 30090, "failures": 0, "rps": 300.9, "package_j": 4377.646758871153, "package_w": 43.77646758871153}
+{"event": "start", "id": "night1-validation-b005-b05-p08-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797360755.9586194}
+{"event": "complete", "id": "night1-validation-b005-b05-p08-ref-attempt1", "requests": 30588, "failures": 0, "rps": 305.88, "package_j": 4252.374229600653, "package_w": 42.52374229600653}
+{"event": "start", "id": "night1-validation-b005-b05-p09-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797360885.7213027}
+{"event": "complete", "id": "night1-validation-b005-b05-p09-cand-attempt1", "requests": 29958, "failures": 0, "rps": 299.58, "package_j": 4374.776718879119, "package_w": 43.74776718879119}
+{"event": "start", "id": "night1-validation-b005-b05-p09-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797361014.4730606}
+{"event": "complete", "id": "night1-validation-b005-b05-p09-ref-attempt1", "requests": 30536, "failures": 0, "rps": 305.36, "package_j": 4254.765730874613, "package_w": 42.54765730874613}
+{"event": "start", "id": "night1-validation-b005-b05-p10-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797361143.525988}
+{"event": "complete", "id": "night1-validation-b005-b05-p10-ref-attempt1", "requests": 30449, "failures": 0, "rps": 304.49, "package_j": 4288.146042080596, "package_w": 42.88146042080596}
+{"event": "start", "id": "night1-validation-b005-b05-p10-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797361271.9349058}
+{"event": "complete", "id": "night1-validation-b005-b05-p10-cand-attempt1", "requests": 30033, "failures": 0, "rps": 300.33, "package_j": 4383.653210753575, "package_w": 43.83653210753575}
+{"event": "start", "id": "night1-validation-b005-b05-p11-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797361400.954935}
+{"event": "complete", "id": "night1-validation-b005-b05-p11-cand-attempt1", "requests": 29951, "failures": 0, "rps": 299.51, "package_j": 4377.904611553997, "package_w": 43.77904611553997}
+{"event": "start", "id": "night1-validation-b005-b05-p11-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797361530.0239341}
+{"event": "complete", "id": "night1-validation-b005-b05-p11-ref-attempt1", "requests": 30573, "failures": 0, "rps": 305.73, "package_j": 4263.10212635994, "package_w": 42.63102126359939}
+{"event": "start", "id": "night1-validation-b005-b05-p12-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797361659.0114913}
+{"event": "complete", "id": "night1-validation-b005-b05-p12-cand-attempt1", "requests": 30583, "failures": 0, "rps": 305.83, "package_j": 4275.173576217145, "package_w": 42.75173576217145}
+{"event": "start", "id": "night1-validation-b005-b05-p12-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797361788.1819756}
+{"event": "complete", "id": "night1-validation-b005-b05-p12-ref-attempt1", "requests": 30564, "failures": 0, "rps": 305.64, "package_j": 4270.567777933553, "package_w": 42.70567777933553}
+{"event": "start", "id": "night1-validation-b006-b06-p01-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797361917.2229404}
+{"event": "complete", "id": "night1-validation-b006-b06-p01-cand-attempt1", "requests": 30051, "failures": 0, "rps": 300.51, "package_j": 4392.677160697058, "package_w": 43.926771606970576}
+{"event": "start", "id": "night1-validation-b006-b06-p01-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797362046.2665894}
+{"event": "start", "id": "night1-validation-b006-b06-p02-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797362174.1430914}
+{"event": "complete", "id": "night1-validation-b006-b06-p02-cand-attempt1", "requests": 29869, "failures": 0, "rps": 298.69, "package_j": 4426.140366548672, "package_w": 44.261403665486725}
+{"event": "start", "id": "night1-validation-b006-b06-p02-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797362303.1775942}
+{"event": "complete", "id": "night1-validation-b006-b06-p02-ref-attempt1", "requests": 30533, "failures": 0, "rps": 305.33, "package_j": 4256.1160072330385, "package_w": 42.56116007233039}
+{"event": "start", "id": "night1-validation-b006-b06-p03-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797362431.940863}
+{"event": "complete", "id": "night1-validation-b006-b06-p03-cand-attempt1", "requests": 29946, "failures": 0, "rps": 299.46, "package_j": 4397.28026619181, "package_w": 43.9728026619181}
+{"event": "start", "id": "night1-validation-b006-b06-p03-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797362560.996178}
+{"event": "complete", "id": "night1-validation-b006-b06-p03-ref-attempt1", "requests": 30619, "failures": 0, "rps": 306.19, "package_j": 4273.880265271291, "package_w": 42.73880265271291}
+{"event": "start", "id": "night1-validation-b006-b06-p04-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797362689.5123773}
+{"event": "complete", "id": "night1-validation-b006-b06-p04-ref-attempt1", "requests": 30542, "failures": 0, "rps": 305.42, "package_j": 4273.486023334786, "package_w": 42.73486023334786}
+{"event": "start", "id": "night1-validation-b006-b06-p04-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797362818.3813884}
+{"event": "complete", "id": "night1-validation-b006-b06-p04-cand-attempt1", "requests": 29920, "failures": 0, "rps": 299.2, "package_j": 4412.465026669204, "package_w": 44.12465026669204}
+{"event": "start", "id": "night1-validation-b006-b06-p05-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797362947.9895217}
+{"event": "complete", "id": "night1-validation-b006-b06-p05-cand-attempt1", "requests": 29866, "failures": 0, "rps": 298.66, "package_j": 4420.993599489331, "package_w": 44.209935994893314}
+{"event": "start", "id": "night1-validation-b006-b06-p05-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797363077.0402987}
+{"event": "complete", "id": "night1-validation-b006-b06-p05-ref-attempt1", "requests": 30539, "failures": 0, "rps": 305.39, "package_j": 4261.7621129173785, "package_w": 42.617621129173784}
+{"event": "start", "id": "night1-validation-b006-b06-p06-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797363205.9584768}
+{"event": "complete", "id": "night1-validation-b006-b06-p06-ref-attempt1", "requests": 30602, "failures": 0, "rps": 306.02, "package_j": 4272.371416062117, "package_w": 42.723714160621164}
+{"event": "start", "id": "night1-validation-b006-b06-p06-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797363335.1732674}
+{"event": "complete", "id": "night1-validation-b006-b06-p06-cand-attempt1", "requests": 29941, "failures": 0, "rps": 299.41, "package_j": 4374.655349215493, "package_w": 43.74655349215492}
+{"event": "start", "id": "night1-validation-b006-b06-p07-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797363463.6662357}
+{"event": "complete", "id": "night1-validation-b006-b06-p07-ref-attempt1", "requests": 30532, "failures": 0, "rps": 305.32, "package_j": 4271.387366753072, "package_w": 42.71387366753071}
+{"event": "start", "id": "night1-validation-b006-b06-p07-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797363592.8205848}
+{"event": "complete", "id": "night1-validation-b006-b06-p07-cand-attempt1", "requests": 29853, "failures": 0, "rps": 298.53, "package_j": 4406.117489667609, "package_w": 44.06117489667609}
+{"event": "start", "id": "night1-validation-b006-b06-p08-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797363722.023099}
+{"event": "complete", "id": "night1-validation-b006-b06-p08-ref-attempt1", "requests": 30571, "failures": 0, "rps": 305.71, "package_j": 4254.7935872636735, "package_w": 42.547935872636735}
+{"event": "start", "id": "night1-validation-b006-b06-p08-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797363850.4193392}
+{"event": "complete", "id": "night1-validation-b006-b06-p08-cand-attempt1", "requests": 29954, "failures": 0, "rps": 299.54, "package_j": 4376.326942779124, "package_w": 43.763269427791236}
+{"event": "start", "id": "night1-validation-b006-b06-p09-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797363979.2163002}
+{"event": "complete", "id": "night1-validation-b006-b06-p09-cand-attempt1", "requests": 29939, "failures": 0, "rps": 299.39, "package_j": 4374.971672432497, "package_w": 43.74971672432497}
+{"event": "start", "id": "night1-validation-b006-b06-p09-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797364107.732704}
+{"event": "complete", "id": "night1-validation-b006-b06-p09-ref-attempt1", "requests": 30529, "failures": 0, "rps": 305.29, "package_j": 4258.9740611780435, "package_w": 42.589740611780435}
+{"event": "start", "id": "night1-validation-b006-b06-p10-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797364236.4583821}
+{"event": "complete", "id": "night1-validation-b006-b06-p10-ref-attempt1", "requests": 30564, "failures": 0, "rps": 305.64, "package_j": 4279.018892614171, "package_w": 42.79018892614171}
+{"event": "start", "id": "night1-validation-b006-b06-p10-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797364365.1797998}
+{"event": "complete", "id": "night1-validation-b006-b06-p10-cand-attempt1", "requests": 29953, "failures": 0, "rps": 299.53, "package_j": 4372.434935474768, "package_w": 43.72434935474768}
+{"event": "start", "id": "night1-validation-b006-b06-p11-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797364493.4057255}
+{"event": "complete", "id": "night1-validation-b006-b06-p11-cand-attempt1", "requests": 29955, "failures": 0, "rps": 299.55, "package_j": 4374.118133986369, "package_w": 43.74118133986369}
+{"event": "start", "id": "night1-validation-b006-b06-p11-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797364622.132879}
+{"event": "complete", "id": "night1-validation-b006-b06-p11-ref-attempt1", "requests": 30518, "failures": 0, "rps": 305.18, "package_j": 4255.820681933314, "package_w": 42.55820681933314}
+{"event": "start", "id": "night1-validation-b006-b06-p12-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797364750.927511}
+{"event": "complete", "id": "night1-validation-b006-b06-p12-ref-attempt1", "requests": 30598, "failures": 0, "rps": 305.98, "package_j": 4265.434054814279, "package_w": 42.65434054814279}
+{"event": "start", "id": "night1-validation-b006-b06-p12-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797364879.9583697}
+{"event": "complete", "id": "night1-validation-b006-b06-p12-cand-attempt1", "requests": 30574, "failures": 0, "rps": 305.74, "package_j": 4267.342975316569, "package_w": 42.67342975316569}
+{"event": "start", "id": "night1-validation-b007-b07-p01-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797365008.4278219}
+{"event": "complete", "id": "night1-validation-b007-b07-p01-cand-attempt1", "requests": 29952, "failures": 0, "rps": 299.52, "package_j": 4368.421835660934, "package_w": 43.68421835660934}
+{"event": "start", "id": "night1-validation-b007-b07-p01-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797365137.4093237}
+{"event": "complete", "id": "night1-validation-b007-b07-p01-ref-attempt1", "requests": 30481, "failures": 0, "rps": 304.81, "package_j": 4261.402309641242, "package_w": 42.61402309641242}
+{"event": "start", "id": "night1-validation-b007-b07-p02-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797365265.9881716}
+{"event": "complete", "id": "night1-validation-b007-b07-p02-ref-attempt1", "requests": 30555, "failures": 0, "rps": 305.55, "package_j": 4279.659284582362, "package_w": 42.79659284582362}
+{"event": "start", "id": "night1-validation-b007-b07-p02-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797365395.2440946}
+{"event": "complete", "id": "night1-validation-b007-b07-p02-cand-attempt1", "requests": 29873, "failures": 0, "rps": 298.73, "package_j": 4378.081642048433, "package_w": 43.780816420484335}
+{"event": "start", "id": "night1-validation-b007-b07-p03-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797365523.936802}
+{"event": "complete", "id": "night1-validation-b007-b07-p03-cand-attempt1", "requests": 29991, "failures": 0, "rps": 299.91, "package_j": 4378.942115148529, "package_w": 43.78942115148529}
+{"event": "start", "id": "night1-validation-b007-b07-p03-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797365652.9598994}
+{"event": "complete", "id": "night1-validation-b007-b07-p03-ref-attempt1", "requests": 30556, "failures": 0, "rps": 305.56, "package_j": 4283.3519360385835, "package_w": 42.833519360385836}
+{"event": "start", "id": "night1-validation-b007-b07-p04-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797365782.198989}
+{"event": "complete", "id": "night1-validation-b007-b07-p04-ref-attempt1", "requests": 30582, "failures": 0, "rps": 305.82, "package_j": 4280.318447273225, "package_w": 42.80318447273225}
+{"event": "start", "id": "night1-validation-b007-b07-p04-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797365910.9637184}
+{"event": "complete", "id": "night1-validation-b007-b07-p04-cand-attempt1", "requests": 29862, "failures": 0, "rps": 298.62, "package_j": 4397.731523452327, "package_w": 43.97731523452327}
+{"event": "start", "id": "night1-validation-b007-b07-p05-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797366040.1831205}
+{"event": "complete", "id": "night1-validation-b007-b07-p05-ref-attempt1", "requests": 30604, "failures": 0, "rps": 306.04, "package_j": 4284.558679506183, "package_w": 42.84558679506183}
+{"event": "start", "id": "night1-validation-b007-b07-p05-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797366169.1685517}
+{"event": "complete", "id": "night1-validation-b007-b07-p05-cand-attempt1", "requests": 29946, "failures": 0, "rps": 299.46, "package_j": 4372.859211925417, "package_w": 43.728592119254174}
+{"event": "start", "id": "night1-validation-b007-b07-p06-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797366297.9652002}
+{"event": "complete", "id": "night1-validation-b007-b07-p06-cand-attempt1", "requests": 29880, "failures": 0, "rps": 298.8, "package_j": 4373.068471595645, "package_w": 43.73068471595645}
+{"event": "start", "id": "night1-validation-b007-b07-p06-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797366427.263286}
+{"event": "complete", "id": "night1-validation-b007-b07-p06-ref-attempt1", "requests": 30536, "failures": 0, "rps": 305.36, "package_j": 4249.154757129028, "package_w": 42.49154757129028}
+{"event": "start", "id": "night1-validation-b007-b07-p07-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797366556.240768}
+{"event": "complete", "id": "night1-validation-b007-b07-p07-cand-attempt1", "requests": 29848, "failures": 0, "rps": 298.48, "package_j": 4397.01308635436, "package_w": 43.9701308635436}
+{"event": "start", "id": "night1-validation-b007-b07-p07-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797366685.6659868}
+{"event": "complete", "id": "night1-validation-b007-b07-p07-ref-attempt1", "requests": 30554, "failures": 0, "rps": 305.54, "package_j": 4281.8220380060375, "package_w": 42.818220380060374}
+{"event": "start", "id": "night1-validation-b007-b07-p08-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797366814.4385717}
+{"event": "complete", "id": "night1-validation-b007-b07-p08-cand-attempt1", "requests": 30611, "failures": 0, "rps": 306.11, "package_j": 4284.827332949266, "package_w": 42.848273329492656}
+{"event": "start", "id": "night1-validation-b007-b07-p08-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797366942.8669095}
+{"event": "complete", "id": "night1-validation-b007-b07-p08-ref-attempt1", "requests": 30622, "failures": 0, "rps": 306.22, "package_j": 4290.171331144869, "package_w": 42.901713311448695}
+{"event": "start", "id": "night1-validation-b007-b07-p09-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797367071.258848}
+{"event": "complete", "id": "night1-validation-b007-b07-p09-ref-attempt1", "requests": 30631, "failures": 0, "rps": 306.31, "package_j": 4268.447524143383, "package_w": 42.68447524143383}
+{"event": "start", "id": "night1-validation-b007-b07-p09-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797367199.7194111}
+{"event": "complete", "id": "night1-validation-b007-b07-p09-cand-attempt1", "requests": 30012, "failures": 0, "rps": 300.12, "package_j": 4364.6523063424975, "package_w": 43.64652306342497}
+{"event": "start", "id": "night1-validation-b007-b07-p10-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797367328.96059}
+{"event": "complete", "id": "night1-validation-b007-b07-p10-ref-attempt1", "requests": 30585, "failures": 0, "rps": 305.85, "package_j": 4280.506130119786, "package_w": 42.80506130119786}
+{"event": "start", "id": "night1-validation-b007-b07-p10-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797367457.379055}
+{"event": "complete", "id": "night1-validation-b007-b07-p10-cand-attempt1", "requests": 29799, "failures": 0, "rps": 297.99, "package_j": 4403.762129392475, "package_w": 44.03762129392475}
+{"event": "start", "id": "night1-validation-b007-b07-p11-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797367586.683515}
+{"event": "complete", "id": "night1-validation-b007-b07-p11-ref-attempt1", "requests": 30542, "failures": 0, "rps": 305.42, "package_j": 4277.291918398812, "package_w": 42.77291918398812}
+{"event": "start", "id": "night1-validation-b007-b07-p11-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797367715.7006197}
+{"event": "complete", "id": "night1-validation-b007-b07-p11-cand-attempt1", "requests": 29936, "failures": 0, "rps": 299.36, "package_j": 4373.415799790993, "package_w": 43.73415799790993}
+{"event": "start", "id": "night1-validation-b007-b07-p12-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797367844.5472388}
+{"event": "complete", "id": "night1-validation-b007-b07-p12-cand-attempt1", "requests": 29843, "failures": 0, "rps": 298.43, "package_j": 4402.039431169629, "package_w": 44.02039431169629}
+{"event": "start", "id": "night1-validation-b007-b07-p12-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797367973.0041418}
+{"event": "complete", "id": "night1-validation-b007-b07-p12-ref-attempt1", "requests": 30478, "failures": 0, "rps": 304.78, "package_j": 4261.174658441916, "package_w": 42.61174658441916}
+{"event": "start", "id": "night1-validation-b008-b08-p01-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797368101.6892495}
+{"event": "complete", "id": "night1-validation-b008-b08-p01-cand-attempt1", "requests": 29841, "failures": 0, "rps": 298.41, "package_j": 4409.689983814955, "package_w": 44.09689983814955}
+{"event": "start", "id": "night1-validation-b008-b08-p01-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797368231.0051534}
+{"event": "complete", "id": "night1-validation-b008-b08-p01-ref-attempt1", "requests": 30532, "failures": 0, "rps": 305.32, "package_j": 4268.913925809786, "package_w": 42.68913925809786}
+{"event": "start", "id": "night1-validation-b008-b08-p02-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797368359.9173596}
+{"event": "complete", "id": "night1-validation-b008-b08-p02-cand-attempt1", "requests": 29839, "failures": 0, "rps": 298.39, "package_j": 4389.196461323649, "package_w": 43.89196461323649}
+{"event": "start", "id": "night1-validation-b008-b08-p02-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797368488.9334173}
+{"event": "complete", "id": "night1-validation-b008-b08-p02-ref-attempt1", "requests": 30514, "failures": 0, "rps": 305.14, "package_j": 4268.382210323587, "package_w": 42.68382210323587}
+{"event": "start", "id": "night1-validation-b008-b08-p03-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797368618.2023904}
+{"event": "complete", "id": "night1-validation-b008-b08-p03-ref-attempt1", "requests": 30563, "failures": 0, "rps": 305.63, "package_j": 4260.493871551007, "package_w": 42.60493871551007}
+{"event": "start", "id": "night1-validation-b008-b08-p03-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797368747.4349144}
+{"event": "complete", "id": "night1-validation-b008-b08-p03-cand-attempt1", "requests": 29979, "failures": 0, "rps": 299.79, "package_j": 4369.717765301466, "package_w": 43.69717765301466}
+{"event": "start", "id": "night1-validation-b008-b08-p04-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797368876.5595315}
+{"event": "complete", "id": "night1-validation-b008-b08-p04-ref-attempt1", "requests": 30516, "failures": 0, "rps": 305.16, "package_j": 4255.538136873394, "package_w": 42.55538136873394}
+{"event": "start", "id": "night1-validation-b008-b08-p04-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797369005.5118337}
+{"event": "complete", "id": "night1-validation-b008-b08-p04-cand-attempt1", "requests": 29813, "failures": 0, "rps": 298.13, "package_j": 4398.2507430538535, "package_w": 43.98250743053853}
+{"event": "start", "id": "night1-validation-b008-b08-p05-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797369134.1933172}
+{"event": "complete", "id": "night1-validation-b008-b08-p05-ref-attempt1", "requests": 30542, "failures": 0, "rps": 305.42, "package_j": 4268.260750465095, "package_w": 42.68260750465095}
+{"event": "start", "id": "night1-validation-b008-b08-p05-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797369263.2068167}
+{"event": "complete", "id": "night1-validation-b008-b08-p05-cand-attempt1", "requests": 29840, "failures": 0, "rps": 298.4, "package_j": 4400.023979641497, "package_w": 44.000239796414974}
+{"event": "start", "id": "night1-validation-b008-b08-p06-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797369392.9047894}
+{"event": "complete", "id": "night1-validation-b008-b08-p06-cand-attempt1", "requests": 29870, "failures": 0, "rps": 298.7, "package_j": 4377.249390466139, "package_w": 43.77249390466139}
+{"event": "start", "id": "night1-validation-b008-b08-p06-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797369521.5162828}
+{"event": "complete", "id": "night1-validation-b008-b08-p06-ref-attempt1", "requests": 30487, "failures": 0, "rps": 304.87, "package_j": 4256.534644914791, "package_w": 42.56534644914791}
+{"event": "start", "id": "night1-validation-b008-b08-p07-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797369650.7149088}
+{"event": "complete", "id": "night1-validation-b008-b08-p07-ref-attempt1", "requests": 30566, "failures": 0, "rps": 305.66, "package_j": 4256.288715841249, "package_w": 42.56288715841249}
+{"event": "start", "id": "night1-validation-b008-b08-p07-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797369780.2061052}
+{"event": "complete", "id": "night1-validation-b008-b08-p07-cand-attempt1", "requests": 29947, "failures": 0, "rps": 299.47, "package_j": 4363.519862473011, "package_w": 43.63519862473011}
+{"event": "start", "id": "night1-validation-b008-b08-p08-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797369908.6647522}
+{"event": "complete", "id": "night1-validation-b008-b08-p08-ref-attempt1", "requests": 30492, "failures": 0, "rps": 304.92, "package_j": 4265.108446806669, "package_w": 42.65108446806669}
+{"event": "start", "id": "night1-validation-b008-b08-p08-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797370037.4898694}
+{"event": "complete", "id": "night1-validation-b008-b08-p08-cand-attempt1", "requests": 30522, "failures": 0, "rps": 305.22, "package_j": 4261.629271756858, "package_w": 42.61629271756858}
+{"event": "start", "id": "night1-validation-b008-b08-p09-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797370166.6893728}
+{"event": "complete", "id": "night1-validation-b008-b08-p09-cand-attempt1", "requests": 29983, "failures": 0, "rps": 299.83, "package_j": 4364.947042355314, "package_w": 43.64947042355314}
+{"event": "start", "id": "night1-validation-b008-b08-p09-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797370296.3839405}
+{"event": "complete", "id": "night1-validation-b008-b08-p09-ref-attempt1", "requests": 30545, "failures": 0, "rps": 305.45, "package_j": 4236.24368191883, "package_w": 42.3624368191883}
+{"event": "start", "id": "night1-validation-b008-b08-p10-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797370424.9613147}
+{"event": "complete", "id": "night1-validation-b008-b08-p10-cand-attempt1", "requests": 29931, "failures": 0, "rps": 299.31, "package_j": 4371.982729803771, "package_w": 43.71982729803771}
+{"event": "start", "id": "night1-validation-b008-b08-p10-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797370554.6917038}
+{"event": "complete", "id": "night1-validation-b008-b08-p10-ref-attempt1", "requests": 30524, "failures": 0, "rps": 305.24, "package_j": 4258.24770401977, "package_w": 42.5824770401977}
+{"event": "start", "id": "night1-validation-b008-b08-p11-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797370684.0936506}
+{"event": "complete", "id": "night1-validation-b008-b08-p11-ref-attempt1", "requests": 30476, "failures": 0, "rps": 304.76, "package_j": 4267.950418667868, "package_w": 42.67950418667868}
+{"event": "start", "id": "night1-validation-b008-b08-p11-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797370812.7450793}
+{"event": "complete", "id": "night1-validation-b008-b08-p11-cand-attempt1", "requests": 29885, "failures": 0, "rps": 298.85, "package_j": 4360.707741048187, "package_w": 43.60707741048187}
+{"event": "start", "id": "night1-validation-b008-b08-p12-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797370941.214759}
+{"event": "complete", "id": "night1-validation-b008-b08-p12-cand-attempt1", "requests": 29821, "failures": 0, "rps": 298.21, "package_j": 4401.022037323564, "package_w": 44.01022037323564}
+{"event": "start", "id": "night1-validation-b008-b08-p12-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797371069.5008981}
+{"event": "complete", "id": "night1-validation-b008-b08-p12-ref-attempt1", "requests": 30473, "failures": 0, "rps": 304.73, "package_j": 4253.935105090961, "package_w": 42.53935105090961}
+{"event": "start", "id": "night1-validation-b009-b09-p01-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797371198.1621382}
+{"event": "complete", "id": "night1-validation-b009-b09-p01-cand-attempt1", "requests": 29805, "failures": 0, "rps": 298.05, "package_j": 4396.453031364828, "package_w": 43.96453031364828}
+{"event": "start", "id": "night1-validation-b009-b09-p01-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797371327.4102805}
+{"event": "complete", "id": "night1-validation-b009-b09-p01-ref-attempt1", "requests": 30415, "failures": 0, "rps": 304.15, "package_j": 4241.721366234124, "package_w": 42.41721366234124}
+{"event": "start", "id": "night1-validation-b009-b09-p02-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797371456.1412098}
+{"event": "complete", "id": "night1-validation-b009-b09-p02-cand-attempt1", "requests": 29882, "failures": 0, "rps": 298.82, "package_j": 4343.290579598397, "package_w": 43.43290579598397}
+{"event": "start", "id": "night1-validation-b009-b09-p02-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797371584.8222315}
+{"event": "complete", "id": "night1-validation-b009-b09-p02-ref-attempt1", "requests": 30513, "failures": 0, "rps": 305.13, "package_j": 4249.614670041949, "package_w": 42.49614670041949}
+{"event": "start", "id": "night1-validation-b009-b09-p03-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797371713.9714713}
+{"event": "complete", "id": "night1-validation-b009-b09-p03-cand-attempt1", "requests": 29908, "failures": 0, "rps": 299.08, "package_j": 4376.028701310977, "package_w": 43.760287013109775}
+{"event": "start", "id": "night1-validation-b009-b09-p03-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797371842.8914878}
+{"event": "complete", "id": "night1-validation-b009-b09-p03-ref-attempt1", "requests": 30542, "failures": 0, "rps": 305.42, "package_j": 4254.872863506898, "package_w": 42.54872863506898}
+{"event": "start", "id": "night1-validation-b009-b09-p04-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797371972.0371435}
+{"event": "complete", "id": "night1-validation-b009-b09-p04-ref-attempt1", "requests": 30502, "failures": 0, "rps": 305.02, "package_j": 4254.2884528096765, "package_w": 42.542884528096764}
+{"event": "start", "id": "night1-validation-b009-b09-p04-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797372100.7585196}
+{"event": "complete", "id": "night1-validation-b009-b09-p04-cand-attempt1", "requests": 29935, "failures": 0, "rps": 299.35, "package_j": 4359.043054556474, "package_w": 43.59043054556474}
+{"event": "start", "id": "night1-validation-b009-b09-p05-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797372229.5114784}
+{"event": "complete", "id": "night1-validation-b009-b09-p05-ref-attempt1", "requests": 30529, "failures": 0, "rps": 305.29, "package_j": 4263.251650536433, "package_w": 42.63251650536433}
+{"event": "start", "id": "night1-validation-b009-b09-p05-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797372358.510586}
+{"event": "complete", "id": "night1-validation-b009-b09-p05-cand-attempt1", "requests": 29982, "failures": 0, "rps": 299.82, "package_j": 4376.006629355252, "package_w": 43.76006629355252}
+{"event": "start", "id": "night1-validation-b009-b09-p06-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797372487.6173732}
+{"event": "complete", "id": "night1-validation-b009-b09-p06-cand-attempt1", "requests": 29946, "failures": 0, "rps": 299.46, "package_j": 4379.717739015818, "package_w": 43.797177390158176}
+{"event": "start", "id": "night1-validation-b009-b09-p06-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797372616.2554474}
+{"event": "complete", "id": "night1-validation-b009-b09-p06-ref-attempt1", "requests": 30508, "failures": 0, "rps": 305.08, "package_j": 4273.638029942289, "package_w": 42.73638029942289}
+{"event": "start", "id": "night1-validation-b009-b09-p07-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797372744.928813}
+{"event": "complete", "id": "night1-validation-b009-b09-p07-ref-attempt1", "requests": 30565, "failures": 0, "rps": 305.65, "package_j": 4276.114902023226, "package_w": 42.76114902023226}
+{"event": "start", "id": "night1-validation-b009-b09-p07-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797372873.7580147}
+{"event": "complete", "id": "night1-validation-b009-b09-p07-cand-attempt1", "requests": 29862, "failures": 0, "rps": 298.62, "package_j": 4393.14799288474, "package_w": 43.9314799288474}
+{"event": "start", "id": "night1-validation-b009-b09-p08-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797373002.3814554}
+{"event": "complete", "id": "night1-validation-b009-b09-p08-ref-attempt1", "requests": 30471, "failures": 0, "rps": 304.71, "package_j": 4255.330247819424, "package_w": 42.55330247819424}
+{"event": "start", "id": "night1-validation-b009-b09-p08-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797373130.9770052}
+{"event": "complete", "id": "night1-validation-b009-b09-p08-cand-attempt1", "requests": 29842, "failures": 0, "rps": 298.42, "package_j": 4412.864408930764, "package_w": 44.128644089307635}
+{"event": "start", "id": "night1-validation-b009-b09-p09-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797373260.0109916}
+{"event": "complete", "id": "night1-validation-b009-b09-p09-cand-attempt1", "requests": 29800, "failures": 0, "rps": 298.0, "package_j": 4393.048110324889, "package_w": 43.930481103248894}
+{"event": "start", "id": "night1-validation-b009-b09-p09-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797373388.5270102}
+{"event": "complete", "id": "night1-validation-b009-b09-p09-ref-attempt1", "requests": 30538, "failures": 0, "rps": 305.38, "package_j": 4264.488393031061, "package_w": 42.644883930310606}
+{"event": "start", "id": "night1-validation-b009-b09-p10-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797373518.0063732}
+{"event": "complete", "id": "night1-validation-b009-b09-p10-ref-attempt1", "requests": 30557, "failures": 0, "rps": 305.57, "package_j": 4281.4577736109495, "package_w": 42.8145777361095}
+{"event": "start", "id": "night1-validation-b009-b09-p10-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797373646.7610805}
+{"event": "complete", "id": "night1-validation-b009-b09-p10-cand-attempt1", "requests": 29876, "failures": 0, "rps": 298.76, "package_j": 4400.747770076618, "package_w": 44.007477700766174}
+{"event": "start", "id": "night1-validation-b009-b09-p11-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797373776.018336}
+{"event": "complete", "id": "night1-validation-b009-b09-p11-cand-attempt1", "requests": 30496, "failures": 0, "rps": 304.96, "package_j": 4260.424766175449, "package_w": 42.60424766175449}
+{"event": "start", "id": "night1-validation-b009-b09-p11-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797373904.8875136}
+{"event": "complete", "id": "night1-validation-b009-b09-p11-ref-attempt1", "requests": 30605, "failures": 0, "rps": 306.05, "package_j": 4260.304664693773, "package_w": 42.60304664693773}
+{"event": "start", "id": "night1-validation-b009-b09-p12-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797374033.8897524}
+{"event": "complete", "id": "night1-validation-b009-b09-p12-ref-attempt1", "requests": 30556, "failures": 0, "rps": 305.56, "package_j": 4263.678386935964, "package_w": 42.63678386935964}
+{"event": "start", "id": "night1-validation-b009-b09-p12-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797374162.922423}
+{"event": "complete", "id": "night1-validation-b009-b09-p12-cand-attempt1", "requests": 29984, "failures": 0, "rps": 299.84, "package_j": 4378.753154495731, "package_w": 43.78753154495731}
+{"event": "start", "id": "night1-validation-b010-b10-p01-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797374291.9691145}
+{"event": "complete", "id": "night1-validation-b010-b10-p01-ref-attempt1", "requests": 30586, "failures": 0, "rps": 305.86, "package_j": 4287.991829864681, "package_w": 42.87991829864681}
+{"event": "start", "id": "night1-validation-b010-b10-p01-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797374420.9916985}
+{"event": "complete", "id": "night1-validation-b010-b10-p01-cand-attempt1", "requests": 29932, "failures": 0, "rps": 299.32, "package_j": 4362.263195987791, "package_w": 43.62263195987791}
+{"event": "start", "id": "night1-validation-b010-b10-p02-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797374549.6664653}
+{"event": "complete", "id": "night1-validation-b010-b10-p02-ref-attempt1", "requests": 30579, "failures": 0, "rps": 305.79, "package_j": 4270.148080239072, "package_w": 42.701480802390726}
+{"event": "start", "id": "night1-validation-b010-b10-p02-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797374678.4950109}
+{"event": "complete", "id": "night1-validation-b010-b10-p02-cand-attempt1", "requests": 29894, "failures": 0, "rps": 298.94, "package_j": 4398.680615128949, "package_w": 43.98680615128949}
+{"event": "start", "id": "night1-validation-b010-b10-p03-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797374807.952607}
+{"event": "complete", "id": "night1-validation-b010-b10-p03-ref-attempt1", "requests": 30559, "failures": 0, "rps": 305.59, "package_j": 4267.920896636322, "package_w": 42.67920896636322}
+{"event": "start", "id": "night1-validation-b010-b10-p03-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797374936.3738987}
+{"event": "complete", "id": "night1-validation-b010-b10-p03-cand-attempt1", "requests": 30009, "failures": 0, "rps": 300.09, "package_j": 4376.232131883502, "package_w": 43.76232131883502}
+{"event": "start", "id": "night1-validation-b010-b10-p04-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797375065.2346134}
+{"event": "complete", "id": "night1-validation-b010-b10-p04-cand-attempt1", "requests": 29872, "failures": 0, "rps": 298.72, "package_j": 4415.367600379512, "package_w": 44.15367600379512}
+{"event": "start", "id": "night1-validation-b010-b10-p04-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797375194.6201465}
+{"event": "complete", "id": "night1-validation-b010-b10-p04-ref-attempt1", "requests": 30514, "failures": 0, "rps": 305.14, "package_j": 4262.616706162691, "package_w": 42.62616706162691}
+{"event": "start", "id": "night1-validation-b010-b10-p05-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797375323.192986}
+{"event": "complete", "id": "night1-validation-b010-b10-p05-cand-attempt1", "requests": 29838, "failures": 0, "rps": 298.38, "package_j": 4400.814751951024, "package_w": 44.00814751951024}
+{"event": "start", "id": "night1-validation-b010-b10-p05-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797375452.2638953}
+{"event": "complete", "id": "night1-validation-b010-b10-p05-ref-attempt1", "requests": 30498, "failures": 0, "rps": 304.98, "package_j": 4258.340592779219, "package_w": 42.58340592779219}
+{"event": "start", "id": "night1-validation-b010-b10-p06-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797375580.6977928}
+{"event": "complete", "id": "night1-validation-b010-b10-p06-cand-attempt1", "requests": 29458, "failures": 0, "rps": 294.58, "package_j": 4438.481220901012, "package_w": 44.38481220901012}
+{"event": "start", "id": "night1-validation-b010-b10-p06-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797375709.7243392}
+{"event": "complete", "id": "night1-validation-b010-b10-p06-ref-attempt1", "requests": 30498, "failures": 0, "rps": 304.98, "package_j": 4268.170876801014, "package_w": 42.68170876801014}
+{"event": "start", "id": "night1-validation-b010-b10-p07-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797375838.7120056}
+{"event": "complete", "id": "night1-validation-b010-b10-p07-cand-attempt1", "requests": 29915, "failures": 0, "rps": 299.15, "package_j": 4364.619132330641, "package_w": 43.64619132330641}
+{"event": "start", "id": "night1-validation-b010-b10-p07-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797375967.484834}
+{"event": "complete", "id": "night1-validation-b010-b10-p07-ref-attempt1", "requests": 30467, "failures": 0, "rps": 304.67, "package_j": 4254.048398509622, "package_w": 42.540483985096216}
+{"event": "start", "id": "night1-validation-b010-b10-p08-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797376096.159507}
+{"event": "complete", "id": "night1-validation-b010-b10-p08-cand-attempt1", "requests": 29909, "failures": 0, "rps": 299.09, "package_j": 4367.002812966704, "package_w": 43.670028129667045}
+{"event": "start", "id": "night1-validation-b010-b10-p08-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797376224.6620579}
+{"event": "complete", "id": "night1-validation-b010-b10-p08-ref-attempt1", "requests": 30476, "failures": 0, "rps": 304.76, "package_j": 4254.082769466564, "package_w": 42.54082769466564}
+{"event": "start", "id": "night1-validation-b010-b10-p09-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797376354.1989057}
+{"event": "complete", "id": "night1-validation-b010-b10-p09-ref-attempt1", "requests": 30570, "failures": 0, "rps": 305.7, "package_j": 4284.243732102215, "package_w": 42.84243732102215}
+{"event": "start", "id": "night1-validation-b010-b10-p09-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797376483.1546721}
+{"event": "complete", "id": "night1-validation-b010-b10-p09-cand-attempt1", "requests": 30477, "failures": 0, "rps": 304.77, "package_j": 4268.64056946151, "package_w": 42.6864056946151}
+{"event": "start", "id": "night1-validation-b010-b10-p10-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797376612.2350585}
+{"event": "complete", "id": "night1-validation-b010-b10-p10-ref-attempt1", "requests": 30512, "failures": 0, "rps": 305.12, "package_j": 4274.4268323574215, "package_w": 42.74426832357422}
+{"event": "start", "id": "night1-validation-b010-b10-p10-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797376741.269662}
+{"event": "complete", "id": "night1-validation-b010-b10-p10-cand-attempt1", "requests": 29780, "failures": 0, "rps": 297.8, "package_j": 4404.123716333881, "package_w": 44.04123716333881}
+{"event": "start", "id": "night1-validation-b010-b10-p11-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797376870.0053806}
+{"event": "complete", "id": "night1-validation-b010-b10-p11-ref-attempt1", "requests": 30543, "failures": 0, "rps": 305.43, "package_j": 4267.326441470534, "package_w": 42.673264414705336}
+{"event": "start", "id": "night1-validation-b010-b10-p11-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797376998.4171717}
+{"event": "complete", "id": "night1-validation-b010-b10-p11-cand-attempt1", "requests": 29971, "failures": 0, "rps": 299.71, "package_j": 4382.608344493434, "package_w": 43.82608344493434}
+{"event": "start", "id": "night1-validation-b010-b10-p12-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797377126.9968934}
+{"event": "complete", "id": "night1-validation-b010-b10-p12-cand-attempt1", "requests": 29893, "failures": 0, "rps": 298.93, "package_j": 4414.433593157679, "package_w": 44.14433593157679}
+{"event": "start", "id": "night1-validation-b010-b10-p12-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797377255.755421}
+{"event": "complete", "id": "night1-validation-b010-b10-p12-ref-attempt1", "requests": 30520, "failures": 0, "rps": 305.2, "package_j": 4270.029675789177, "package_w": 42.70029675789178}
+{"event": "start", "id": "night1-validation-b011-b11-p01-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797377384.4402578}
+{"event": "complete", "id": "night1-validation-b011-b11-p01-ref-attempt1", "requests": 30490, "failures": 0, "rps": 304.9, "package_j": 4281.543882889673, "package_w": 42.81543882889673}
+{"event": "start", "id": "night1-validation-b011-b11-p01-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797377512.680892}
+{"event": "complete", "id": "night1-validation-b011-b11-p01-cand-attempt1", "requests": 29884, "failures": 0, "rps": 298.84, "package_j": 4395.491351403296, "package_w": 43.95491351403296}
+{"event": "start", "id": "night1-validation-b011-b11-p02-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797377641.9703093}
+{"event": "complete", "id": "night1-validation-b011-b11-p02-cand-attempt1", "requests": 30497, "failures": 0, "rps": 304.97, "package_j": 4284.079267472029, "package_w": 42.84079267472029}
+{"event": "start", "id": "night1-validation-b011-b11-p02-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797377770.4494877}
+{"event": "complete", "id": "night1-validation-b011-b11-p02-ref-attempt1", "requests": 30548, "failures": 0, "rps": 305.48, "package_j": 4287.68541983515, "package_w": 42.8768541983515}
+{"event": "start", "id": "night1-validation-b011-b11-p03-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797377899.9619708}
+{"event": "complete", "id": "night1-validation-b011-b11-p03-ref-attempt1", "requests": 30596, "failures": 0, "rps": 305.96, "package_j": 4291.836005816236, "package_w": 42.918360058162364}
+{"event": "start", "id": "night1-validation-b011-b11-p03-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797378029.5115707}
+{"event": "complete", "id": "night1-validation-b011-b11-p03-cand-attempt1", "requests": 29919, "failures": 0, "rps": 299.19, "package_j": 4380.298742515966, "package_w": 43.802987425159664}
+{"event": "start", "id": "night1-validation-b011-b11-p04-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797378157.9119372}
+{"event": "complete", "id": "night1-validation-b011-b11-p04-ref-attempt1", "requests": 30490, "failures": 0, "rps": 304.9, "package_j": 4265.5847099442035, "package_w": 42.655847099442035}
+{"event": "start", "id": "night1-validation-b011-b11-p04-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797378286.4649382}
+{"event": "complete", "id": "night1-validation-b011-b11-p04-cand-attempt1", "requests": 29931, "failures": 0, "rps": 299.31, "package_j": 4371.183179590851, "package_w": 43.71183179590851}
+{"event": "start", "id": "night1-validation-b011-b11-p05-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797378414.9519486}
+{"event": "complete", "id": "night1-validation-b011-b11-p05-ref-attempt1", "requests": 30462, "failures": 0, "rps": 304.62, "package_j": 4259.726885424927, "package_w": 42.59726885424927}
+{"event": "start", "id": "night1-validation-b011-b11-p05-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797378543.504844}
+{"event": "complete", "id": "night1-validation-b011-b11-p05-cand-attempt1", "requests": 29888, "failures": 0, "rps": 298.88, "package_j": 4367.451383920386, "package_w": 43.67451383920386}
+{"event": "start", "id": "night1-validation-b011-b11-p06-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797378672.2358258}
+{"event": "complete", "id": "night1-validation-b011-b11-p06-cand-attempt1", "requests": 29807, "failures": 0, "rps": 298.07, "package_j": 4393.362355977297, "package_w": 43.93362355977297}
+{"event": "start", "id": "night1-validation-b011-b11-p06-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797378801.508457}
+{"event": "complete", "id": "night1-validation-b011-b11-p06-ref-attempt1", "requests": 30534, "failures": 0, "rps": 305.34, "package_j": 4282.002985076979, "package_w": 42.820029850769785}
+{"event": "start", "id": "night1-validation-b011-b11-p07-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797378930.4841063}
+{"event": "complete", "id": "night1-validation-b011-b11-p07-cand-attempt1", "requests": 29955, "failures": 0, "rps": 299.55, "package_j": 4379.094589939341, "package_w": 43.79094589939341}
+{"event": "start", "id": "night1-validation-b011-b11-p07-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797379060.0257218}
+{"event": "complete", "id": "night1-validation-b011-b11-p07-ref-attempt1", "requests": 30489, "failures": 0, "rps": 304.89, "package_j": 4286.02741285041, "package_w": 42.860274128504095}
+{"event": "start", "id": "night1-validation-b011-b11-p08-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797379189.2773113}
+{"event": "complete", "id": "night1-validation-b011-b11-p08-ref-attempt1", "requests": 30513, "failures": 0, "rps": 305.13, "package_j": 4286.59895985201, "package_w": 42.8659895985201}
+{"event": "start", "id": "night1-validation-b011-b11-p08-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797379318.000874}
+{"event": "complete", "id": "night1-validation-b011-b11-p08-cand-attempt1", "requests": 29781, "failures": 0, "rps": 297.81, "package_j": 4391.658402256668, "package_w": 43.916584022566674}
+{"event": "start", "id": "night1-validation-b011-b11-p09-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797379446.5129344}
+{"event": "complete", "id": "night1-validation-b011-b11-p09-cand-attempt1", "requests": 29813, "failures": 0, "rps": 298.13, "package_j": 4361.037163887173, "package_w": 43.610371638871726}
+{"event": "start", "id": "night1-validation-b011-b11-p09-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797379574.9954486}
+{"event": "complete", "id": "night1-validation-b011-b11-p09-ref-attempt1", "requests": 30476, "failures": 0, "rps": 304.76, "package_j": 4282.753098120913, "package_w": 42.82753098120913}
+{"event": "start", "id": "night1-validation-b011-b11-p10-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797379704.274548}
+{"event": "complete", "id": "night1-validation-b011-b11-p10-cand-attempt1", "requests": 29816, "failures": 0, "rps": 298.16, "package_j": 4413.967817371711, "package_w": 44.13967817371711}
+{"event": "start", "id": "night1-validation-b011-b11-p10-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797379833.5120473}
+{"event": "complete", "id": "night1-validation-b011-b11-p10-ref-attempt1", "requests": 30596, "failures": 0, "rps": 305.96, "package_j": 4306.410978544503, "package_w": 43.064109785445034}
+{"event": "start", "id": "night1-validation-b011-b11-p11-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797379962.4303825}
+{"event": "complete", "id": "night1-validation-b011-b11-p11-cand-attempt1", "requests": 29948, "failures": 0, "rps": 299.48, "package_j": 4380.097528500482, "package_w": 43.800975285004824}
+{"event": "start", "id": "night1-validation-b011-b11-p11-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797380090.737947}
+{"event": "complete", "id": "night1-validation-b011-b11-p11-ref-attempt1", "requests": 30636, "failures": 0, "rps": 306.36, "package_j": 4301.48381656222, "package_w": 43.0148381656222}
+{"event": "start", "id": "night1-validation-b011-b11-p12-ref-attempt1", "duration": 100, "users": 3, "epoch": 1797380219.7681828}
+{"event": "complete", "id": "night1-validation-b011-b11-p12-ref-attempt1", "requests": 30661, "failures": 0, "rps": 306.61, "package_j": 4311.560068851337, "package_w": 43.11560068851337}
+{"event": "start", "id": "night1-validation-b011-b11-p12-cand-attempt1", "duration": 100, "users": 3, "epoch": 1797380348.6389096}
+{"event": "complete", "id": "night1-validation-b011-b11-p12-cand-attempt1", "requests": 29840, "failures": 0, "rps": 298.4, "package_j": 4420.733565399423, "package_w": 44.207335653994235}
+restored 1797380522.5946915

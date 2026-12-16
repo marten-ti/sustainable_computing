@@ -1,0 +1,7 @@
+{
+  "go_version": "go1.23.4",
+  "go_archive_sha256": "6924efde5de86fe277676e929dc9917d466efa02fb934197bc2eba35d5680971",
+  "upstream_revision": "5f4ccc7d1c4312c72e97cba777c4f6a586026e59",
+  "upstream_main_sha256": "862b2c7bba24205db7ed81ec8af7fd9abb960245e3df1c56a1b497d34d4b39c0",
+  "binary_sha256": "8bb03f4acc3b4b9995a209f245a90e69dd06c224f8e78eeb16ed9282007e336d"
+}
