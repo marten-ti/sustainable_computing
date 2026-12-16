@@ -1,0 +1,53 @@
+# Copy alongside research/duration/advisor.py in a trusted, same-repository workflow.
+# Only the trusted collector should supply pairs. Never run PR code on the lab host.
+name: Energy advisory
+on:
+  workflow_call:
+    inputs:
+      pairs:
+        type: string
+        required: true
+      threshold:
+        type: number
+        default: 5
+      recheck:
+        type: number
+        default: 4
+    outputs:
+      result:
+        value: ${{ jobs.score.outputs.result }}
+permissions:
+  contents: read
+jobs:
+  score:
+    runs-on: ubuntu-latest
+    outputs:
+      result: ${{ steps.assess.outputs.result }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - id: assess
+        env:
+          PAIRS: ${{ inputs.pairs }}
+          THRESHOLD: ${{ inputs.threshold }}
+          RECHECK: ${{ inputs.recheck }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          printf '%s\n' "$PAIRS" > "$RUNNER_TEMP/pairs.json"
+          python3 research/duration/advisor.py score "$RUNNER_TEMP/pairs.json" \
+            --threshold "$THRESHOLD" --recheck "$RECHECK" > "$RUNNER_TEMP/out.json" || {
+              echo 'result=abstain' >> "$GITHUB_OUTPUT"
+              echo 'No usable energy decision. Inspect data integrity.' >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            }
+          python3 - "$RUNNER_TEMP/out.json" <<'PYTHON'
+          import json, os, sys
+          with open(sys.argv[1]) as f:
+              row = json.load(f)
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as f:
+              print('result=' + row['result'], file=f)
+          with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as f:
+              print(f"**Energy advisory** {row['result']} ({row['change_pct']:+.2f}% over {row['pairs']} pair(s))", file=f)
+          PYTHON

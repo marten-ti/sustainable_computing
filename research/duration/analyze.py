@@ -102,8 +102,20 @@ def pairwise(events,rapl):
     write('prefixes.csv',prefixes)
     by_key={(r['run_id'],r['seconds']):r for r in prefixes}
     schedule=read('plan.csv')
+    # A failed final arm can be absent from an interrupted controller's CSV.
+    # Only the append-only run_end record determines the actual attempt state.
+    tried={r['row']['id']:r for r in runs if r['stage']=='validation'}
+    for block in {r['block'] for r in schedule}:
+        if all(r['id'] in tried for r in schedule if r['block']==block):
+            completed.add(int(block))
     results={r['id']:r for r in read('validation-results.csv')}
     assert set(results)=={r['id'] for r in schedule}
+    for key,record in tried.items():
+        if results[key]['status']=='not_run':
+            assert record['status']!='ok'
+            results[key]['status']=record['status']
+            results[key]['verified_arm']=record['verified_arm']
+    write('reconciled-results.csv',list(results.values()))
     decisions=[]
     summary=[]
     for r,s in zip(schedule[::2],schedule[1::2]):
@@ -124,6 +136,8 @@ def pairwise(events,rapl):
         if status!='valid':
             continue
         for d in WINDOWS:
+            if d>int(r['seconds']):
+                continue
             members={x['role']:by_key[by_id[x['id']]['run_id'],d] for x in (r,s)}
             ref,cand=members['ref'],members['cand']
             assert ref['k']==0
@@ -133,15 +147,44 @@ def pairwise(events,rapl):
             decisions.append(dict(group=group,block=int(r['block']),condition=r['condition'],
                 seconds=d,first_role=r['role'],log_effect=log_effect,effect_pct=math.expm1(log_effect)*100,
                 alert=int(log_effect>math.log1p(.05)),direct_effect_pct=math.expm1(alt)*100,
-                direct_alert=int(alt>math.log1p(.05)),wall_s_projected=seconds_cost-2*(100-d),
-                package_j_projected=energy_cost-sum(energy(*rapl,x['start_epoch']+d,x['start_epoch']+100)
+                direct_alert=int(alt>math.log1p(.05)),wall_s_projected=seconds_cost-2*(int(r['seconds'])-d),
+                package_j_projected=energy_cost-sum(energy(*rapl,x['start_epoch']+d,x['start_epoch']+int(r['seconds']))
                                                     for x in (ref,cand))))
     write('comparison-status.csv',summary)
     write('decisions.csv',decisions)
     return decisions,summary
 
 
+def stability(summary):
+    groups={r['group'] for r in summary if r['status']=='valid'}
+    refs=[r for r in read('prefixes.csv') if r['stage']=='validation' and r['role']=='ref'
+          and r['id'].rsplit('-',1)[0] in groups]
+    if not refs:
+        return
+    assert all(int(r['k'])==0 for r in refs)
+    blocks=sorted({int(r['block']) for r in refs})
+    rng=np.random.default_rng(20261215)
+    draws=rng.integers(0,len(blocks),size=(20000,len(blocks)))
+    rows=[]
+    for d in WINDOWS:
+        sample=[r for r in refs if int(r['seconds'])==d]
+        assert len(sample)==len(groups)
+        for key in ('j_per_checkout','package_j','throughput','direct_j_per_checkout'):
+            values=np.array([float(r[key]) for r in sample])
+            parts=[np.array([float(r[key]) for r in sample if int(r['block'])==b]) for b in blocks]
+            sizes=np.array([len(x) for x in parts])[draws].sum(axis=1)
+            totals=np.array([sum(x) for x in parts])[draws].sum(axis=1)
+            squares=np.array([sum(x*x) for x in parts])[draws].sum(axis=1)
+            sd=np.sqrt(np.maximum(0,(squares-totals**2/sizes)/(sizes-1)))
+            lo,hi=np.percentile(sd*sizes/totals*100,[2.5,97.5])
+            rows.append(dict(seconds=d,measure=key,n=len(values),mean=values.mean(),
+                        sample_sd=values.std(ddof=1),cv_pct=100*values.std(ddof=1)/values.mean(),
+                        block_low_pct=lo,block_high_pct=hi))
+    write('reference-cv.csv',rows)
+
+
 def analyze(decisions,summary):
+    stability(summary)
     blocks=sorted({x['block'] for x in decisions})
     if not blocks:
         return

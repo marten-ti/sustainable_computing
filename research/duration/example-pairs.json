@@ -1,0 +1,4 @@
+[
+  {"id":"a1","context":"fixture-v1","order":"AB","valid":true,"ref_j":100,"ref_units":100,"cand_j":106,"cand_units":100},
+  {"id":"a2","context":"fixture-v1","order":"BA","valid":true,"ref_j":102,"ref_units":100,"cand_j":107,"cand_units":100}
+]
