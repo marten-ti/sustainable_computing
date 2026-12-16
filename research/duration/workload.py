@@ -85,7 +85,7 @@ def conduct():
     study.write(DATA/'plan.csv',schedule)
     study.write(DATA/'characterization-plan.csv',calibration)
     digest = lambda p: hashlib.sha256(p.read_bytes()).hexdigest()
-    freeze = dict(k=DOSE, seed=SEED, threshold=.05, recheck_above=.04, epoch=time.time(),
+    freeze = dict(k=DOSE, seed=SEED, threshold=.05, recheck_above=.04, frozen_epoch=time.time(),
                   plan_sha256=digest(DATA/'plan.csv'), calibration_sha256=digest(DATA/'characterization-plan.csv'),
                   protocol_sha256=digest(BASE/'PROTOCOL.md'))
     save_json(DATA/'frozen.json',freeze)
