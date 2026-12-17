@@ -1,0 +1,34 @@
+.......
+----------------------------------------------------------------------
+Ran 7 tests in 0.001s
+
+OK
+......
+----------------------------------------------------------------------
+Ran 6 tests in 0.003s
+
+OK
+preflight passed 1797461756.3182774
+active target {'scrapeInterval': '1s', 'scrapeTimeout': '900ms', 'health': 'up', 'lastScrapeDuration': 0.248711309} 1797461809.5582137
+{"event": "start", "id": "smoke-u1", "duration": 15, "users": 1, "epoch": 1797461834.9091573}
+{"event": "complete", "id": "smoke-u1", "requests": 2122, "failures": 0, "rps": 141.46666666666667, "package_j": 449.3987783305347, "package_w": 29.95991855536898}
+{"event": "start", "id": "smoke-u3", "duration": 20, "users": 3, "epoch": 1797461876.4988976}
+{"event": "complete", "id": "smoke-u3", "requests": 6160, "failures": 0, "rps": 308.0, "package_j": 856.4215548057109, "package_w": 42.821077740285546}
+{"event": "start", "id": "smoke-u5", "duration": 30, "users": 5, "epoch": 1797461922.988073}
+{"event": "complete", "id": "smoke-u5", "requests": 11032, "failures": 0, "rps": 367.73333333333335, "package_j": 1258.196204258129, "package_w": 41.939873475270964}
+smoke gate {'passed': True, 'users_selected': 3, 'candidates': [{'run_id': 'smoke-u1', 'users': 1, 'failures': 0, 'rps': 141.46666666666667, 'p95_latency_ms': 9.269278962165117, 'peak_node_cpu_fraction': 0.39358974352649995}, {'run_id': 'smoke-u3', 'users': 3, 'failures': 0, 'rps': 308.0, 'p95_latency_ms': 12.732523959130049, 'peak_node_cpu_fraction': 0.7020408163593881}, {'run_id': 'smoke-u5', 'users': 5, 'failures': 0, 'rps': 367.73333333333335, 'p95_latency_ms': 18.36746698245406, 'peak_node_cpu_fraction': 0.7876802095889083}], 'selection_rule': 'Highest tested user count with zero failures, observed peak node CPU <=75%, p95 latency <100 ms', 'checks': ['complete shopping flows', 'zero failures', 'real energy data bracketing measurement', 'counter continuity', 'timing within 0.5 seconds']}
+restored 1797462038.5103
+Traceback (most recent call last):
+  File "/root/.codex/worktrees/workload-2026-12-16/sustainable_computing/research/duration/run.py", line 84, in <module>
+    main()
+    ~~~~^^
+  File "/root/.codex/worktrees/workload-2026-12-16/sustainable_computing/research/duration/run.py", line 76, in main
+    conduct()
+    ~~~~~~~^^
+  File "/root/.codex/worktrees/workload-2026-12-16/sustainable_computing/research/duration/workload.py", line 92, in conduct
+    c.event('frozen_design',**freeze)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/.codex/worktrees/workload-2026-12-16/sustainable_computing/research/adaptive/campaign.py", line 112, in event
+    record = dict(event=event, stage=self.stage, epoch=time.time(),
+                  monotonic=time.monotonic(), **fields)
+TypeError: dict() got multiple values for keyword argument 'epoch'

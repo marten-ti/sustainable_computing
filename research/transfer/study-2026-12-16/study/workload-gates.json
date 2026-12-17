@@ -1,0 +1,18 @@
+{
+  "one": {
+    "run_id": "smoke-u1",
+    "users": 1,
+    "failures": 0,
+    "rps": 142.4,
+    "p95_latency_ms": 9.232650976628065,
+    "peak_node_cpu_fraction": 0.3540051679991682
+  },
+  "three": {
+    "run_id": "smoke-u3",
+    "users": 3,
+    "failures": 0,
+    "rps": 309.35,
+    "p95_latency_ms": 12.757332064211369,
+    "peak_node_cpu_fraction": 0.6822429906965306
+  }
+}

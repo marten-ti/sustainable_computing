@@ -1,0 +1,9 @@
+users,seconds,compared_to,neither,both,only_other,only_conditional,invalid
+1,30,single,21,2,1,0,0
+1,30,always,22,2,0,0,0
+1,45,single,23,0,1,0,0
+1,45,always,24,0,0,0,0
+3,30,single,20,1,0,3,0
+3,30,always,20,4,0,0,0
+3,45,single,16,2,3,3,0
+3,45,always,19,5,0,0,0

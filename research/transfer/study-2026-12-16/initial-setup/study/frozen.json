@@ -1,0 +1,14 @@
+{
+  "k": {
+    "sham": 0,
+    "low": 139,
+    "high": 176
+  },
+  "seed": 20261217,
+  "threshold": 0.05,
+  "recheck_above": 0.04,
+  "epoch": 1797461980.1174028,
+  "plan_sha256": "5792de1ba5d1ffb4402df7b296d3ebff06622394f1964731a593075a520f5bfd",
+  "calibration_sha256": "9eb1ad7d7defdb40abd87154aa467a0db4f0f1d04e8f82ec6fd8e95f07355ac5",
+  "protocol_sha256": "44e7c912130907acfe4a5da9da781a17f7a67b13b05865d3260f0071bb25882d"
+}

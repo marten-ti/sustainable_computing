@@ -1,0 +1,18 @@
+{
+  "seconds": 28710.000005483627,
+  "package_j": 1037537.260523,
+  "max_direct_gap_s": 1.0026774406433105,
+  "throttles": 0,
+  "completed_blocks": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "cutoff_races": 1,
+  "max_gap_s": 2.0,
+  "median_abs_meter_difference_pct": 0.02031644048639536,
+  "max_abs_meter_difference_pct": 0.17075615817694345
+}

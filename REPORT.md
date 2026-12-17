@@ -1,5 +1,7 @@
 # Preliminary energy benchmark results
 
+> This report preserves the November baseline study. The [December paper](PAPER.md) adds controlled regressions, independent duration comparisons, workload transfer and break-even analysis.
+
 ## Main finding
 
 Completed **32 baseline runs**: eight repetitions at each of 15, 30, 60 and 120 seconds, after smoke testing. There were **562,888 measured HTTP requests and 0 failures**. All runs used 3 concurrent users, no think-time pauses, the same shopping scenario and per-user seed. **These results do not establish a shortest reliable regression-detection duration.** No actual regression variant was run, and eight baseline repetitions per duration cannot validate both 80% detection and a 5% false-alarm ceiling.

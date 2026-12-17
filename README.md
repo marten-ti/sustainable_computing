@@ -1,5 +1,13 @@
 # How long is long enough? Energy benchmarking for CI/CD
 
+**17 December 2026 · [Read the paper](PAPER.md) · [PDF](PAPER.pdf) · [Study data](research/transfer/study-2026-12-16/) · [Reproduce the analysis](research/transfer/REPRODUCE.md)**
+
+The latest experiment used 384 validation runs in 96 decisions at fixed 1 Hz. At three shoppers, the conditional rule flagged 3/9 larger CPU interventions at 30 s and 5/9 at 45 s. With one shopper, the same intervention lacked an independently calibrated above-threshold effect. Neither duration demonstrated the required reliability. The [next experiment](research/transfer/NEXT.md) is workload-specific calibration followed by independent validation.
+
+[Earlier 1 Hz duration study](research/duration/study-2026-12-15/REPORT.md) · [Initial adaptive campaign](research/adaptive/campaign-2026-12-14/REPORT.md) · [Registered workload design](research/transfer/PROTOCOL.md)
+
+## November 2026 pilot archive
+
 Research code, measured data and print-ready figures for our **20 November 2026 poster session**. We study how benchmark duration affects energy measurement variability and the cost of future energy regression testing (ERT).
 
 **Preliminary finding:** longer benchmarks consumed approximately proportionally more energy, but did not consistently reduce relative variability. These are baseline measurements; regression detection reliability has not yet been validated.

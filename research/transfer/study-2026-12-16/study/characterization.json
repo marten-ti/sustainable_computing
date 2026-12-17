@@ -1,0 +1,98 @@
+[
+  {
+    "group": "cal1-u3-high",
+    "users": 3,
+    "condition": "high",
+    "log_change": 0.04742619048341423
+  },
+  {
+    "group": "cal1-u3-low",
+    "users": 3,
+    "condition": "low",
+    "log_change": 0.0407561541380182
+  },
+  {
+    "group": "cal1-u1-high",
+    "users": 1,
+    "condition": "high",
+    "log_change": 0.05493667006937624
+  },
+  {
+    "group": "cal1-u1-low",
+    "users": 1,
+    "condition": "low",
+    "log_change": 0.02875390668657194
+  },
+  {
+    "group": "cal2-u1-high",
+    "users": 1,
+    "condition": "high",
+    "log_change": 0.040393287441532505
+  },
+  {
+    "group": "cal2-u3-low",
+    "users": 3,
+    "condition": "low",
+    "log_change": 0.03995113340212395
+  },
+  {
+    "group": "cal2-u1-low",
+    "users": 1,
+    "condition": "low",
+    "log_change": 0.04184543898328174
+  },
+  {
+    "group": "cal2-u3-high",
+    "users": 3,
+    "condition": "high",
+    "log_change": 0.052172926544289226
+  },
+  {
+    "group": "cal3-u3-low",
+    "users": 3,
+    "condition": "low",
+    "log_change": 0.03728160180231661
+  },
+  {
+    "group": "cal3-u1-high",
+    "users": 1,
+    "condition": "high",
+    "log_change": 0.05640765577616658
+  },
+  {
+    "group": "cal3-u1-low",
+    "users": 1,
+    "condition": "low",
+    "log_change": 0.033581269051963965
+  },
+  {
+    "group": "cal3-u3-high",
+    "users": 3,
+    "condition": "high",
+    "log_change": 0.050101784568774475
+  },
+  {
+    "group": "cal4-u3-low",
+    "users": 3,
+    "condition": "low",
+    "log_change": 0.04395149389909243
+  },
+  {
+    "group": "cal4-u3-high",
+    "users": 3,
+    "condition": "high",
+    "log_change": 0.051018811152049814
+  },
+  {
+    "group": "cal4-u1-low",
+    "users": 1,
+    "condition": "low",
+    "log_change": 0.043856968437155405
+  },
+  {
+    "group": "cal4-u1-high",
+    "users": 1,
+    "condition": "high",
+    "log_change": 0.03523922513648176
+  }
+]
