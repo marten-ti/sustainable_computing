@@ -1,0 +1,10 @@
+{
+  "epoch": 1797574437.530175,
+  "target": {
+    "scrapeInterval": "5s",
+    "scrapeTimeout": "5s",
+    "health": "up",
+    "lastScrapeDuration": 0.134133551
+  },
+  "spec_equal": true
+}

@@ -1,0 +1,36 @@
+{
+  "base": "2d9deebcec0d37f412b218a8bc7cfdd936c3dc29",
+  "execution": "87c85c62a3a749fe7aa66cefcc3ca223735713a7",
+  "machine": "x86_64",
+  "kernel": "6.12.94+deb13-amd64",
+  "python": "3.13.5",
+  "cpu": "Intel(R) Core(TM) i7-6700 CPU @ 3.40GHz",
+  "governor": "powersave",
+  "package_versions": {
+    "locust": "2.47.0",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2"
+  },
+  "hashes": {
+    "research/adaptive/campaign.py": "6840a5ba03678c4bfe1c4aa37fc06f58358a9e2546fd9593c4c36cc2d23e5f32",
+    "research/adaptive/deployment.py": "d5423949f79a9ce51812837a5422ce0fb6f337faed612632cf9932cd32c1ee66",
+    "research/adaptive/study.py": "3b9ca99a88a42d2f0a60c9d995d16854b849a8895a42ebbfe6d1ee62b8a3c44e",
+    "research/duration/design.py": "3951465b339d8f693671400f291143cf85c5a73b5fdfd520b2af43c4bde93976",
+    "research/duration/control.py": "d2ed76c043863eacc8d9ef531270698e6c5951fe89249b2501efb984eed20278",
+    "research/duration/workload.py": "c453ebe5a6e024c26ddf99f9b2e2eaf82e77ee847140fda707227b16f20642e5",
+    "research/duration/run.py": "3cda907600d0d490943eeafdf8257a07e9ad0b522fd1bde14cdbf567ea6f5fde",
+    "research/duration/validity.py": "d04ece994e4446d1cdebb9e6fd23bc845aca9fcf84bade55d7072548a8d26841",
+    "research/validity/PROTOCOL.md": "56b86448636b7339af490b54565c709ac655a05f16d8ed82abd482acba340370",
+    "research/validity/plan.csv": "993e79d026dbd127c5aa55ddba448ceb6d1a0653b3524c87936b77cd1fd7ff1f",
+    "research/transfer/study-2026-12-16/study/calibration-estimates.csv": "87e318c8d047a41e647f0319afebb8eb9228ce35de4e3ab613b5b2c2996498ba",
+    "research/transfer/study-2026-12-16/study/decisions.csv": "f4236aa0ae5fcaa30a9196531efc8ec59401a4044b16bb009e74ec116da9bf1c",
+    "research/transfer/study-2026-12-16/study/break-even.csv": "0bafa8adb0e7a9f27ca501c03674f5736920db05003b8dd7ddd92ed599d9b5b1",
+    "research/duration/study-2026-12-15/C/study/policies.csv": "fdb3f805891b4ee067a98bab48c831c693b3799d86b277d1ba0ca2328211dfdc",
+    "pipeline.py": "c7280ca2334fb499661544ea8dd9d9802b5582923e6b6e4802f84c8ac22fb5de",
+    "locustfile.py": "d140e0f482cd7bc1beb1964417a0d76cd992eae0cc4a6274d222d939e37e1b14",
+    "requirements.lock.txt": "1e862377e65ee78c05fca114102021f645e55fe55ab28b8f06feb15050270e24",
+    "research/experiment.py": "154740bc2c2c8a74ce4db3264e27501cdffe3a2ee6263f984b53db864b6469e3"
+  },
+  "placement": "co-located generator on one node"
+}

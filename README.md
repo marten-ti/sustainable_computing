@@ -1,10 +1,14 @@
 # How long is long enough? Energy benchmarking for CI/CD
 
-**17 December 2026 · [Read the paper](PAPER.md) · [PDF](PAPER.pdf) · [Study data](research/transfer/study-2026-12-16/) · [Reproduce the analysis](research/transfer/REPRODUCE.md)**
+**18 December 2026 · [Read the paper](PAPER.md) · [PDF](PAPER.pdf) · [Decision audit](research/validity/AUDIT.md) · [Data](research/validity/study-2026-12-17/) · [Reproduce the analysis](research/validity/REPRODUCE.md)**
 
-The latest experiment used 384 validation runs in 96 decisions at fixed 1 Hz. At three shoppers, the conditional rule flagged 3/9 larger CPU interventions at 30 s and 5/9 at 45 s. With one shopper, the same intervention lacked an independently calibrated above-threshold effect. Neither duration demonstrated the required reliability. The [next experiment](research/transfer/NEXT.md) is workload-specific calibration followed by independent validation.
+**Neither 30 nor 45 seconds is validated for a blocking CI check.** The apparent three-shopper advantage at 45 s rests on four discordant cases. The original software change had an uncertain energy effect near the 5% threshold.
 
-[Earlier 1 Hz duration study](research/duration/study-2026-12-15/REPORT.md) · [Initial adaptive campaign](research/adaptive/campaign-2026-12-14/REPORT.md) · [Registered workload design](research/transfer/PROTOCOL.md)
+A [new control study](research/validity/PROTOCOL.md) tested workload-specific changes in 288 fresh 60 s runs at fixed 1 Hz. At three shoppers the +4.05% and +6.11% controls passed the primary criteria, but the upper interval exceeded the allowed range when adjacent time blocks were combined. At one shopper the upper change reached +5.38%, short of the target. An exploratory review found that five runs overlapping database maintenance with compaction ranked highest in their respective comparison groups. All five remain in the analysis.
+
+The next priority is to replicate the three-shopper controls on independent days and test the monitoring hypothesis prospectively. Earlier study records remain available.
+
+[Standalone workload study](research/transfer/study-2026-12-16/) · [Earlier 1 Hz study](research/duration/study-2026-12-15/REPORT.md) · [Initial adaptive campaign](research/adaptive/campaign-2026-12-14/REPORT.md) · [Original poster](docs/POSTER.md)
 
 ## November 2026 pilot archive
 

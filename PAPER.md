@@ -1,193 +1,259 @@
-# How long is long enough for energy regression testing?
+# How long should a 5% energy regression check run?
 
-**Workload, benchmark duration and the energy cost of a CI decision**
+**A workload-controlled study of benchmark duration, calibration and energy break-even**
 
-Research manuscript · 17 December 2026 · Online Boutique on a dedicated Linux host
+Research manuscript · 18 December 2026 · Online Boutique on a single Linux host
 
 ## Abstract
 
-Energy regression tests consume some of the energy they seek to save. We investigated whether a duration and repetition rule selected on a checkout workload would retain its reliability and economic value when concurrency changed. We randomized 384 validation runs in 96 four-run decisions, crossing one and three closed-loop shoppers with standalone 30 and 45 second measurements at 1 Hz. Two fixed amounts of extra CPU work and an unchanged control were characterized separately from validation.
+A code change chosen to test a 5% energy alert may itself fall below the cutoff. This ambiguity complicates comparisons of short benchmarks. We asked whether 30 or 45 seconds per run could support a 5% alert threshold at a defensible energy cost. We measured CPU-package joules per successful checkout at 1 Hz with one or three closed-loop shoppers.
 
-The same larger code change increased package joules per checkout by 4.38% with one shopper and 5.15% with three at 45 seconds. With one shopper, average package power actually fell as energy per checkout rose. At three shoppers the conditional rule flagged 3/9 larger changes at 30 seconds and 5/9 at 45 seconds. Its earlier result of 28/30 at 45 seconds did not recur. Replaying selective repetition produced the same decisions as mandatory repetition on all 96 cases and used 18.6–33.3% less package energy, depending on the configuration. The evidence cannot establish equivalence or certify either duration for merge blocking.
+In 96 randomized four-run decisions, the same CPU intervention at three shoppers triggered 3/9 alerts at 30 seconds and 5/9 at 45 seconds. Only four matched cases disagreed. Independent estimates of the intervention’s effect spanned the threshold at both loads. These counts therefore describe alerts on specified code, with uncertain sensitivity to a true above-threshold regression.
 
-Under an illustrative three-shopper scenario, the longer conditional check reached modeled energy break-even after fewer affected operations despite consuming more energy per test. This ranking was sensitive to the small number of observed alerts. We propose selecting the cheapest validated policy for a specified system, workload and production exposure, with an explicit option to return no qualifying configuration.
+We then froze workload-specific controls targeting +4% and +6% and tested them in 288 fresh runs. At three shoppers the effects were **4.05% and 6.11%**, meeting the primary calibration criteria. Combining adjacent time blocks widened the upper interval beyond the allowed range. At one shopper the upper control reached **5.38%**, missing the target. An exploratory audit found five windows overlapping database maintenance with compaction. Each ranked highest in energy per checkout among comparable runs in its session.
 
-### Research questions
+**Neither duration is validated for blocking a merge.** Credible duration selection requires separately calibrated controls, independent validation and enough deployment exposure to recover the cost of testing. We quantify that cost and identify a specific threat to replication on shared measurement hosts.
 
-**RQ1.** How does duration affect measurement variability and the probability of alerting on a specified change?
+### Questions
 
-**RQ2.** Which combinations of duration and repetition meet prespecified reliability targets at the lowest full decision cost?
+**RQ1.** How much evidence supports a difference in alert reliability between standalone 30 and 45 second tests?
 
-**RQ3.** How does the operating condition of a system under test (SUT) affect calibration, decision cost and energy break-even?
+**RQ2.** Can a fixed amount of additional work or a workload-specific calibration establish controls on either side of 5%?
 
-The first two questions extend the November poster. The third follows from a limitation of the preceding studies, which held concurrency constant. This experiment examines transfer within one application and host. Generalization across applications remains an open empirical question.
+**RQ3.** How do workload, repetition and calibration change the energy needed to recover the cost of a CI check?
 
-## 1. Motivation and prior evidence
+## 1. What would count as a reliable check?
 
-An energy check in continuous integration (CI) needs a stable unit of useful work and a decision that justifies its cost. Developer tests offer an existing workload for assessing changes [1]. Measurement guidance emphasizes control of execution conditions [2]. Benchmark design must also distinguish repeated observations from independent experimental units [3]. Dynamic execution strategies studied for performance microbenchmarks [4] suggest evaluating selective repetition for energy measurements.
+The operational rule flags a measured increase **strictly above 5%**. The design goals are at most 5% alerts on a control near +4% and at least 80% alerts on one near +6%. We separately track alerts on unchanged software. We require the relevant confidence limits to clear both error budgets before recommending a blocking check. The threshold and budgets are engineering choices. A team facing different consequences for missed regressions and false alarms would need different limits.
 
-Previous work has varied request load and architecture in microservices [5]. Recent workload-aware refactoring research reports changes in energy-impact classifications across workloads [6]. EnergyTrackr already supports commit-level energy analysis [7]. We focus on how measurement duration, a fixed software intervention and the cost of a decision interact in a running service. We make no claim of novelty for adaptive stopping itself.
+For a continuous estimate with symmetric error centered at exactly 5%, the probability of exceeding 5% is one half. That argument applies to a fixed estimator. A conditional repeat has an additional selection step. Demonstrating a change relative to zero, estimating its magnitude and deciding whether it exceeds a practical threshold are three different questions.
 
-### How the design evolved
+### Prior work and contribution
 
-| Study | Evidence used for the next design | Constraint on interpretation |
+Developer tests have been proposed as workloads for energy regression testing [1]. Measurement guidance emphasizes operating conditions and replication [2, 3]. Dynamic stopping has been studied for performance microbenchmarks [4]. Service load, system scale and software revisions affect energy measurements [5, 6], and EnergyTrackr supports analysis across commits [7]. We study a narrower question. Can the size of a control change be trusted when comparing benchmark durations and their energy cost on a running service?
+
+### How the evidence accumulated
+
+| Stage | What we learned | What remained unresolved |
 | --- | --- | --- |
-| November pilot | 32 baseline runs at 15–120 s showed that the least variable duration depended on the energy metric. | No real regression variant. |
-| December adaptive study | A 300 s reference window had 0.60 times the J/checkout coefficient of variation at 120 s. Its block interval was 0.37–0.94. | A different threshold and 5 s sampling prevent direct comparison. |
-| First 1 Hz study | At 80 s the larger session gave 4/53 alerts on the smaller intervention and 30/34 on the larger one. Four smaller-intervention alerts remained at 100 s. | Shorter windows were prefixes of 100 s traces. |
-| Fresh 45 s follow-up | Conditional checking gave 0/39 and 28/30 respectively. A post hoc 30 s prefix gave 0/39 and 26/30. | The candidate durations needed independent runs. |
+| November pilot | In 32 baseline runs the least variable duration depended on the metric. | No controlled regression. |
+| Adaptive study | At 5 s sampling, the 300 s to 120 s ratio of reference J/order coefficients of variation was 0.60, with a block interval of 0.37–0.94. | Different threshold and instrumentation schedule. |
+| First 1 Hz study | At 80 s the larger session gave 4/53 smaller-dose and 30/34 larger-dose alerts. Four smaller-dose alerts remained at 100 s. | Shorter windows came from 100 s traces. |
+| Independent 45 s study | Conditional repetition flagged 0/39 valid smaller and 28/30 larger changes. A post hoc 30 s prefix gave 0/39 and 26/30. | The candidate durations needed separate executions. |
 
-These observations informed the present choices. No earlier observation contributes to a new confidence interval. The 30 s challenger was the shortest tested conditional prefix that met both point targets through 45 s. The 45 s comparator had fresh evidence and a plausible cost advantage over mandatory repetition. The 1 Hz interval remained fixed, so the study cannot estimate the impact of sampling frequency.
+We chose 45 s as a feasible intermediate duration and 30 s as the shortest promising conditional prefix through 45 s. These were data-informed candidates. Fresh standalone comparisons and a subsequent control study supply the principal evidence below. We do not pool sessions for inference.
 
-### What the threshold means
+## 2. System, intervention and measurement
 
-The operational rule flags a measured increase strictly above 5%. Our design targets at least 80% detection for an above-threshold control and at most 5% alerts on a below-threshold control. An unchanged control tests a separate false-alarm question. For continuous, symmetric error around exactly 5%, about half of estimates cross the threshold. Demanding 80% detection at that exact boundary would require a different decision rule.
+**Test environment.** An Intel Core i7-6700 host with a single CPU package ran Debian, one MicroK8s node, 11 Online Boutique deployments with one replica each, monitoring and a co-located Locust driver. The CPU governor was powersave. Stock smoke checks required zero failures, peak CPU at most 75% and p95 request latency below 100 ms. One and three shoppers passed on both nights. Five exceeded the CPU ceiling on both. Each shopper repeatedly visited the home and product pages, added one item, viewed the cart and checked out. The driver checked response status and content. We held the product-selection seed at 20261119 with no think time. Users began their next journey on completion, so arrival rate changed with service time [8].
 
-## 2. Experiment and analysis
+**Unit of work.** For a run, divide the package energy over the timed interval by the number of successful checkout callbacks in that same half-open interval. Equivalently, divide mean package watts by successful orders per second. Fixed-duration energy alone can reward a slower service for doing less work. This metric assumes comparable output and shopping journeys. A fixed seed specifies input streams, while the number of products drawn can change. Journeys already in flight at either edge can contribute partial work.
 
-**Setting.** A dedicated Intel Core i7-6700 host ran one MicroK8s node with 11 Online Boutique services and a co-located Locust driver. Each closed-loop shopper browsed a product, added it to the cart, viewed the cart and checked out. The driver verified response content. We held the workload seed, 15 s loaded warm-up and 11 s loaded guard constant. One and three shoppers passed independent smoke checks. Five reached 79.5% peak CPU, above the 75% eligibility limit. Concurrency changes the request rate as well as utilization.
+**Instrument.** The instrumented Go checkout handler performed K additional SHA-256 operations on a fixed 4 KiB buffer per order. Both versions ran the same instrumented build. The reference and unchanged candidate used K = 0. We checked activation, expiry, invocation and operation counts and consumption of the digest. A successful shopping transaction and a zero-dose smoke test establish basic function. They cannot establish energy parity with an uninstrumented binary or model a real deployment. We kept both the seed and the warm-up fixed for comparability. Neither was independently optimized.
 
-**Choice of unit.** A fixed number of users completes fewer orders if each order takes longer. Total joules in a fixed window can fall even as the energy to deliver a given number of orders rises. We therefore define a useful unit as one successful checkout. Failed requests, throughput and latency are tracked separately. This choice assumes equivalent shopping journeys and output quality.
+**Measurement boundary.** After a 15 s loaded warm-up we measured a fixed interval and maintained load for another 11 s so interpolation at the cutoff would not straddle shutdown. We interpolated the sum of Kepler active and idle package counters at both endpoints. Native scrapes had to bracket the window, be synchronized, monotone and at least 95% complete with no gap over 2.1 s. The interval was fixed at 1 s throughout both studies. We did not test the effect of sampling frequency.
 
-**Measurement.** We interpolated the summed Kepler active and idle CPU-package energy counters at the exact measurement boundaries and divided their difference by successful checkouts completed in that interval. A second 1 Hz reader logged the Linux powercap counter [8] throughout the session, including overheads and counter wraps. The two paths observe the same package. Generator, monitoring and background work share that boundary. These values cannot identify wall-plug or application-only energy.
+A direct Linux powercap reader recorded the same physical package every second, including setup and recovery [9, 10]. We corrected wraps using the reported counter range. Agreement checks timing and extraction. Both readers include the driver, monitoring and background work and share hardware measurement error. They cannot establish application-only energy, wall electricity or carbon savings.
 
-**Controls.** The instrumented checkout handler computes K additional SHA-256 hashes of a fixed 4 KiB buffer per order. The reference and sham use K = 0. The smaller and larger changes retain K = 139 and 176 from the earlier calibration. Each activation required a fresh acknowledgement, valid lease and verified operation counts. Four balanced, independent 60 s pairs characterized each nonzero K at each load before validation. We froze the amounts of work to test transfer and report uncertainty around their measured effects.
+**Effect estimation.** We calculated the natural log of candidate J/order divided by reference J/order, regardless of order. We averaged log ratios and reported 100 × (exp(mean) − 1). A log point denotes 100 times a natural-log difference. No request, scrape or reused prefix counts as an independent trial.
 
-**Randomization.** Each of six time blocks comprised four matched sets. Within a set, all four load × duration cells ran in randomized sequence with the same K and first-pair order. Each cell used four fresh runs in ABBA or BAAB order. A denotes reference and B denotes the assigned candidate. Each cell received six sham, nine smaller and nine larger decisions. The time budget determined these counts. There was no effect-based stopping.
+## 3. Standalone duration comparison
 
-**Why these decisions.** The 4% recheck level was selected before the previous follow-up as the lower edge of a one-percentage-point region around the 5% cutoff. It is an engineering choice with no significance-test interpretation. Reversing order equalizes each version’s mean position within a four-run decision and cancels linear drift on the log scale under an additive time trend. It cannot remove abrupt interference.
+We ran six chronological blocks, each containing four matched sets. Within a set the same intervention and initial order applied to four randomly ordered combinations of load and duration. Each combination ran four fresh arms in ABBA or BAAB order. A denotes reference and B the assigned candidate. Reversing the second pair balances nominal positions against a linear trend. Abrupt interference and unequal spacing can still matter. The time budget set the sample size. The 384 validation arms yielded 96 decisions, with six shams and nine cases per nonzero K for each combination.
 
-**Inference.** We used the log of the candidate/reference J-per-checkout ratio, averaged logs within repeated decisions and back-transformed to percentage changes. Characterization intervals use Student’s t on four log ratios. Alert rates use exact two-sided 95% binomial intervals [9]. We resampled the six whole blocks together 20,000 times for matched contrasts, preserving order, dose and shared policy observations. The seed was 20261217. With six blocks and possible serial dependence, intervals are descriptive. No requests, samples or policy replays count as additional trials.
+**Single** uses the first pair. **Always repeat** averages both pair log ratios. **Conditional** stops with no alert if the first increase is at most 4%. Otherwise it applies the two-pair rule. Missing required data yield no decision. The 4% boundary was fixed before the earlier follow-up as a one-point margin below 5%. It has no significance-test interpretation. We collected every pair and replayed the policies.
 
-## 3. Workload changed the observed regression
+![Matched two-pair effects for each standalone duration, by load](research/validity/study-2026-12-17/study/figures/matched.png)
 
-![Calibration and complete repeated effects by workload and measurement duration](research/transfer/study-2026-12-16/study/figures/transfer.png)
+*Figure 1. Each line connects two separate four-run decisions on K = 176 within one matched set. Blue lines cross the 5% boundary. Mandatory and conditional classifications coincided in this session. The plot uses all pairs to avoid selection by the first measurement.*
 
-*Figure 1. Horizontal bars show 95% t intervals from the separate 60 s characterization. Small dots are individual four-run decisions. Diamonds mark geometric means. The vertical line is the 5% alert threshold.*
-
-| Shoppers | Extra hashes | 60 s characterization, 95% interval | 30 s validation | 45 s validation |
-| ---: | ---: | ---: | ---: | ---: |
-| 1 | 139 | 3.77% [2.61, 4.95] | 3.51% | 3.44% |
-| 1 | 176 | 4.79% [3.04, 6.56] | 4.62% | 4.38% |
-| 3 | 139 | 4.13% [3.68, 4.59] | 4.35% | 3.95% |
-| 3 | 176 | 5.15% [4.81, 5.48] | 4.90% | 5.15% |
-
-The higher dose crossed the threshold in the three-shopper characterization point estimate only. Both higher-dose intervals include 5%. Thus the single-shopper workload lacks an independently calibrated positive, and even the three-shopper positive is uncertain. We retain the dose labels and report alert probabilities. Validation means use both pairs regardless of the early-exit rule.
-
-Across durations, moving from one to three shoppers increased the relative effect by 0.65 log percentage points for K = 139 (block interval 0.39–0.89) and 0.50 for K = 176 (0.14–0.79). These are differences between mean natural log ratios multiplied by 100. Leaving out one block at a time kept both estimates positive. For K = 176 the duration-by-load interaction was 0.47 log points (0.13–1.17). The corresponding smaller-dose interval included zero. These pointwise contrasts warrant replication.
-
-**Why watts alone are misleading.** At 45 s, K = 176 with one shopper reduced package power by 0.99% and throughput by 5.14%. The quotient of power and successful throughput therefore rose by 4.38%. With three shoppers power rose by 2.51% and throughput fell by 2.51%, yielding 5.15% more energy per checkout. Closed-loop backpressure can change both factors. This experiment cannot isolate the generator’s contribution.
-
-## 4. Duration and alert reliability
-
-**Single** uses the first pair. **Always repeat** averages both pair log ratios. **Conditional** stops with no alert at or below a 4% first increase and otherwise applies the same two-pair calculation. The second pair reverses execution order. A required invalid pair would produce no decision. We executed every pair, so early stopping is a replay.
-
-![Conditional alert probabilities by load, dose and duration](research/transfer/study-2026-12-16/study/figures/alerts.png)
-
-*Figure 2. Counts and exact 95% intervals for the conditional policy. K is the amount of injected work. The true percentage change is uncertain.*
-
-| Users | Seconds | Reference J/order | Reference CV | K = 139 alerts | K = 176 alerts, 95% interval |
+| Users | Seconds | Ref. J/order | Ref. CV | K = 139 alerts | K = 176 alerts, 95% limits |
 | ---: | ---: | ---: | ---: | ---: | ---: |
 | 1 | 30 | 1.104 | 0.713% | 0/9 | 2/9 [2.8%, 60.0%] |
 | 1 | 45 | 1.106 | 0.666% | 0/9 | 0/9 [0%, 33.6%] |
 | 3 | 30 | 0.702 | 0.483% | 1/9 | 3/9 [7.5%, 70.1%] |
 | 3 | 45 | 0.703 | 0.681% | 0/9 | 5/9 [21.2%, 86.3%] |
 
-CV is the sample standard deviation divided by the mean across 48 reference arms per cell. Longer measurements reduced CV slightly at one shopper and increased it at three. No sham alerted in any cell, but 0/6 allows an upper limit of 45.9%. No cell established both reliability criteria.
+CV is the sample standard deviation divided by the mean across 48 reference runs per cell. Exact binomial limits assume independent decisions [11]. No sham alerted, but 0/6 permits an upper limit of 45.9% in each cell. The lower reference CV at three shoppers and 30 s did not imply more alerts.
 
-The first pair alone alerted on 3/9 and 1/9 larger changes at one shopper for 30 s and 45 s respectively. At three shoppers the corresponding counts were 1/9 and 5/9. No smaller-dose or sham case triggered the single-pair rule. The always-repeat and conditional counts were identical within every cell. Across the four cells, the first pair and the conditional rule disagreed on 11 of 96 decisions.
+## 4. What the duration comparison can establish
 
-At three shoppers the 45-minus-30 difference in larger-dose alert rates was +22.2 percentage points with a block interval of −22.2 to +75.0. With one shopper it was −22.2 points (−50.0 to 0). The intervals do not establish that one duration improves detection. At three shoppers and 45 s, single and conditional each flagged five larger changes. They agreed on only two of those five. Repetition removed three alerts and created three others. Counting only total alerts conceals this instability.
+**Four informative disagreements.** At three shoppers and K = 176, both durations alerted twice and neither alerted three times. Only 45 s alerted in three cases and only 30 s alerted in one. The difference was +22.2 percentage points with a descriptive block interval of −22.2 to +75.0. At one shopper the difference was −22.2 points (−50.0 to 0). An exploratory exact conditional McNemar check gives p = 0.625 for the three-versus-one split, assuming independent exchangeable discordances [12]. This discrete test has little power. We cannot infer equivalence.
 
-## 5. The price of repetition
+**Replication.** The previous 45 s session at three shoppers yielded 28/30 conditional alerts for K = 176. The new session yielded 5/9. Across complete repeated estimates the geometric effects were 5.237% and 5.149%, with standard deviations of 0.175 and 0.250 log points. Fourteen of 30 and five of nine lay within 0.25 percentage points of the cutoff. Changing the date, workload sequence and background activity together prevents a causal explanation for the difference.
 
-![Full package energy and wall time by workload, duration and policy](research/transfer/study-2026-12-16/study/figures/costs.png)
+As a further check, 30 s prefixes of the new 45 s runs flagged 7/9 larger changes at three shoppers, versus 3/9 on standalone 30 s runs. Six matched cases disagreed. These were different physical runs. This comparison cannot isolate systematic truncation bias.
 
-*Figure 3. Means per decision over the experimental mixture of six shams and nine changes at each dose per cell. Conditional cost sums only the pairs its rule would have required.*
+**Can K = 176 supply a known positive?** Before standalone validation we characterized each nonzero dose using four fresh, order-balanced 60 s pairs at each load. The table shows two-sided 95% t intervals on log ratios, back-transformed, alongside complete two-pair validation means.
 
-| Users | Seconds | Repeated | Single kJ | Always kJ | Conditional kJ | Conditional wall time |
+| Users | Hashes | 60 s characterization | 30 s validation | 45 s validation |
+| ---: | ---: | ---: | ---: | ---: |
+| 1 | 139 | 3.77% [2.61, 4.95] | 3.51% | 3.44% |
+| 1 | 176 | 4.79% [3.04, 6.56] | 4.62% | 4.38% |
+| 3 | 139 | 4.13% [3.68, 4.59] | 4.35% | 3.95% |
+| 3 | 176 | 5.15% [4.81, 5.48] | 4.90% | 5.15% |
+
+Both K = 176 intervals span the cutoff. Alert counts cannot identify sensitivity to a known +6% change. At 45 s and one shopper the larger dose lowered watts by 0.99% and throughput by 5.14%. At three shoppers watts rose 2.51% and throughput fell 2.51%. The quotient rose in both cases.
+
+**Sensitivity to analysis.** The registered analysis resampled six blocks together 20,000 times, weighting matched sets equally. For K = 176, the estimated load difference was 0.50 log points (0.14–0.79) and the duration-by-load interaction was 0.47 (0.13–1.17). Giving each block equal weight and using t intervals instead yielded 0.45 (−0.05 to 0.95) and 0.65 (−0.25 to 1.55). This post hoc check changes both weighting and interval method. We treat the interaction as exploratory.
+
+## 5. A prospective test of the controls
+
+The intended positive control was too close to the threshold to resolve the reliability question. We therefore spent a separate night on calibration. The [protocol, full schedule and collection code](https://github.com/marten-ti/sustainable_computing/commit/87c85c62a3a749fe7aa66cefcc3ca223735713a7) were published before the first run. This was a timestamped repository commitment, without independent registry review.
+
+### Predict a dose, then freeze it
+
+Using only the previous 60 s characterization, we estimated a separate slope for each load. Let m(K) be the mean log ratio for K hashes. We fitted a line through zero with slope [139 × m(139) + 176 × m(176)] / [139² + 176²]. Identical work at zero motivates the origin. We rounded log(1 + target) divided by this slope to the nearest integer. The two observed doses cannot verify linearity. Both upper predictions extrapolate. No holdout result entered this calculation.
+
+We assigned K = 148 and 219 at one shopper, and 136 and 203 at three. We also retained a common K = 176 comparison and separate shams. The 60 s duration preserves the development measurement definition. Calibration at 60 s does not establish that the same effect holds at 30 or 45 s.
+
+### Design and primary criterion
+
+Twelve time blocks each contained eight randomly ordered groups, one per profile and dose. Lower and upper targets received two reversed pairs per group. Common-dose and sham groups received one pair each. Initial order was balanced six each way per combination. The plan gave 144 pairs, including 24 pairs per target and profile. At an assumed pair SD of 1.05 log points, independent pairs would give a simultaneous half-width around 0.64 log points. The budget limits replication at the level of nights.
+
+Each target contributes **one mean log ratio per block**. We required at least ten complete blocks and used Student’s t with block degrees of freedom. Four two-sided 98.75% intervals give at least 95% simultaneous coverage under valid marginal assumptions by Bonferroni’s inequality [13]. This adjustment does not correct for temporal dependence or skew.
+
+The lower interval must lie strictly inside (3%, 5%) and the upper inside (5%, 7%). The mean estimate must also lie within 0.5 percentage points of its intended target. This keeps estimates near the chosen challenge and excludes effects more than twice the intended distance from the cutoff. The mean tolerance is a screening rule. It does not show that the entire uncertainty interval falls within half a point. Both targets must pass for a profile.
+
+## 6. Only one profile met the primary criteria
+
+![Individual blocks and simultaneous intervals for the four controls](research/validity/study-2026-12-17/study/figures/controls.png)
+
+*Figure 2. Dots show all block effects. Diamonds and squares show geometric changes with Bonferroni-adjusted intervals for the primary and adjacent-block analyses respectively. Shading marks allowed point estimates. Intervals must stay within 3–5% or 5–7%. The dashed line marks 5%.*
+
+| Users | K | Estimate and primary interval | Target | Primary result |
+| ---: | ---: | ---: | ---: | --- |
+| 1 | 148 | 3.910% [3.691, 4.131] | 4% | Pass |
+| 1 | 219 | 5.376% [5.038, 5.715] | 6% | Mean too low |
+| 3 | 136 | 4.051% [3.871, 4.232] | 4% | Pass |
+| 3 | 203 | 6.114% [5.414, 6.818] | 6% | Pass |
+
+**Threshold side and target fidelity differ.** All four primary intervals lay on the intended side of 5%. At one shopper the upper estimate missed the 5.5% minimum by 0.124 percentage points. At three shoppers both controls qualified in the primary analysis. These are session means. In individual blocks the upper change exceeded 5% in 9/12 and 12/12 cases respectively. Those are calibration observations, without a separate reliability test.
+
+**Robustness.** Using direct package energy preserved every primary classification. Combining consecutive blocks into six pairs kept the three-shopper upper mean at 6.114% but changed its interval to 5.186–7.049%, failing the upper limit. The reduced degrees of freedom alone can widen intervals. This check does not establish autocorrelation. Omitting one block at a time gave upper point estimates of 5.329–5.425% at one shopper and 5.891–6.192% at three. One large observation contributed to the width of the latter interval.
+
+**Common dose.** At K = 176, the one-shopper effect was 4.31% (pointwise 95% interval 3.76–4.85%). Three shoppers gave 5.11% (4.91–5.32%). The matched difference was 0.77 log points (0.13–1.41), positive in 9/12 blocks. The latter profile still lacks a clear above-threshold label for this fixed change.
+
+## 7. A competing explanation for large effects
+
+The largest three-shopper upper-control block showed an **8.59%** increase. Its second candidate began at 05:00:01.157 UTC. Prometheus began writing a database block 0.33 s later. Its log shows checkpoint completion and two compactions by 05:00:23.814. Package power rose to 45.03 W and throughput fell to 57.43 orders/s in this arm. The two readers agreed within 0.004%. We retained the observation and investigated timing after seeing it.
+
+![Package energy deviations and the monitoring process during one unusually high block](research/validity/study-2026-12-17/study/figures/maintenance.png)
+
+*Figure 3. Exploratory analysis. Each dot in A is a valid physical run. The horizontal axis uses Kepler’s estimated share of power for the Prometheus pod. The vertical axis uses the direct counter. In B, candidate runs had identical K and load. The second overlapped maintenance.*
+
+Prometheus stores samples in two-hour blocks and compacts them [14]. We joined 33 logged maintenance episodes to all 1,329 valid full runs across five 1 Hz sessions. An episode spans the block-write start through the last checkpoint or compaction message in the following minute. This interval approximates activity. For each run we compared J/order with the median for its session, stage, users, duration and actual K. We used one full window per run, excluding six failed arms with no valid measurement.
+
+Thirteen runs overlapped maintenance. **All five** overlapping a compaction episode ranked highest in their respective groups of 24–78 observations on both readers. Their median excess was 3.84% on Kepler and 3.82% on powercap. The eight other overlaps had a median Kepler excess of 0.80%. Shifting all episodes one hour later yielded 14 overlaps, none highest. All 13 actual overlaps were at three shoppers. These were also the 13 windows with the highest average power attributed to the Prometheus pod.
+
+These are post hoc associations. Clock time and other processes could explain part of the pattern. Pod attribution and package readings share a physical source. No overlap occurred in the nine larger-dose three-shopper 45 s cases in the standalone study. This observation cannot explain that replication gap. We neither subtracted estimated monitoring power nor removed affected cases.
+
+## 8. The energy cost of a decision
+
+![Package energy and elapsed time by duration, workload and policy](research/transfer/study-2026-12-16/study/figures/costs.png)
+
+*Figure 4. Means for the standalone study. Each configuration contained six shams and nine changes at each dose. The conditional policy pays only for pairs it would have requested. The observed experiment always executed both.*
+
+| Users | Seconds | Repeated | Single kJ | Always kJ | Conditional kJ | Conditional time |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | 1 | 30 | 8/24 | 3.59 | 7.15 | 4.77 | 156 s |
 | 1 | 45 | 8/24 | 4.53 | 9.04 | 6.03 | 196 s |
 | 3 | 30 | 13/24 | 4.92 | 9.82 | 7.58 | 181 s |
 | 3 | 45 | 15/24 | 6.22 | 12.42 | 10.11 | 240 s |
 
-The conditional rule agreed with mandatory repetition on all 96 classifications while avoiding 52 second pairs. Its estimated savings were 33.3% at one shopper for both durations, 22.8% at three shoppers for 30 s and 18.6% at three shoppers for 45 s. Agreement in this sample cannot rule out a missed alert after a future early exit. Real early exits also change the next run's thermal and cache history.
+**Selective repetition.** Conditional and mandatory repetition agreed on all 96 classifications here. Replaying the conditional rule skipped 52 second pairs and reduced estimated package energy by 18.6–33.3% depending on the configuration. These savings were never realized on the host. A real early exit changes the timing and thermal history of later jobs. A prior 45 s case illustrates the risk of assuming identical decisions. Its first pair gave +3.98%, while full repetition gave +6.33%. The second candidate overlapped a maintenance episode.
 
-Increasing the measurement window from 30 to 45 s added 1.26 kJ per conditional decision at one shopper (block interval 0.64–1.88 kJ) and 2.52 kJ at three (1.64–3.25 kJ). The difference between those cost increments was 1.26 kJ (−0.02 to 2.31 kJ). The workload changes the number of repeats as well as mean power.
+Single and conditional disagreed in 11/96 cases. At three shoppers and 45 s both flagged five larger changes, with only two in common. Repetition can create and remove alerts. Agreement of total counts gives little evidence of agreement on individual changes.
 
-**Cost boundary.** Direct counter deltas cover selection, readiness, activation, driver startup, warm-up, measurement, guard and collector checks within each pair. The totals exclude small between-pair gaps, real revision builds and rollout, queueing, human triage and offline analysis. The validation period itself cost 922.6 kJ over 7.06 hours, including all second pairs. Characterization added 104.2 kJ. Both setup traces together with collection recorded 1.045 MJ, about 0.290 CPU-package kWh. Replay savings were not realized during the experiment.
+**Cost boundary.** The direct counter covers activation, readiness, driver startup, warm-up, measurement, guard and collector checks within each pair. The sums exclude small between-pair gaps, real revision builds and rollout, queueing, human triage and offline analysis. Gross package joules include activity that could have occurred anyway. Net incremental cost requires a measured no-check counterfactual on the same infrastructure.
 
-## 6. When does a check recover its energy?
+## 9. When could testing recover its energy?
 
-Following cost-benefit reasoning for continuous software engineering [10], we equate expected avoided energy per change with the energy spent on its test. Let C be expected test joules including rechecks, p regression prevalence, q detection probability, f the fraction of detected regressions fixed before exposure, E baseline production J per affected operation and r the fractional increase avoided. The required lifetime volume per avoidable regression is
+Following cost-benefit reasoning for continuous software engineering [15], let C be expected test energy per change, including repeats. Let A be calibration cost shared by H checks, p the prevalence of regressions like the one modeled, q their alert probability, f the fraction of detected cases fixed before exposure, E baseline production J/order and r the fractional increase avoided. Equating cost per change to expected energy avoided gives the required lifetime volume per affected regression
 
-**N = C / (p × q × f × E × r).**
+**N = (C + A/H) / (p × q × f × E × r).**
 
-Zero expected benefit gives no finite payback. If the experiment lacks an independently characterized positive, q is unidentified and we withhold the estimate. That applies to one shopper. For three shoppers we illustrate the model using the uncertain calibration point r = 5.146%, local E = 0.703 J/checkout and the observed K = 176 alert fraction as a proxy for q. These are scenario inputs. We did not observe production electricity, traffic, prevalence or engineering response.
+Zero expected benefit gives no finite payback. This simplified scenario assumes comparable test and production changes, a common exposure and full removal of the excess on a fix. In a heterogeneous population, detection, effect size and exposure may covary. Their joint expectation is needed. The model omits false-alert investigation, additional tests and the energy cost of fixes.
 
-![Detection sensitivity of the energy break-even model](research/transfer/study-2026-12-16/study/figures/payback.png)
+### Sensitivity to recalibration
 
-*Figure 4. Three shoppers, 1% prevalence, half fixed, other changes resembling shams. Bars vary q over its exact interval while holding other inputs fixed. M denotes millions and B billions. The ranges show sensitivity to detection alone.*
+We revisit the previous three-shopper illustration. It assumes 1% prevalence, half fixed, other changes like shams, local E = 0.703 J/order and the earlier K = 176 point estimate r = 5.146%. The observed alert fractions of 3/9 and 5/9 stand in for q. That control’s uncertainty crossed 5%. **These calculations depend on unverified production assumptions.** We leave the one-shopper comparison unidentified and never assign the new control effect to an old alert count.
 
-At 30 s, conditional checking costs 4.93 kJ per change in this case mix with a modeled break-even of 81.8 million checkouts. At 45 s, 6.22 kJ corresponds to 61.9 million. The ranges from detection uncertainty alone are 38.9–364.2 million and 39.9–162.2 million. Single 45 s has the same observed larger-dose alert count and marginally lower modeled cost. No policy is certified reliable.
+| Allocation of calibration cost | 30 s conditional | 45 s conditional |
+| --- | ---: | ---: |
+| Prior scenario with no calibration charge | 81.8 million orders | 61.9 million orders |
+| Three-shopper pairs over 100 checks | 171.4 million | 115.7 million |
+| Three-shopper pairs over 1,000 checks | 90.7 million | 67.3 million |
+| Three-shopper pairs over 10,000 checks | 82.7 million | 62.5 million |
 
-In an exploratory incremental comparison, the extra 1.29 kJ for conditional 45 s would be recovered after 32.1 million checkouts if the two extra alerts in nine cases represented a lasting detection benefit. The block interval includes zero benefit. If the advantage vanishes, extra testing buys no energy payback. When all other changes resemble K = 139, incremental break-even rises to 80.9 million. At 0.1% versus 5% prevalence, conditional 45 s alone ranges from 613.5 million to 12.9 million with sham negatives. Doubling the fix fraction halves each volume.
+The three-shopper pairs including diagnostics consumed 540.5 kJ. They serve as a workload-specific cost illustration. Charging the full 942.3 kJ session over 1,000 checks raises the figures to 97.4 and 71.3 million. Validation and development costs would add more.
 
-## 7. Reproducibility and threats to validity
+Without a charge, 45 s costs 6.22 kJ versus 4.93 kJ at 30 s in this case mix. It needs a relative alert advantage above 26.2% to recover its energy sooner, holding other inputs fixed. Varying q alone over its exact limits gives 38.9–364.2 million orders for 30 s and 39.9–162.2 million for 45 s. The observed gain is uncertain. At 0.1% and 5% prevalence, the original 45 s scenario ranges from 613.5 million to 12.9 million. Doubling the fix fraction halves each volume. At equal q the shorter check wins on energy.
 
-**Replication across sessions.** The previous 45 s study at three shoppers observed 28/30 larger-dose alerts and an average increase of 5.237%. This session observed 5/9 at 5.149%. Both results are plausible for changes close to the decision boundary. The achieved effect, workload sequence, competing background activity and date can all matter. The earlier campaign tested only three shoppers. This one alternates workloads within randomized sets. Comparisons across dates therefore describe transfer of the earlier result, and cannot isolate a single cause. We withdraw any implication that 45 s is a validated default.
+## 10. Integrity and threats to validity
 
-**Standalone versus truncated runs.** After the primary analysis we reran the conditional rule on 30 s prefixes of the new 45 s traces. At three shoppers K = 176 produced 7/9 alerts on the prefixes and 3/9 on separate 30 s jobs. Six matched cases disagreed. These were different physical runs. Sampling variation and temporal placement can contribute, and the discrepancy does not prove that truncation systematically biases estimates. It illustrates the risk of selecting and evaluating on the same traces.
+**Execution.** In the standalone study, an initial journal error stopped setup before any experimental arm. We verified restoration and restarted with the corrected timestamp, identical plans and original deadline. All 32 characterization arms and 384 validation arms passed. Validation comprised 3,183,977 requests and 636,797 checkouts with zero failures. Using the direct counter changed one conditional classification near +5.001%.
 
-**Telemetry.** The native counters had at most a 2 s gap. The direct logger's maximum gap was 1.003 s. Median absolute full-window energy disagreement was 0.020%, with a maximum of 0.171%. Replaying both stages on the direct reader changed one repeat decision and one final alert among 96. In the latter, the primary combined result was +5.001%. We retained the registered measurement path. No new package throttle was recorded. Three-shopper reference energy correlated with observation order (Spearman ρ = 0.39 at 30 s and 0.49 at 45 s). Blocking reduces exposure to drift without eliminating it.
+In the subsequent holdout all 12 blocks, 288 arms and two separate parity checks passed without retries or exclusions. The measured holdout comprised 3,791,082 requests and 758,235 successful checkouts with zero failures. In each study a journey tally exceeded the timed checkout count by one on a single arm. We retained the timestamped completions. Three holdout arms exceeded the 75% smoke CPU ceiling, reaching 78.47%. This was an entry screen. Retrospective exclusion would change the design.
 
-**Scope of the intervention.** Additional hashing imposes CPU work in a particular handler. It does not characterize I/O stalls, memory pressure, cache invalidation or a real rollout. A sham here changes no software and the sample deliberately overrepresents difficult cases. Neither the observed sham rate nor the study mixture estimates the prevalence of false alarms in production. No post hoc outlier removal or relabeling was used.
+The holdout had a maximum native gap of 2 s and direct gap of 1.005 s. Median absolute disagreement on measured energy was 0.011% and the maximum was 0.145%. Four direct counter wraps were corrected. The maximum sampled temperature was 80 °C with no new package throttling. Holdout collection took 7.10 hours and 932.5 kJ. The full trace including setup and recovery covered 7.20 hours and 942.3 kJ, or 0.262 package kWh.
 
-**Integrity and departures.** The first startup passed smoke and stopped before intervention because the journal received duplicate timestamp fields. Restoration succeeded. A timestamp fix and full dry run preceded a new isolated setup with byte-identical plans and the original deadline. All 32 characterization arms, two instrumented parity runs and 384 validation arms passed. Validation comprised 3,183,977 requests, zero failures and 636,797 successful checkouts. One journey tally exceeded the timed count by one at cutoff. We used the timed completions. No arms were replayed or removed.
+**Order and dependence.** Reference CV at 60 s was 0.720% at one shopper and 0.339% at three. The common-dose one-shopper effect averaged 3.60% with reference first and 5.01% with candidate first. The first four groups at that dose and load began with reference, despite overall balance. Its correlation with block number was 0.72. Order, time and prior load can therefore confound an apparent load effect. Reversing pairs reduces linear drift, while a warm service preserves state across groups. The schedule provides one environmental realization per session. A single unusually large block also makes a normal approximation questionable.
 
-Collection ended at 07:59:18 CET on 17 December. Both original specifications, all 11 service image identities, a synthetic checkout and the healthy 5 s Kepler scrape were verified after restoration. The initial setup records are retained. The public artifacts exclude private deployment snapshots and live credentials.
+**Unchanged controls.** Shams gave −0.09% (95% interval −0.61 to 0.43%) at one shopper and +0.09% (−0.20 to 0.38%) at three. No single sham pair exceeded 5% in either set of twelve. Unchanged code is an easier negative than a near-threshold regression.
 
-## 8. Implications for CI and the next experiment
+**Scope.** The 5% rule concerns an end-to-end closed-loop checkout workload on one host. The instrument simulates extra handler CPU work. It cannot represent I/O waits, data-volume changes, a different request mix, uninstrumented commits or a distributed installation. Neither application power attribution nor a low reference CV resolves these limits. The reference distribution excludes variation across seeds, hosts and builds. Selection and verification on the same host can make a procedure look more transferable than it is.
 
-**A configuration is defensible only within the conditions under which it was validated.** The three-shopper workload used about 36% fewer package joules per reference checkout than one shopper while costing more per timed benchmark. The larger intervention even lowered watts at one shopper. A lower per-test bill, a lower coefficient of variation and a lower modeled break-even volume answer different questions.
+## 11. Implications and next experiment
 
-A reusable CI procedure can accept verified reference and candidate work counts, counter deltas, execution order, context identity, reliability limits and cost budgets. A workload adapter must define a successful unit, preserve input semantics, verify the revision, check telemetry and restore the service. In this implementation those responsibilities are tied to the Online Boutique journey, its Go checkout intervention, a single package and 11 Kubernetes pods. The scorer can travel. The evidence supporting its settings must be established again.
+**RQ1.** There is insufficient evidence to call 30 or 45 s a reliable minimum. At three shoppers the extra 15 s increased mean conditional cost by 2.52 kJ in the experimental mixture. The observed alert advantage rested on a net difference of two cases. At one shopper the direction reversed. A low-cost advisory signal is possible, with missing measurements and unsupported profiles reported as inconclusive.
 
-We recommend an advisory result with three possible interpretations. A threshold crossing requests investigation. A clean observation provides evidence under the measured profile. Missing data, changed profiles or insufficient calibration require an inconclusive result. Neither 30 nor 45 s qualifies for automated merge blocking on this evidence.
+**RQ2.** The same injected work gave different relative effects across loads. Using different K values improved separation from 5% during one holdout night. At one shopper the larger predicted effect fell short. At three the point estimates met both targets, with sensitivity to the temporal unit of analysis. A two-point fit is useful for proposing doses. Its predictions require fresh verification.
 
-### Next study
+**RQ3.** A cheaper run can still require more affected orders to pay back if it catches fewer regressions. Conversely, the apparent gain of a longer run disappears if the detection advantage vanishes. The 1% prevalence, fix fraction, cost allocation and production energy proxy are unverified. No measured operating point supports a production savings claim.
 
-1. **Separate calibration from transfer.** Keep K = 176 as a fixed-work comparison. Independently calibrate controls near +4% and +6% at each load, using fresh longer reference measurements and an explicit uncertainty criterion. If the control interval crosses 5%, record unresolved calibration before scoring reliability.
-2. **Validate once on independent days.** Compare true 30 and 45 s jobs with randomized load, actual conditional stopping and a prespecified subset of complete reverse pairs. Preserve shams. Fix the permissible error rates, cost objective, treatment of invalids and maximum budget before looking at outcomes. Even zero alerts require 72 independent negatives to place a two-sided exact 95% upper limit below 5%. Allow for clustering and multiple comparisons.
-3. **Test external validity.** After establishing distinguishable controls, transfer the procedure to a second application and to real revisions with different CPU and I/O profiles. Measure the cost of recalibration, revision switching and abstention. Use production exposure and fix data to test whether the calibration expense is justified.
+### What should be tested next?
 
-The immediate priority is the first step. Without distinguishable controls, a failed detection can reflect an intervention that never exceeded the target in that operating condition. Additional duration sweeps would leave that ambiguity unresolved.
+1. **Replicate the three-shopper controls first.** Keep K = 136 and 203, the 60 s measurement, 1 Hz rate and cutoff unchanged across independently scheduled days. Preserve shams. Spread initial order and previous load across time. Estimate day-to-day uncertainty before planning a reliability sample. Keep the one-shopper upper control unresolved until a new development and holdout cycle.
+2. **Test the monitoring hypothesis prospectively.** Randomize unchanged and fixed-work pairs across expected maintenance and matched quiet windows. Assign which role meets the scheduled event in advance. Record realized overlap and retain all scheduled jobs. Assess energy per checkout and throughput by assignment. Do not silently schedule around background work or filter cases by measured energy.
+3. **Validate once on fresh short jobs.** After calibration is reproducible, compare standalone 30 and 45 s checks using actual early exit and a randomized full-repeat audit subset. Freeze the error budgets and invalid-case rule. With zero alerts, it takes 72 independent negatives to bring a two-sided exact 95% upper limit below 5%. More replication is needed for multiple policies and clustered observations.
 
-## References and artifacts
+The reusable element is the procedure for defining work, calibrating controls and declining unsupported choices. The checkout journey, workload profile, meter boundary, switching mechanism and estimated payback remain tied to this deployment.
 
-[1] Danglot et al. (2021). [Can We Spot Energy Regressions using Developers Tests?](https://arxiv.org/abs/2108.05691) Research proposal.
+## References and research record
+
+[1] Danglot, Falleri and Rouvoy (2021). [Can We Spot Energy Regressions using Developers Tests?](https://arxiv.org/abs/2108.05691) Research proposal.
 
 [2] Ardito et al. (2019). [Methodological Guidelines for Measuring Energy Consumption of Software Applications](https://doi.org/10.1155/2019/5284645). Scientific Programming.
 
-[3] Kalibera and Jones (2013). [Rigorous Benchmarking in Reasonable Time](https://kar.kent.ac.uk/33611/45/p63-kaliber.pdf). ISMM.
+[3] Kalibera and Jones (2013). [Rigorous Benchmarking in Reasonable Time](https://doi.org/10.1145/2464157.2464160). ISMM.
 
-[4] Laaber et al. (2020). [Dynamically Reconfiguring Software Microbenchmarks](https://www.ifi.uzh.ch/dam/jcr%3A2e51ad81-856f-4629-a6e2-67d382d337c2/fse20_author-version.pdf). ESEC/FSE.
+[4] Laaber et al. (2020). [Dynamically Reconfiguring Software Microbenchmarks](https://doi.org/10.1145/3368089.3409683). ESEC/FSE.
 
-[5] Zhao et al. (2025). [How Does Microservice Granularity Impact Energy Consumption and Performance?](https://arxiv.org/abs/2502.00482) ICSA.
+[5] Zhao, De Matteis and Bogner (2025). [How Does Microservice Granularity Impact Energy Consumption and Performance?](https://arxiv.org/abs/2502.00482) ICSA.
 
-[6] Wang et al. (2026). [Understanding the Energy Impact of Software Refactoring](https://arxiv.org/abs/2608.06620). Preprint.
+[6] Wang, Li and Tan (2026). [Understanding the Energy Impact of Software Refactoring](https://arxiv.org/abs/2608.06620). Preprint.
 
-[7] [EnergyTrackr, a modular energy regressions detection tool](https://snail.info.unamur.be/publication/bechet-2026/). SNAIL research group.
+[7] Bechet et al. (2026). [EnergyTrackr, a modular energy regressions detection tool](https://snail.info.unamur.be/publication/bechet-2026/). ASE.
 
-[8] Linux kernel documentation. [Power capping framework](https://www.kernel.org/doc/html/latest/power/powercap/powercap.html).
+[8] Schroeder, Wierman and Harchol-Balter (2006). [Open Versus Closed, A Cautionary Tale](https://www.usenix.org/legacy/event/nsdi06/tech/full_papers/schroeder/schroeder_html/). NSDI.
 
-[9] NIST. [Exact binomial confidence limits](https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/exacbici.htm).
+[9] Linux kernel documentation. [Power capping framework](https://www.kernel.org/doc/html/latest/power/powercap/powercap.html).
 
-[10] [Towards cost-benefit evaluation for continuous software engineering activities](https://link.springer.com/article/10.1007/s10664-022-10191-w). Empirical Software Engineering.
+[10] Khan et al. (2018). [RAPL in Action](https://doi.org/10.1145/3177754). TOMPECS.
 
-### Research record
+[11] NIST. [Exact binomial confidence limits](https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/exacbici.htm).
 
-[Registered design](research/transfer/PROTOCOL.md) · [Next experiment](research/transfer/NEXT.md) · [Reproduction guide](research/transfer/REPRODUCE.md) · [Data and checksums](research/transfer/study-2026-12-16/) · [Previous 1 Hz study](research/duration/study-2026-12-15/REPORT.md) · [November research questions](docs/POSTER.md)
+[12] Fagerland, Lydersen and Laake (2013). [The McNemar test for binary matched-pairs data](https://doi.org/10.1186/1471-2288-13-91). BMC Medical Research Methodology.
 
-The study branch is `codex/workload-transfer-2026-12-16` in [marten-ti/sustainable_computing](https://github.com/marten-ti/sustainable_computing). The design was frozen in `0fdd17b` and the corrected runner in `30e92ef`. Earlier measurements remain in their own study directories.
+[13] NIST/SEMATECH. [Bonferroni’s method](https://www.itl.nist.gov/div898/handbook/prc/section4/prc473.htm).
+
+[14] Prometheus documentation. [Local storage and compaction](https://prometheus.io/docs/prometheus/latest/storage/).
+
+[15] Klotins et al. (2022). [Towards cost-benefit evaluation for continuous software engineering activities](https://link.springer.com/article/10.1007/s10664-022-10191-w). Empirical Software Engineering.
+
+### Artifacts
+
+[Holdout protocol](research/validity/PROTOCOL.md) · [Data and checksums](research/validity/study-2026-12-17/) · [Reproduction guide](research/validity/REPRODUCE.md) · [Decision audit](research/validity/AUDIT.md) · [Standalone duration design](research/transfer/PROTOCOL.md) · [Earlier 1 Hz study](research/duration/study-2026-12-15/REPORT.md) · [Poster](docs/POSTER.md)
+
+The public record preserves the previous reports. Session names use the UTC date of setup. The holdout ran overnight on 17–18 December. The checkout and 5 s scrape were restored and verified at 06:13 UTC on 18 December. Its protocol and runner are pinned at `87c85c6`. No live credentials, binaries or private deployment templates are required for replay.

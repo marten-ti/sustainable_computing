@@ -1,0 +1,600 @@
+.......
+----------------------------------------------------------------------
+Ran 7 tests in 0.001s
+
+OK
+......
+----------------------------------------------------------------------
+Ran 6 tests in 0.003s
+
+OK
+preflight passed 1797548544.5756695
+active target {'scrapeInterval': '1s', 'scrapeTimeout': '900ms', 'health': 'up', 'lastScrapeDuration': 0.142195764} 1797548553.1899228
+{"event": "start", "id": "smoke-u1", "duration": 15, "users": 1, "epoch": 1797548578.5049953}
+{"event": "complete", "id": "smoke-u1", "requests": 2121, "failures": 0, "rps": 141.4, "package_j": 449.2098181284964, "package_w": 29.94732120856643}
+{"event": "start", "id": "smoke-u3", "duration": 20, "users": 3, "epoch": 1797548620.0289986}
+{"event": "complete", "id": "smoke-u3", "requests": 6107, "failures": 0, "rps": 305.35, "package_j": 852.1406683586538, "package_w": 42.60703341793269}
+{"event": "start", "id": "smoke-u5", "duration": 30, "users": 5, "epoch": 1797548666.561549}
+{"event": "complete", "id": "smoke-u5", "requests": 10925, "failures": 0, "rps": 364.1666666666667, "package_j": 1247.700701624155, "package_w": 41.59002338747184}
+smoke gate {'passed': True, 'users_selected': 3, 'candidates': [{'run_id': 'smoke-u1', 'users': 1, 'failures': 0, 'rps': 141.4, 'p95_latency_ms': 9.355849120765924, 'peak_node_cpu_fraction': 0.3508997429318919}, {'run_id': 'smoke-u3', 'users': 3, 'failures': 0, 'rps': 305.35, 'p95_latency_ms': 12.837782967835665, 'peak_node_cpu_fraction': 0.695652173999403}, {'run_id': 'smoke-u5', 'users': 5, 'failures': 0, 'rps': 364.1666666666667, 'p95_latency_ms': 18.72976776212454, 'peak_node_cpu_fraction': 0.797120418769373}], 'selection_rule': 'Highest tested user count with zero failures, observed peak node CPU <=75%, p95 latency <100 ms', 'checks': ['complete shopping flows', 'zero failures', 'real energy data bracketing measurement', 'counter continuity', 'timing within 0.5 seconds']}
+{"event": "start", "id": "night1-parity-b000-parity-u1-attempt1", "duration": 20, "users": 1, "epoch": 1797548773.1004455}
+{"event": "complete", "id": "night1-parity-b000-parity-u1-attempt1", "requests": 2819, "failures": 0, "rps": 140.95, "package_j": 615.9793700911105, "package_w": 30.798968504555525}
+{"event": "start", "id": "night1-parity-b000-parity-u3-attempt1", "duration": 20, "users": 3, "epoch": 1797548821.0632246}
+{"event": "complete", "id": "night1-parity-b000-parity-u3-attempt1", "requests": 6095, "failures": 0, "rps": 304.75, "package_j": 857.4150945693254, "package_w": 42.870754728466274}
+{"event": "start", "id": "night1-calibration-b001-v01-u1-lower-p1-ref-attempt1", "duration": 60, "users": 1, "epoch": 1797548869.866766}
+{"event": "complete", "id": "night1-calibration-b001-v01-u1-lower-p1-ref-attempt1", "requests": 8525, "failures": 0, "rps": 142.08333333333334, "package_j": 1870.3304733224213, "package_w": 31.17217455537369}
+{"event": "start", "id": "night1-calibration-b001-v01-u1-lower-p1-cand-attempt1", "duration": 60, "users": 1, "epoch": 1797548958.3233464}
+{"event": "complete", "id": "night1-calibration-b001-v01-u1-lower-p1-cand-attempt1", "requests": 8149, "failures": 0, "rps": 135.81666666666666, "package_j": 1852.9195567518473, "package_w": 30.881992612530787}
+{"event": "start", "id": "night1-calibration-b001-v01-u1-lower-p2-cand-attempt1", "duration": 60, "users": 1, "epoch": 1797549046.3494651}
+{"event": "complete", "id": "night1-calibration-b001-v01-u1-lower-p2-cand-attempt1", "requests": 8147, "failures": 0, "rps": 135.78333333333333, "package_j": 1854.149907272309, "package_w": 30.902498454538485}
+{"event": "start", "id": "night1-calibration-b001-v01-u1-lower-p2-ref-attempt1", "duration": 60, "users": 1, "epoch": 1797549134.578681}
+{"event": "complete", "id": "night1-calibration-b001-v01-u1-lower-p2-ref-attempt1", "requests": 8510, "failures": 0, "rps": 141.83333333333334, "package_j": 1870.964708622545, "package_w": 31.182745143709084}
+{"event": "start", "id": "night1-calibration-b001-v01-u1-sham-p1-ref-attempt1", "duration": 60, "users": 1, "epoch": 1797549222.7281094}
+{"event": "complete", "id": "night1-calibration-b001-v01-u1-sham-p1-ref-attempt1", "requests": 8488, "failures": 0, "rps": 141.46666666666667, "package_j": 1873.3233112357557, "package_w": 31.222055187262594}
+{"event": "start", "id": "night1-calibration-b001-v01-u1-sham-p1-cand-attempt1", "duration": 60, "users": 1, "epoch": 1797549311.614563}
+{"event": "complete", "id": "night1-calibration-b001-v01-u1-sham-p1-cand-attempt1", "requests": 8494, "failures": 0, "rps": 141.56666666666666, "package_j": 1876.0037979595363, "package_w": 31.266729965992273}
+{"event": "start", "id": "night1-calibration-b001-v01-u3-sham-p1-ref-attempt1", "duration": 60, "users": 3, "epoch": 1797549400.3820345}
+{"event": "complete", "id": "night1-calibration-b001-v01-u3-sham-p1-ref-attempt1", "requests": 18342, "failures": 0, "rps": 305.7, "package_j": 2595.415800847113, "package_w": 43.25693001411855}
+{"event": "start", "id": "night1-calibration-b001-v01-u3-sham-p1-cand-attempt1", "duration": 60, "users": 3, "epoch": 1797549489.8728306}
+{"event": "complete", "id": "night1-calibration-b001-v01-u3-sham-p1-cand-attempt1", "requests": 18240, "failures": 0, "rps": 304.0, "package_j": 2576.3501887619495, "package_w": 42.939169812699156}
+{"event": "start", "id": "night1-calibration-b001-v01-u3-upper-p1-ref-attempt1", "duration": 60, "users": 3, "epoch": 1797549579.0292473}
+{"event": "complete", "id": "night1-calibration-b001-v01-u3-upper-p1-ref-attempt1", "requests": 18258, "failures": 0, "rps": 304.3, "package_j": 2587.0463542491198, "package_w": 43.11743923748533}
+{"event": "start", "id": "night1-calibration-b001-v01-u3-upper-p1-cand-attempt1", "duration": 60, "users": 3, "epoch": 1797549667.7911253}
+{"event": "complete", "id": "night1-calibration-b001-v01-u3-upper-p1-cand-attempt1", "requests": 17714, "failures": 0, "rps": 295.23333333333335, "package_j": 2652.510007288307, "package_w": 44.20850012147178}
+{"event": "start", "id": "night1-calibration-b001-v01-u3-upper-p2-cand-attempt1", "duration": 60, "users": 3, "epoch": 1797549756.369722}
+{"event": "complete", "id": "night1-calibration-b001-v01-u3-upper-p2-cand-attempt1", "requests": 17732, "failures": 0, "rps": 295.53333333333336, "package_j": 2644.1906435117126, "package_w": 44.069844058528545}
+{"event": "start", "id": "night1-calibration-b001-v01-u3-upper-p2-ref-attempt1", "duration": 60, "users": 3, "epoch": 1797549845.28475}
+{"event": "complete", "id": "night1-calibration-b001-v01-u3-upper-p2-ref-attempt1", "requests": 18218, "failures": 0, "rps": 303.6333333333333, "package_j": 2556.065317839384, "package_w": 42.6010886306564}
+{"event": "start", "id": "night1-calibration-b001-v01-u3-lower-p1-cand-attempt1", "duration": 60, "users": 3, "epoch": 1797549933.6211226}
+{"event": "complete", "id": "night1-calibration-b001-v01-u3-lower-p1-cand-attempt1", "requests": 17812, "failures": 0, "rps": 296.8666666666667, "package_j": 2605.414572071284, "package_w": 43.42357620118807}
+{"event": "start", "id": "night1-calibration-b001-v01-u3-lower-p1-ref-attempt1", "duration": 60, "users": 3, "epoch": 1797550022.3303196}
+{"event": "complete", "id": "night1-calibration-b001-v01-u3-lower-p1-ref-attempt1", "requests": 18175, "failures": 0, "rps": 302.9166666666667, "package_j": 2558.0856448747218, "package_w": 42.63476074791203}
+{"event": "start", "id": "night1-calibration-b001-v01-u3-lower-p2-ref-attempt1", "duration": 60, "users": 3, "epoch": 1797550110.850111}
+{"event": "complete", "id": "night1-calibration-b001-v01-u3-lower-p2-ref-attempt1", "requests": 18226, "failures": 0, "rps": 303.76666666666665, "package_j": 2572.030822843313, "package_w": 42.867180380721884}
+{"event": "start", "id": "night1-calibration-b001-v01-u3-lower-p2-cand-attempt1", "duration": 60, "users": 3, "epoch": 1797550199.368025}
+{"event": "complete", "id": "night1-calibration-b001-v01-u3-lower-p2-cand-attempt1", "requests": 17841, "failures": 0, "rps": 297.35, "package_j": 2616.444382723421, "package_w": 43.60740637872368}
+{"event": "start", "id": "night1-calibration-b001-v01-u1-anchor-p1-ref-attempt1", "duration": 60, "users": 1, "epoch": 1797550288.5100784}
+{"event": "complete", "id": "night1-calibration-b001-v01-u1-anchor-p1-ref-attempt1", "requests": 8504, "failures": 0, "rps": 141.73333333333332, "package_j": 1910.864431079477, "package_w": 31.847740517991284}
+{"event": "start", "id": "night1-calibration-b001-v01-u1-anchor-p1-cand-attempt1", "duration": 60, "users": 1, "epoch": 1797550377.037096}
+{"event": "complete", "id": "night1-calibration-b001-v01-u1-anchor-p1-cand-attempt1", "requests": 8076, "failures": 0, "rps": 134.6, "package_j": 1869.326769426465, "package_w": 31.15544615710775}
+{"event": "start", "id": "night1-calibration-b001-v01-u3-anchor-p1-ref-attempt1", "duration": 60, "users": 3, "epoch": 1797550465.8275285}
+{"event": "complete", "id": "night1-calibration-b001-v01-u3-anchor-p1-ref-attempt1", "requests": 18201, "failures": 0, "rps": 303.35, "package_j": 2578.5927568376064, "package_w": 42.97654594729344}
+{"event": "start", "id": "night1-calibration-b001-v01-u3-anchor-p1-cand-attempt1", "duration": 60, "users": 3, "epoch": 1797550554.228685}
+{"event": "complete", "id": "night1-calibration-b001-v01-u3-anchor-p1-cand-attempt1", "requests": 17837, "failures": 0, "rps": 297.28333333333336, "package_j": 2651.909161735326, "package_w": 44.1984860289221}
+{"event": "start", "id": "night1-calibration-b001-v01-u1-upper-p1-ref-attempt1", "duration": 60, "users": 1, "epoch": 1797550642.4817314}
+{"event": "complete", "id": "night1-calibration-b001-v01-u1-upper-p1-ref-attempt1", "requests": 8500, "failures": 0, "rps": 141.66666666666666, "package_j": 1900.6005361042917, "package_w": 31.676675601738193}
+{"event": "start", "id": "night1-calibration-b001-v01-u1-upper-p1-cand-attempt1", "duration": 60, "users": 1, "epoch": 1797550731.5078921}
+{"event": "complete", "id": "night1-calibration-b001-v01-u1-upper-p1-cand-attempt1", "requests": 7974, "failures": 0, "rps": 132.9, "package_j": 1861.5534922517836, "package_w": 31.025891537529727}
+{"event": "start", "id": "night1-calibration-b001-v01-u1-upper-p2-cand-attempt1", "duration": 60, "users": 1, "epoch": 1797550820.6467736}
+{"event": "complete", "id": "night1-calibration-b001-v01-u1-upper-p2-cand-attempt1", "requests": 7972, "failures": 0, "rps": 132.86666666666667, "package_j": 1848.7886373102665, "package_w": 30.813143955171107}
+{"event": "start", "id": "night1-calibration-b001-v01-u1-upper-p2-ref-attempt1", "duration": 60, "users": 1, "epoch": 1797550909.3749304}
+{"event": "complete", "id": "night1-calibration-b001-v01-u1-upper-p2-ref-attempt1", "requests": 8513, "failures": 0, "rps": 141.88333333333333, "package_j": 1875.112866755575, "package_w": 31.251881112592915}
+{"event": "start", "id": "night1-calibration-b002-v02-u1-upper-p1-ref-attempt1", "duration": 60, "users": 1, "epoch": 1797550998.5821366}
+{"event": "complete", "id": "night1-calibration-b002-v02-u1-upper-p1-ref-attempt1", "requests": 8502, "failures": 0, "rps": 141.7, "package_j": 1879.5842577032745, "package_w": 31.326404295054576}
+{"event": "start", "id": "night1-calibration-b002-v02-u1-upper-p1-cand-attempt1", "duration": 60, "users": 1, "epoch": 1797551086.8179278}
+{"event": "complete", "id": "night1-calibration-b002-v02-u1-upper-p1-cand-attempt1", "requests": 7970, "failures": 0, "rps": 132.83333333333334, "package_j": 1854.11600946635, "package_w": 30.901933491105833}
+{"event": "start", "id": "night1-calibration-b002-v02-u1-upper-p2-cand-attempt1", "duration": 60, "users": 1, "epoch": 1797551175.8237572}
+{"event": "complete", "id": "night1-calibration-b002-v02-u1-upper-p2-cand-attempt1", "requests": 7976, "failures": 0, "rps": 132.93333333333334, "package_j": 1851.4238494746387, "package_w": 30.857064157910646}
+{"event": "start", "id": "night1-calibration-b002-v02-u1-upper-p2-ref-attempt1", "duration": 60, "users": 1, "epoch": 1797551264.0520084}
+{"event": "complete", "id": "night1-calibration-b002-v02-u1-upper-p2-ref-attempt1", "requests": 8512, "failures": 0, "rps": 141.86666666666667, "package_j": 1873.357378423214, "package_w": 31.22262297372023}
+{"event": "start", "id": "night1-calibration-b002-v02-u1-lower-p1-ref-attempt1", "duration": 60, "users": 1, "epoch": 1797551353.068068}
+{"event": "complete", "id": "night1-calibration-b002-v02-u1-lower-p1-ref-attempt1", "requests": 8517, "failures": 0, "rps": 141.95, "package_j": 1875.631311058998, "package_w": 31.260521850983302}
+{"event": "start", "id": "night1-calibration-b002-v02-u1-lower-p1-cand-attempt1", "duration": 60, "users": 1, "epoch": 1797551441.985329}
+{"event": "complete", "id": "night1-calibration-b002-v02-u1-lower-p1-cand-attempt1", "requests": 8138, "failures": 0, "rps": 135.63333333333333, "package_j": 1858.240112066269, "package_w": 30.970668534437817}
+{"event": "start", "id": "night1-calibration-b002-v02-u1-lower-p2-cand-attempt1", "duration": 60, "users": 1, "epoch": 1797551531.102511}
+{"event": "complete", "id": "night1-calibration-b002-v02-u1-lower-p2-cand-attempt1", "requests": 8116, "failures": 0, "rps": 135.26666666666668, "package_j": 1864.3282310552895, "package_w": 31.072137184254824}
+{"event": "start", "id": "night1-calibration-b002-v02-u1-lower-p2-ref-attempt1", "duration": 60, "users": 1, "epoch": 1797551619.50012}
+{"event": "complete", "id": "night1-calibration-b002-v02-u1-lower-p2-ref-attempt1", "requests": 8508, "failures": 0, "rps": 141.8, "package_j": 1876.1153097338974, "package_w": 31.26858849556496}
+{"event": "start", "id": "night1-calibration-b002-v02-u1-sham-p1-ref-attempt1", "duration": 60, "users": 1, "epoch": 1797551708.068854}
+{"event": "complete", "id": "night1-calibration-b002-v02-u1-sham-p1-ref-attempt1", "requests": 8509, "failures": 0, "rps": 141.81666666666666, "package_j": 1873.6319878175855, "package_w": 31.22719979695976}
+{"event": "start", "id": "night1-calibration-b002-v02-u1-sham-p1-cand-attempt1", "duration": 60, "users": 1, "epoch": 1797551796.5781107}
+{"event": "complete", "id": "night1-calibration-b002-v02-u1-sham-p1-cand-attempt1", "requests": 8508, "failures": 0, "rps": 141.8, "package_j": 1880.1818409189582, "package_w": 31.33636401531597}
+{"event": "start", "id": "night1-calibration-b002-v02-u3-sham-p1-cand-attempt1", "duration": 60, "users": 3, "epoch": 1797551885.2805123}
+{"event": "complete", "id": "night1-calibration-b002-v02-u3-sham-p1-cand-attempt1", "requests": 18334, "failures": 0, "rps": 305.56666666666666, "package_j": 2583.938749115914, "package_w": 43.06564581859857}
+{"event": "start", "id": "night1-calibration-b002-v02-u3-sham-p1-ref-attempt1", "duration": 60, "users": 3, "epoch": 1797551974.0324838}
+{"event": "complete", "id": "night1-calibration-b002-v02-u3-sham-p1-ref-attempt1", "requests": 18199, "failures": 0, "rps": 303.31666666666666, "package_j": 2552.626603536308, "package_w": 42.54377672560513}
+{"event": "start", "id": "night1-calibration-b002-v02-u3-upper-p1-cand-attempt1", "duration": 60, "users": 3, "epoch": 1797552062.6264193}
+{"event": "complete", "id": "night1-calibration-b002-v02-u3-upper-p1-cand-attempt1", "requests": 17767, "failures": 0, "rps": 296.1166666666667, "package_j": 2646.7554590702057, "package_w": 44.11259098450343}
+{"event": "start", "id": "night1-calibration-b002-v02-u3-upper-p1-ref-attempt1", "duration": 60, "users": 3, "epoch": 1797552151.5536056}
+{"event": "complete", "id": "night1-calibration-b002-v02-u3-upper-p1-ref-attempt1", "requests": 18226, "failures": 0, "rps": 303.76666666666665, "package_j": 2575.013212982565, "package_w": 42.91688688304275}
+{"event": "start", "id": "night1-calibration-b002-v02-u3-upper-p2-ref-attempt1", "duration": 60, "users": 3, "epoch": 1797552240.5592527}
+{"event": "complete", "id": "night1-calibration-b002-v02-u3-upper-p2-ref-attempt1", "requests": 18239, "failures": 0, "rps": 303.98333333333335, "package_j": 2563.8691036701202, "package_w": 42.73115172783534}
+{"event": "start", "id": "night1-calibration-b002-v02-u3-upper-p2-cand-attempt1", "duration": 60, "users": 3, "epoch": 1797552328.7615178}
+{"event": "complete", "id": "night1-calibration-b002-v02-u3-upper-p2-cand-attempt1", "requests": 17718, "failures": 0, "rps": 295.3, "package_j": 2650.0866466872394, "package_w": 44.168110778120656}
+{"event": "start", "id": "night1-calibration-b002-v02-u3-lower-p1-ref-attempt1", "duration": 60, "users": 3, "epoch": 1797552417.2792795}
+{"event": "complete", "id": "night1-calibration-b002-v02-u3-lower-p1-ref-attempt1", "requests": 18164, "failures": 0, "rps": 302.73333333333335, "package_j": 2557.080281909555, "package_w": 42.618004698492584}
+{"event": "start", "id": "night1-calibration-b002-v02-u3-lower-p1-cand-attempt1", "duration": 60, "users": 3, "epoch": 1797552506.3128865}
+{"event": "complete", "id": "night1-calibration-b002-v02-u3-lower-p1-cand-attempt1", "requests": 17795, "failures": 0, "rps": 296.5833333333333, "package_j": 2611.5513455681503, "package_w": 43.525855759469174}
+{"event": "start", "id": "night1-calibration-b002-v02-u3-lower-p2-cand-attempt1", "duration": 60, "users": 3, "epoch": 1797552595.2763047}
+{"event": "complete", "id": "night1-calibration-b002-v02-u3-lower-p2-cand-attempt1", "requests": 17791, "failures": 0, "rps": 296.51666666666665, "package_j": 2606.0471632890403, "package_w": 43.43411938815067}
+{"event": "start", "id": "night1-calibration-b002-v02-u3-lower-p2-ref-attempt1", "duration": 60, "users": 3, "epoch": 1797552683.8263693}
+{"event": "complete", "id": "night1-calibration-b002-v02-u3-lower-p2-ref-attempt1", "requests": 18229, "failures": 0, "rps": 303.81666666666666, "package_j": 2573.6419810056686, "package_w": 42.89403301676114}
+{"event": "start", "id": "night1-calibration-b002-v02-u3-anchor-p1-ref-attempt1", "duration": 60, "users": 3, "epoch": 1797552773.112871}
+{"event": "complete", "id": "night1-calibration-b002-v02-u3-anchor-p1-ref-attempt1", "requests": 18172, "failures": 0, "rps": 302.8666666666667, "package_j": 2550.1977233067155, "package_w": 42.50329538844526}
+{"event": "start", "id": "night1-calibration-b002-v02-u3-anchor-p1-cand-attempt1", "duration": 60, "users": 3, "epoch": 1797552862.1385546}
+{"event": "complete", "id": "night1-calibration-b002-v02-u3-anchor-p1-cand-attempt1", "requests": 17750, "failures": 0, "rps": 295.8333333333333, "package_j": 2631.612027488649, "package_w": 43.86020045814415}
+{"event": "start", "id": "night1-calibration-b002-v02-u1-anchor-p1-ref-attempt1", "duration": 60, "users": 1, "epoch": 1797552951.610083}
+{"event": "complete", "id": "night1-calibration-b002-v02-u1-anchor-p1-ref-attempt1", "requests": 8498, "failures": 0, "rps": 141.63333333333333, "package_j": 1907.553832732141, "package_w": 31.792563878869018}
+{"event": "start", "id": "night1-calibration-b002-v02-u1-anchor-p1-cand-attempt1", "duration": 60, "users": 1, "epoch": 1797553040.065569}
+{"event": "complete", "id": "night1-calibration-b002-v02-u1-anchor-p1-cand-attempt1", "requests": 8068, "failures": 0, "rps": 134.46666666666667, "package_j": 1873.9027747623622, "package_w": 31.231712912706037}
+{"event": "start", "id": "night1-calibration-b003-v03-u3-anchor-p1-cand-attempt1", "duration": 60, "users": 3, "epoch": 1797553128.7937121}
+{"event": "complete", "id": "night1-calibration-b003-v03-u3-anchor-p1-cand-attempt1", "requests": 17842, "failures": 0, "rps": 297.3666666666667, "package_j": 2644.1244576871395, "package_w": 44.06874096145233}
+{"event": "start", "id": "night1-calibration-b003-v03-u3-anchor-p1-ref-attempt1", "duration": 60, "users": 3, "epoch": 1797553217.0863874}
+{"event": "complete", "id": "night1-calibration-b003-v03-u3-anchor-p1-ref-attempt1", "requests": 18204, "failures": 0, "rps": 303.4, "package_j": 2578.089407376945, "package_w": 42.96815678961575}
+{"event": "start", "id": "night1-calibration-b003-v03-u3-lower-p1-ref-attempt1", "duration": 60, "users": 3, "epoch": 1797553306.1239703}
+{"event": "complete", "id": "night1-calibration-b003-v03-u3-lower-p1-ref-attempt1", "requests": 18250, "failures": 0, "rps": 304.1666666666667, "package_j": 2579.105213019997, "package_w": 42.98508688366662}
+{"event": "start", "id": "night1-calibration-b003-v03-u3-lower-p1-cand-attempt1", "duration": 60, "users": 3, "epoch": 1797553395.5253031}
+{"event": "complete", "id": "night1-calibration-b003-v03-u3-lower-p1-cand-attempt1", "requests": 17796, "failures": 0, "rps": 296.6, "package_j": 2614.283251054585, "package_w": 43.57138751757642}
+{"event": "start", "id": "night1-calibration-b003-v03-u3-lower-p2-cand-attempt1", "duration": 60, "users": 3, "epoch": 1797553484.0298905}
+{"event": "complete", "id": "night1-calibration-b003-v03-u3-lower-p2-cand-attempt1", "requests": 17837, "failures": 0, "rps": 297.28333333333336, "package_j": 2606.9216665141284, "package_w": 43.44869444190214}
+{"event": "start", "id": "night1-calibration-b003-v03-u3-lower-p2-ref-attempt1", "duration": 60, "users": 3, "epoch": 1797553572.534949}
+{"event": "complete", "id": "night1-calibration-b003-v03-u3-lower-p2-ref-attempt1", "requests": 18165, "failures": 0, "rps": 302.75, "package_j": 2552.0034925304353, "package_w": 42.53339154217392}
+{"event": "start", "id": "night1-calibration-b003-v03-u3-upper-p1-ref-attempt1", "duration": 60, "users": 3, "epoch": 1797553661.425968}
+{"event": "complete", "id": "night1-calibration-b003-v03-u3-upper-p1-ref-attempt1", "requests": 18238, "failures": 0, "rps": 303.96666666666664, "package_j": 2573.781759928912, "package_w": 42.89636266548187}
+{"event": "start", "id": "night1-calibration-b003-v03-u3-upper-p1-cand-attempt1", "duration": 60, "users": 3, "epoch": 1797553750.040943}
+{"event": "complete", "id": "night1-calibration-b003-v03-u3-upper-p1-cand-attempt1", "requests": 17652, "failures": 0, "rps": 294.2, "package_j": 2636.5079688318074, "package_w": 43.94179948053012}
+{"event": "start", "id": "night1-calibration-b003-v03-u3-upper-p2-cand-attempt1", "duration": 60, "users": 3, "epoch": 1797553839.2287986}
+{"event": "complete", "id": "night1-calibration-b003-v03-u3-upper-p2-cand-attempt1", "requests": 17687, "failures": 0, "rps": 294.78333333333336, "package_j": 2651.667808704078, "package_w": 44.1944634784013}
+{"event": "start", "id": "night1-calibration-b003-v03-u3-upper-p2-ref-attempt1", "duration": 60, "users": 3, "epoch": 1797553928.161296}
+{"event": "complete", "id": "night1-calibration-b003-v03-u3-upper-p2-ref-attempt1", "requests": 18186, "failures": 0, "rps": 303.1, "package_j": 2568.745590761304, "package_w": 42.8124265126884}
+{"event": "start", "id": "night1-calibration-b003-v03-u1-lower-p1-cand-attempt1", "duration": 60, "users": 1, "epoch": 1797554017.2908432}
+{"event": "complete", "id": "night1-calibration-b003-v03-u1-lower-p1-cand-attempt1", "requests": 8135, "failures": 0, "rps": 135.58333333333334, "package_j": 1897.6147949323058, "package_w": 31.626913248871762}
+{"event": "start", "id": "night1-calibration-b003-v03-u1-lower-p1-ref-attempt1", "duration": 60, "users": 1, "epoch": 1797554105.3052235}
+{"event": "complete", "id": "night1-calibration-b003-v03-u1-lower-p1-ref-attempt1", "requests": 8502, "failures": 0, "rps": 141.7, "package_j": 1895.5930726341903, "package_w": 31.593217877236505}
+{"event": "start", "id": "night1-calibration-b003-v03-u1-lower-p2-ref-attempt1", "duration": 60, "users": 1, "epoch": 1797554193.3621116}
+{"event": "complete", "id": "night1-calibration-b003-v03-u1-lower-p2-ref-attempt1", "requests": 8490, "failures": 0, "rps": 141.5, "package_j": 1880.9209245294333, "package_w": 31.348682075490554}
+{"event": "start", "id": "night1-calibration-b003-v03-u1-lower-p2-cand-attempt1", "duration": 60, "users": 1, "epoch": 1797554282.2949414}
+{"event": "complete", "id": "night1-calibration-b003-v03-u1-lower-p2-cand-attempt1", "requests": 8119, "failures": 0, "rps": 135.31666666666666, "package_j": 1867.4503061026335, "package_w": 31.124171768377224}
+{"event": "start", "id": "night1-calibration-b003-v03-u3-sham-p1-ref-attempt1", "duration": 60, "users": 3, "epoch": 1797554371.3753562}
+{"event": "complete", "id": "night1-calibration-b003-v03-u3-sham-p1-ref-attempt1", "requests": 18297, "failures": 0, "rps": 304.95, "package_j": 2590.1390510201454, "package_w": 43.16898418366909}
+{"event": "start", "id": "night1-calibration-b003-v03-u3-sham-p1-cand-attempt1", "duration": 60, "users": 3, "epoch": 1797554460.4048793}
+{"event": "complete", "id": "night1-calibration-b003-v03-u3-sham-p1-cand-attempt1", "requests": 18245, "failures": 0, "rps": 304.0833333333333, "package_j": 2573.883984889835, "package_w": 42.89806641483059}
+{"event": "start", "id": "night1-calibration-b003-v03-u1-sham-p1-cand-attempt1", "duration": 60, "users": 1, "epoch": 1797554548.7963371}
+{"event": "complete", "id": "night1-calibration-b003-v03-u1-sham-p1-cand-attempt1", "requests": 8493, "failures": 0, "rps": 141.55, "package_j": 1897.6535354554653, "package_w": 31.627558924257755}
+{"event": "start", "id": "night1-calibration-b003-v03-u1-sham-p1-ref-attempt1", "duration": 60, "users": 1, "epoch": 1797554637.8224761}
+{"event": "complete", "id": "night1-calibration-b003-v03-u1-sham-p1-ref-attempt1", "requests": 8499, "failures": 0, "rps": 141.65, "package_j": 1892.2323205806315, "package_w": 31.537205343010523}
+{"event": "start", "id": "night1-calibration-b003-v03-u1-upper-p1-cand-attempt1", "duration": 60, "users": 1, "epoch": 1797554726.573677}
+{"event": "complete", "id": "night1-calibration-b003-v03-u1-upper-p1-cand-attempt1", "requests": 7975, "failures": 0, "rps": 132.91666666666666, "package_j": 1853.7941883839667, "package_w": 30.896569806399445}
+{"event": "start", "id": "night1-calibration-b003-v03-u1-upper-p1-ref-attempt1", "duration": 60, "users": 1, "epoch": 1797554815.5629406}
+{"event": "complete", "id": "night1-calibration-b003-v03-u1-upper-p1-ref-attempt1", "requests": 8499, "failures": 0, "rps": 141.65, "package_j": 1883.154604062438, "package_w": 31.3859100677073}
+{"event": "start", "id": "night1-calibration-b003-v03-u1-upper-p2-ref-attempt1", "duration": 60, "users": 1, "epoch": 1797554904.1509945}
+{"event": "complete", "id": "night1-calibration-b003-v03-u1-upper-p2-ref-attempt1", "requests": 8493, "failures": 0, "rps": 141.55, "package_j": 1869.745078906417, "package_w": 31.162417981773615}
+{"event": "start", "id": "night1-calibration-b003-v03-u1-upper-p2-cand-attempt1", "duration": 60, "users": 1, "epoch": 1797554992.514585}
+{"event": "complete", "id": "night1-calibration-b003-v03-u1-upper-p2-cand-attempt1", "requests": 7961, "failures": 0, "rps": 132.68333333333334, "package_j": 1850.5503132343292, "package_w": 30.842505220572153}
+{"event": "start", "id": "night1-calibration-b003-v03-u1-anchor-p1-ref-attempt1", "duration": 60, "users": 1, "epoch": 1797555080.7635758}
+{"event": "complete", "id": "night1-calibration-b003-v03-u1-anchor-p1-ref-attempt1", "requests": 8492, "failures": 0, "rps": 141.53333333333333, "package_j": 1873.9255277514458, "package_w": 31.232092129190764}
+{"event": "start", "id": "night1-calibration-b003-v03-u1-anchor-p1-cand-attempt1", "duration": 60, "users": 1, "epoch": 1797555169.7434857}
+{"event": "complete", "id": "night1-calibration-b003-v03-u1-anchor-p1-cand-attempt1", "requests": 8074, "failures": 0, "rps": 134.56666666666666, "package_j": 1856.918718509376, "package_w": 30.9486453084896}
+{"event": "start", "id": "night1-calibration-b004-v04-u1-upper-p1-ref-attempt1", "duration": 60, "users": 1, "epoch": 1797555258.846687}
+{"event": "complete", "id": "night1-calibration-b004-v04-u1-upper-p1-ref-attempt1", "requests": 8508, "failures": 0, "rps": 141.8, "package_j": 1869.111520189792, "package_w": 31.151858669829867}
+{"event": "start", "id": "night1-calibration-b004-v04-u1-upper-p1-cand-attempt1", "duration": 60, "users": 1, "epoch": 1797555347.1029422}
+{"event": "complete", "id": "night1-calibration-b004-v04-u1-upper-p1-cand-attempt1", "requests": 7962, "failures": 0, "rps": 132.7, "package_j": 1853.1246984563768, "package_w": 30.885411640939612}
+{"event": "start", "id": "night1-calibration-b004-v04-u1-upper-p2-cand-attempt1", "duration": 60, "users": 1, "epoch": 1797555436.3141732}
+{"event": "complete", "id": "night1-calibration-b004-v04-u1-upper-p2-cand-attempt1", "requests": 7972, "failures": 0, "rps": 132.86666666666667, "package_j": 1845.8481353260577, "package_w": 30.764135588767626}
+{"event": "start", "id": "night1-calibration-b004-v04-u1-upper-p2-ref-attempt1", "duration": 60, "users": 1, "epoch": 1797555524.487717}
+{"event": "complete", "id": "night1-calibration-b004-v04-u1-upper-p2-ref-attempt1", "requests": 8493, "failures": 0, "rps": 141.55, "package_j": 1869.0052321627736, "package_w": 31.150087202712893}
+{"event": "start", "id": "night1-calibration-b004-v04-u1-lower-p1-ref-attempt1", "duration": 60, "users": 1, "epoch": 1797555613.1102529}
+{"event": "complete", "id": "night1-calibration-b004-v04-u1-lower-p1-ref-attempt1", "requests": 8501, "failures": 0, "rps": 141.68333333333334, "package_j": 1872.3541523814201, "package_w": 31.205902539690335}
+{"event": "start", "id": "night1-calibration-b004-v04-u1-lower-p1-cand-attempt1", "duration": 60, "users": 1, "epoch": 1797555701.3776712}
+{"event": "complete", "id": "night1-calibration-b004-v04-u1-lower-p1-cand-attempt1", "requests": 8127, "failures": 0, "rps": 135.45, "package_j": 1862.5352187380195, "package_w": 31.042253645633657}
+{"event": "start", "id": "night1-calibration-b004-v04-u1-lower-p2-cand-attempt1", "duration": 60, "users": 1, "epoch": 1797555790.267463}
+{"event": "complete", "id": "night1-calibration-b004-v04-u1-lower-p2-cand-attempt1", "requests": 8137, "failures": 0, "rps": 135.61666666666667, "package_j": 1854.7761004306376, "package_w": 30.912935007177293}
+{"event": "start", "id": "night1-calibration-b004-v04-u1-lower-p2-ref-attempt1", "duration": 60, "users": 1, "epoch": 1797555878.7436497}
+{"event": "complete", "id": "night1-calibration-b004-v04-u1-lower-p2-ref-attempt1", "requests": 8504, "failures": 0, "rps": 141.73333333333332, "package_j": 1872.2648271620274, "package_w": 31.20441378603379}
+{"event": "start", "id": "night1-calibration-b004-v04-u3-sham-p1-ref-attempt1", "duration": 60, "users": 3, "epoch": 1797555967.7656035}
+{"event": "complete", "id": "night1-calibration-b004-v04-u3-sham-p1-ref-attempt1", "requests": 18357, "failures": 0, "rps": 305.95, "package_j": 2589.923825662583, "package_w": 43.16539709437639}
+{"event": "start", "id": "night1-calibration-b004-v04-u3-sham-p1-cand-attempt1", "duration": 60, "users": 3, "epoch": 1797556056.35282}
+{"event": "complete", "id": "night1-calibration-b004-v04-u3-sham-p1-cand-attempt1", "requests": 18218, "failures": 0, "rps": 303.6333333333333, "package_j": 2563.369147017598, "package_w": 42.72281911695997}
+{"event": "start", "id": "night1-calibration-b004-v04-u3-anchor-p1-cand-attempt1", "duration": 60, "users": 3, "epoch": 1797556145.2795491}
+{"event": "complete", "id": "night1-calibration-b004-v04-u3-anchor-p1-cand-attempt1", "requests": 17780, "failures": 0, "rps": 296.3333333333333, "package_j": 2648.995762888342, "package_w": 44.14992938147237}
+{"event": "start", "id": "night1-calibration-b004-v04-u3-anchor-p1-ref-attempt1", "duration": 60, "users": 3, "epoch": 1797556233.5144734}
+{"event": "complete", "id": "night1-calibration-b004-v04-u3-anchor-p1-ref-attempt1", "requests": 18220, "failures": 0, "rps": 303.6666666666667, "package_j": 2572.6449849568307, "package_w": 42.87741641594718}
+{"event": "start", "id": "night1-calibration-b004-v04-u1-sham-p1-ref-attempt1", "duration": 60, "users": 1, "epoch": 1797556322.5511048}
+{"event": "complete", "id": "night1-calibration-b004-v04-u1-sham-p1-ref-attempt1", "requests": 8502, "failures": 0, "rps": 141.7, "package_j": 1909.7361398637295, "package_w": 31.82893566439549}
+{"event": "start", "id": "night1-calibration-b004-v04-u1-sham-p1-cand-attempt1", "duration": 60, "users": 1, "epoch": 1797556411.026693}
+{"event": "complete", "id": "night1-calibration-b004-v04-u1-sham-p1-cand-attempt1", "requests": 8518, "failures": 0, "rps": 141.96666666666667, "package_j": 1892.4305849447846, "package_w": 31.540509749079742}
+{"event": "start", "id": "night1-calibration-b004-v04-u1-anchor-p1-ref-attempt1", "duration": 60, "users": 1, "epoch": 1797556499.80506}
+{"event": "complete", "id": "night1-calibration-b004-v04-u1-anchor-p1-ref-attempt1", "requests": 8500, "failures": 0, "rps": 141.66666666666666, "package_j": 1886.9065528288484, "package_w": 31.448442547147472}
+{"event": "start", "id": "night1-calibration-b004-v04-u1-anchor-p1-cand-attempt1", "duration": 60, "users": 1, "epoch": 1797556588.5289137}
+{"event": "complete", "id": "night1-calibration-b004-v04-u1-anchor-p1-cand-attempt1", "requests": 8074, "failures": 0, "rps": 134.56666666666666, "package_j": 1854.372825525701, "package_w": 30.906213758761684}
+{"event": "start", "id": "night1-calibration-b004-v04-u3-upper-p1-cand-attempt1", "duration": 60, "users": 3, "epoch": 1797556676.8877568}
+{"event": "complete", "id": "night1-calibration-b004-v04-u3-upper-p1-cand-attempt1", "requests": 17729, "failures": 0, "rps": 295.48333333333335, "package_j": 2632.9134394824505, "package_w": 43.88189065804084}
+{"event": "start", "id": "night1-calibration-b004-v04-u3-upper-p1-ref-attempt1", "duration": 60, "users": 3, "epoch": 1797556765.5233448}
+{"event": "complete", "id": "night1-calibration-b004-v04-u3-upper-p1-ref-attempt1", "requests": 18157, "failures": 0, "rps": 302.6166666666667, "package_j": 2556.702132038772, "package_w": 42.6117022006462}
+{"event": "start", "id": "night1-calibration-b004-v04-u3-upper-p2-ref-attempt1", "duration": 60, "users": 3, "epoch": 1797556853.7291439}
+{"event": "complete", "id": "night1-calibration-b004-v04-u3-upper-p2-ref-attempt1", "requests": 18203, "failures": 0, "rps": 303.3833333333333, "package_j": 2585.384846702218, "package_w": 43.08974744503697}
+{"event": "start", "id": "night1-calibration-b004-v04-u3-upper-p2-cand-attempt1", "duration": 60, "users": 3, "epoch": 1797556942.101786}
+{"event": "complete", "id": "night1-calibration-b004-v04-u3-upper-p2-cand-attempt1", "requests": 17688, "failures": 0, "rps": 294.8, "package_j": 2639.427428305149, "package_w": 43.99045713841915}
+{"event": "start", "id": "night1-calibration-b004-v04-u3-lower-p1-cand-attempt1", "duration": 60, "users": 3, "epoch": 1797557031.3210552}
+{"event": "complete", "id": "night1-calibration-b004-v04-u3-lower-p1-cand-attempt1", "requests": 17860, "failures": 0, "rps": 297.6666666666667, "package_j": 2620.190682902932, "package_w": 43.66984471504887}
+{"event": "start", "id": "night1-calibration-b004-v04-u3-lower-p1-ref-attempt1", "duration": 60, "users": 3, "epoch": 1797557119.5770981}
+{"event": "complete", "id": "night1-calibration-b004-v04-u3-lower-p1-ref-attempt1", "requests": 18215, "failures": 0, "rps": 303.5833333333333, "package_j": 2574.504845827818, "package_w": 42.9084140971303}
+{"event": "start", "id": "night1-calibration-b004-v04-u3-lower-p2-ref-attempt1", "duration": 60, "users": 3, "epoch": 1797557208.7357054}
+{"event": "complete", "id": "night1-calibration-b004-v04-u3-lower-p2-ref-attempt1", "requests": 18208, "failures": 0, "rps": 303.46666666666664, "package_j": 2572.229118652642, "package_w": 42.87048531087736}
+{"event": "start", "id": "night1-calibration-b004-v04-u3-lower-p2-cand-attempt1", "duration": 60, "users": 3, "epoch": 1797557297.0360305}
+{"event": "complete", "id": "night1-calibration-b004-v04-u3-lower-p2-cand-attempt1", "requests": 17805, "failures": 0, "rps": 296.75, "package_j": 2603.157856658101, "package_w": 43.38596427763502}
+{"event": "start", "id": "night1-calibration-b005-v05-u3-lower-p1-ref-attempt1", "duration": 60, "users": 3, "epoch": 1797557385.3910775}
+{"event": "complete", "id": "night1-calibration-b005-v05-u3-lower-p1-ref-attempt1", "requests": 18162, "failures": 0, "rps": 302.7, "package_j": 2558.853415634483, "package_w": 42.64755692724138}
+{"event": "start", "id": "night1-calibration-b005-v05-u3-lower-p1-cand-attempt1", "duration": 60, "users": 3, "epoch": 1797557474.982667}
+{"event": "complete", "id": "night1-calibration-b005-v05-u3-lower-p1-cand-attempt1", "requests": 17791, "failures": 0, "rps": 296.51666666666665, "package_j": 2620.0795494392514, "package_w": 43.66799249065419}
+{"event": "start", "id": "night1-calibration-b005-v05-u3-lower-p2-cand-attempt1", "duration": 60, "users": 3, "epoch": 1797557563.2884958}
+{"event": "complete", "id": "night1-calibration-b005-v05-u3-lower-p2-cand-attempt1", "requests": 17791, "failures": 0, "rps": 296.51666666666665, "package_j": 2619.883427709341, "package_w": 43.66472379515569}
+{"event": "start", "id": "night1-calibration-b005-v05-u3-lower-p2-ref-attempt1", "duration": 60, "users": 3, "epoch": 1797557651.8451548}
+{"event": "complete", "id": "night1-calibration-b005-v05-u3-lower-p2-ref-attempt1", "requests": 18196, "failures": 0, "rps": 303.26666666666665, "package_j": 2569.596140060574, "package_w": 42.826602334342894}
+{"event": "start", "id": "night1-calibration-b005-v05-u3-upper-p1-ref-attempt1", "duration": 60, "users": 3, "epoch": 1797557740.486432}
+{"event": "complete", "id": "night1-calibration-b005-v05-u3-upper-p1-ref-attempt1", "requests": 18203, "failures": 0, "rps": 303.3833333333333, "package_j": 2564.3499898165464, "package_w": 42.73916649694244}
+{"event": "start", "id": "night1-calibration-b005-v05-u3-upper-p1-cand-attempt1", "duration": 60, "users": 3, "epoch": 1797557829.0716512}
+{"event": "complete", "id": "night1-calibration-b005-v05-u3-upper-p1-cand-attempt1", "requests": 17700, "failures": 0, "rps": 295.0, "package_j": 2648.564122866839, "package_w": 44.14273538111399}
+{"event": "start", "id": "night1-calibration-b005-v05-u3-upper-p2-cand-attempt1", "duration": 60, "users": 3, "epoch": 1797557918.0536113}
+{"event": "complete", "id": "night1-calibration-b005-v05-u3-upper-p2-cand-attempt1", "requests": 17662, "failures": 0, "rps": 294.3666666666667, "package_j": 2633.8104492872953, "package_w": 43.89684082145492}
+{"event": "start", "id": "night1-calibration-b005-v05-u3-upper-p2-ref-attempt1", "duration": 60, "users": 3, "epoch": 1797558006.235575}
+{"event": "complete", "id": "night1-calibration-b005-v05-u3-upper-p2-ref-attempt1", "requests": 18155, "failures": 0, "rps": 302.5833333333333, "package_j": 2553.0229628682137, "package_w": 42.550382714470224}
+{"event": "start", "id": "night1-calibration-b005-v05-u1-lower-p1-ref-attempt1", "duration": 60, "users": 1, "epoch": 1797558094.6447673}
+{"event": "complete", "id": "night1-calibration-b005-v05-u1-lower-p1-ref-attempt1", "requests": 8509, "failures": 0, "rps": 141.81666666666666, "package_j": 1912.4209178686142, "package_w": 31.873681964476905}
+{"event": "start", "id": "night1-calibration-b005-v05-u1-lower-p1-cand-attempt1", "duration": 60, "users": 1, "epoch": 1797558183.6041193}
+{"event": "complete", "id": "night1-calibration-b005-v05-u1-lower-p1-cand-attempt1", "requests": 8131, "failures": 0, "rps": 135.51666666666668, "package_j": 1874.9608213752508, "package_w": 31.249347022920848}
+{"event": "start", "id": "night1-calibration-b005-v05-u1-lower-p2-cand-attempt1", "duration": 60, "users": 1, "epoch": 1797558272.3294494}
+{"event": "complete", "id": "night1-calibration-b005-v05-u1-lower-p2-cand-attempt1", "requests": 8118, "failures": 0, "rps": 135.3, "package_j": 1871.3581341207027, "package_w": 31.189302235345046}
+{"event": "start", "id": "night1-calibration-b005-v05-u1-lower-p2-ref-attempt1", "duration": 60, "users": 1, "epoch": 1797558360.8410192}
+{"event": "complete", "id": "night1-calibration-b005-v05-u1-lower-p2-ref-attempt1", "requests": 8481, "failures": 0, "rps": 141.35, "package_j": 1869.6839878559113, "package_w": 31.16139979759852}
+{"event": "start", "id": "night1-calibration-b005-v05-u1-sham-p1-cand-attempt1", "duration": 60, "users": 1, "epoch": 1797558449.0898507}
+{"event": "complete", "id": "night1-calibration-b005-v05-u1-sham-p1-cand-attempt1", "requests": 8487, "failures": 0, "rps": 141.45, "package_j": 1879.2313835173845, "package_w": 31.320523058623074}
+{"event": "start", "id": "night1-calibration-b005-v05-u1-sham-p1-ref-attempt1", "duration": 60, "users": 1, "epoch": 1797558537.387859}
+{"event": "complete", "id": "night1-calibration-b005-v05-u1-sham-p1-ref-attempt1", "requests": 8516, "failures": 0, "rps": 141.93333333333334, "package_j": 1864.724808730185, "package_w": 31.07874681216975}
+{"event": "start", "id": "night1-calibration-b005-v05-u3-sham-p1-cand-attempt1", "duration": 60, "users": 3, "epoch": 1797558626.3784177}
+{"event": "complete", "id": "night1-calibration-b005-v05-u3-sham-p1-cand-attempt1", "requests": 18248, "failures": 0, "rps": 304.1333333333333, "package_j": 2583.797086291015, "package_w": 43.06328477151692}
+{"event": "start", "id": "night1-calibration-b005-v05-u3-sham-p1-ref-attempt1", "duration": 60, "users": 3, "epoch": 1797558714.8177474}
+{"event": "complete", "id": "night1-calibration-b005-v05-u3-sham-p1-ref-attempt1", "requests": 18273, "failures": 0, "rps": 304.55, "package_j": 2566.8152229227126, "package_w": 42.78025371537854}
+{"event": "start", "id": "night1-calibration-b005-v05-u3-anchor-p1-cand-attempt1", "duration": 60, "users": 3, "epoch": 1797558804.1040404}
+{"event": "complete", "id": "night1-calibration-b005-v05-u3-anchor-p1-cand-attempt1", "requests": 17740, "failures": 0, "rps": 295.6666666666667, "package_j": 2644.648104507476, "package_w": 44.07746840845793}
+{"event": "start", "id": "night1-calibration-b005-v05-u3-anchor-p1-ref-attempt1", "duration": 60, "users": 3, "epoch": 1797558893.2382762}
+{"event": "complete", "id": "night1-calibration-b005-v05-u3-anchor-p1-ref-attempt1", "requests": 18186, "failures": 0, "rps": 303.1, "package_j": 2577.0382012054324, "package_w": 42.95063668675721}
+{"event": "start", "id": "night1-calibration-b005-v05-u1-upper-p1-cand-attempt1", "duration": 60, "users": 1, "epoch": 1797558981.5218174}
+{"event": "complete", "id": "night1-calibration-b005-v05-u1-upper-p1-cand-attempt1", "requests": 7967, "failures": 0, "rps": 132.78333333333333, "package_j": 1888.1856310479343, "package_w": 31.46976051746557}
+{"event": "start", "id": "night1-calibration-b005-v05-u1-upper-p1-ref-attempt1", "duration": 60, "users": 1, "epoch": 1797559070.3456235}
+{"event": "complete", "id": "night1-calibration-b005-v05-u1-upper-p1-ref-attempt1", "requests": 8478, "failures": 0, "rps": 141.3, "package_j": 1887.1512767784297, "package_w": 31.452521279640496}
+{"event": "start", "id": "night1-calibration-b005-v05-u1-upper-p2-ref-attempt1", "duration": 60, "users": 1, "epoch": 1797559158.9976835}
+{"event": "complete", "id": "night1-calibration-b005-v05-u1-upper-p2-ref-attempt1", "requests": 8493, "failures": 0, "rps": 141.55, "package_j": 1876.6324721723795, "package_w": 31.27720786953966}
+{"event": "start", "id": "night1-calibration-b005-v05-u1-upper-p2-cand-attempt1", "duration": 60, "users": 1, "epoch": 1797559247.7670581}
+{"event": "complete", "id": "night1-calibration-b005-v05-u1-upper-p2-cand-attempt1", "requests": 7967, "failures": 0, "rps": 132.78333333333333, "package_j": 1854.561044037342, "package_w": 30.9093507339557}
+{"event": "start", "id": "night1-calibration-b005-v05-u1-anchor-p1-cand-attempt1", "duration": 60, "users": 1, "epoch": 1797559336.0723665}
+{"event": "complete", "id": "night1-calibration-b005-v05-u1-anchor-p1-cand-attempt1", "requests": 8067, "failures": 0, "rps": 134.45, "package_j": 1856.3726453222334, "package_w": 30.93954408870389}
+{"event": "start", "id": "night1-calibration-b005-v05-u1-anchor-p1-ref-attempt1", "duration": 60, "users": 1, "epoch": 1797559424.7839923}
+{"event": "complete", "id": "night1-calibration-b005-v05-u1-anchor-p1-ref-attempt1", "requests": 8484, "failures": 0, "rps": 141.4, "package_j": 1873.3262784555554, "package_w": 31.222104640925924}
+{"event": "start", "id": "night1-calibration-b006-v06-u1-sham-p1-cand-attempt1", "duration": 60, "users": 1, "epoch": 1797559513.356957}
+{"event": "complete", "id": "night1-calibration-b006-v06-u1-sham-p1-cand-attempt1", "requests": 8461, "failures": 0, "rps": 141.01666666666668, "package_j": 1878.2503106184304, "package_w": 31.304171843640507}
+{"event": "start", "id": "night1-calibration-b006-v06-u1-sham-p1-ref-attempt1", "duration": 60, "users": 1, "epoch": 1797559602.280275}
+{"event": "complete", "id": "night1-calibration-b006-v06-u1-sham-p1-ref-attempt1", "requests": 8502, "failures": 0, "rps": 141.7, "package_j": 1868.0841046646237, "package_w": 31.13473507774373}
+{"event": "start", "id": "night1-calibration-b006-v06-u1-lower-p1-ref-attempt1", "duration": 60, "users": 1, "epoch": 1797559690.8399084}
+{"event": "complete", "id": "night1-calibration-b006-v06-u1-lower-p1-ref-attempt1", "requests": 8491, "failures": 0, "rps": 141.51666666666668, "package_j": 1864.9378782063723, "package_w": 31.082297970106204}
+{"event": "start", "id": "night1-calibration-b006-v06-u1-lower-p1-cand-attempt1", "duration": 60, "users": 1, "epoch": 1797559779.518697}
+{"event": "complete", "id": "night1-calibration-b006-v06-u1-lower-p1-cand-attempt1", "requests": 8094, "failures": 0, "rps": 134.9, "package_j": 1849.1084139719605, "package_w": 30.81847356619934}
+{"event": "start", "id": "night1-calibration-b006-v06-u1-lower-p2-cand-attempt1", "duration": 60, "users": 1, "epoch": 1797559868.013897}
+{"event": "complete", "id": "night1-calibration-b006-v06-u1-lower-p2-cand-attempt1", "requests": 8117, "failures": 0, "rps": 135.28333333333333, "package_j": 1856.714543696493, "package_w": 30.94524239494155}
+{"event": "start", "id": "night1-calibration-b006-v06-u1-lower-p2-ref-attempt1", "duration": 60, "users": 1, "epoch": 1797559956.7546093}
+{"event": "complete", "id": "night1-calibration-b006-v06-u1-lower-p2-ref-attempt1", "requests": 8497, "failures": 0, "rps": 141.61666666666667, "package_j": 1869.7212342768908, "package_w": 31.162020571281513}
+{"event": "start", "id": "night1-calibration-b006-v06-u3-anchor-p1-cand-attempt1", "duration": 60, "users": 3, "epoch": 1797560045.3011127}
+{"event": "complete", "id": "night1-calibration-b006-v06-u3-anchor-p1-cand-attempt1", "requests": 17808, "failures": 0, "rps": 296.8, "package_j": 2629.873969808221, "package_w": 43.83123283013701}
+{"event": "start", "id": "night1-calibration-b006-v06-u3-anchor-p1-ref-attempt1", "duration": 60, "users": 3, "epoch": 1797560134.063118}
+{"event": "complete", "id": "night1-calibration-b006-v06-u3-anchor-p1-ref-attempt1", "requests": 18234, "failures": 0, "rps": 303.9, "package_j": 2562.515075236559, "package_w": 42.70858458727598}
+{"event": "start", "id": "night1-calibration-b006-v06-u1-anchor-p1-cand-attempt1", "duration": 60, "users": 1, "epoch": 1797560223.2877645}
+{"event": "complete", "id": "night1-calibration-b006-v06-u1-anchor-p1-cand-attempt1", "requests": 8083, "failures": 0, "rps": 134.71666666666667, "package_j": 1876.836019974202, "package_w": 31.280600332903365}
+{"event": "start", "id": "night1-calibration-b006-v06-u1-anchor-p1-ref-attempt1", "duration": 60, "users": 1, "epoch": 1797560312.0964954}
+{"event": "complete", "id": "night1-calibration-b006-v06-u1-anchor-p1-ref-attempt1", "requests": 8511, "failures": 0, "rps": 141.85, "package_j": 1882.7738694958389, "package_w": 31.379564491597314}
+{"event": "start", "id": "night1-calibration-b006-v06-u3-lower-p1-cand-attempt1", "duration": 60, "users": 3, "epoch": 1797560400.560875}
+{"event": "complete", "id": "night1-calibration-b006-v06-u3-lower-p1-cand-attempt1", "requests": 17859, "failures": 0, "rps": 297.65, "package_j": 2620.3523678928614, "package_w": 43.67253946488102}
+{"event": "start", "id": "night1-calibration-b006-v06-u3-lower-p1-ref-attempt1", "duration": 60, "users": 3, "epoch": 1797560489.3575044}
+{"event": "complete", "id": "night1-calibration-b006-v06-u3-lower-p1-ref-attempt1", "requests": 18197, "failures": 0, "rps": 303.28333333333336, "package_j": 2555.5762167312205, "package_w": 42.59293694552034}
+{"event": "start", "id": "night1-calibration-b006-v06-u3-lower-p2-ref-attempt1", "duration": 60, "users": 3, "epoch": 1797560578.291877}
+{"event": "complete", "id": "night1-calibration-b006-v06-u3-lower-p2-ref-attempt1", "requests": 18269, "failures": 0, "rps": 304.48333333333335, "package_j": 2596.5450542233884, "package_w": 43.27575090372314}
+{"event": "start", "id": "night1-calibration-b006-v06-u3-lower-p2-cand-attempt1", "duration": 60, "users": 3, "epoch": 1797560666.8380852}
+{"event": "complete", "id": "night1-calibration-b006-v06-u3-lower-p2-cand-attempt1", "requests": 17819, "failures": 0, "rps": 296.98333333333335, "package_j": 2623.7767612449825, "package_w": 43.72961268741638}
+{"event": "start", "id": "night1-calibration-b006-v06-u1-upper-p1-ref-attempt1", "duration": 60, "users": 1, "epoch": 1797560755.537503}
+{"event": "complete", "id": "night1-calibration-b006-v06-u1-upper-p1-ref-attempt1", "requests": 8485, "failures": 0, "rps": 141.41666666666666, "package_j": 1900.6729693114758, "package_w": 31.677882821857928}
+{"event": "start", "id": "night1-calibration-b006-v06-u1-upper-p1-cand-attempt1", "duration": 60, "users": 1, "epoch": 1797560844.11447}
+{"event": "complete", "id": "night1-calibration-b006-v06-u1-upper-p1-cand-attempt1", "requests": 7968, "failures": 0, "rps": 132.8, "package_j": 1858.7790729142725, "package_w": 30.979651215237876}
+{"event": "start", "id": "night1-calibration-b006-v06-u1-upper-p2-cand-attempt1", "duration": 60, "users": 1, "epoch": 1797560932.835599}
+{"event": "complete", "id": "night1-calibration-b006-v06-u1-upper-p2-cand-attempt1", "requests": 7960, "failures": 0, "rps": 132.66666666666666, "package_j": 1859.2992075681686, "package_w": 30.988320126136145}
+{"event": "start", "id": "night1-calibration-b006-v06-u1-upper-p2-ref-attempt1", "duration": 60, "users": 1, "epoch": 1797561021.4856322}
+{"event": "complete", "id": "night1-calibration-b006-v06-u1-upper-p2-ref-attempt1", "requests": 8497, "failures": 0, "rps": 141.61666666666667, "package_j": 1880.9449675567448, "package_w": 31.349082792612414}
+{"event": "start", "id": "night1-calibration-b006-v06-u3-sham-p1-cand-attempt1", "duration": 60, "users": 3, "epoch": 1797561110.5454333}
+{"event": "complete", "id": "night1-calibration-b006-v06-u3-sham-p1-cand-attempt1", "requests": 18281, "failures": 0, "rps": 304.68333333333334, "package_j": 2589.1065649949014, "package_w": 43.15177608324836}
+{"event": "start", "id": "night1-calibration-b006-v06-u3-sham-p1-ref-attempt1", "duration": 60, "users": 3, "epoch": 1797561198.7921686}
+{"event": "complete", "id": "night1-calibration-b006-v06-u3-sham-p1-ref-attempt1", "requests": 18253, "failures": 0, "rps": 304.21666666666664, "package_j": 2574.864847507328, "package_w": 42.91441412512213}
+{"event": "start", "id": "night1-calibration-b006-v06-u3-upper-p1-cand-attempt1", "duration": 60, "users": 3, "epoch": 1797561287.1123405}
+{"event": "complete", "id": "night1-calibration-b006-v06-u3-upper-p1-cand-attempt1", "requests": 17684, "failures": 0, "rps": 294.73333333333335, "package_j": 2651.1032683178782, "package_w": 44.18505447196464}
+{"event": "start", "id": "night1-calibration-b006-v06-u3-upper-p1-ref-attempt1", "duration": 60, "users": 3, "epoch": 1797561376.268037}
+{"event": "complete", "id": "night1-calibration-b006-v06-u3-upper-p1-ref-attempt1", "requests": 18193, "failures": 0, "rps": 303.21666666666664, "package_j": 2580.0515390373766, "package_w": 43.00085898395628}
+{"event": "start", "id": "night1-calibration-b006-v06-u3-upper-p2-ref-attempt1", "duration": 60, "users": 3, "epoch": 1797561464.8834996}
+{"event": "complete", "id": "night1-calibration-b006-v06-u3-upper-p2-ref-attempt1", "requests": 18126, "failures": 0, "rps": 302.1, "package_j": 2566.3223601430655, "package_w": 42.77203933571776}
+{"event": "start", "id": "night1-calibration-b006-v06-u3-upper-p2-cand-attempt1", "duration": 60, "users": 3, "epoch": 1797561554.125825}
+{"event": "complete", "id": "night1-calibration-b006-v06-u3-upper-p2-cand-attempt1", "requests": 17672, "failures": 0, "rps": 294.53333333333336, "package_j": 2643.2350217290223, "package_w": 44.05391702881704}
+{"event": "start", "id": "night1-calibration-b007-v07-u1-anchor-p1-ref-attempt1", "duration": 60, "users": 1, "epoch": 1797561643.1914294}
+{"event": "complete", "id": "night1-calibration-b007-v07-u1-anchor-p1-ref-attempt1", "requests": 8499, "failures": 0, "rps": 141.65, "package_j": 1905.3510582111776, "package_w": 31.755850970186295}
+{"event": "start", "id": "night1-calibration-b007-v07-u1-anchor-p1-cand-attempt1", "duration": 60, "users": 1, "epoch": 1797561731.5823095}
+{"event": "complete", "id": "night1-calibration-b007-v07-u1-anchor-p1-cand-attempt1", "requests": 8067, "failures": 0, "rps": 134.45, "package_j": 1870.1351283229887, "package_w": 31.168918805383147}
+{"event": "start", "id": "night1-calibration-b007-v07-u1-lower-p1-ref-attempt1", "duration": 60, "users": 1, "epoch": 1797561820.111885}
+{"event": "complete", "id": "night1-calibration-b007-v07-u1-lower-p1-ref-attempt1", "requests": 8491, "failures": 0, "rps": 141.51666666666668, "package_j": 1887.0618556961417, "package_w": 31.451030928269027}
+{"event": "start", "id": "night1-calibration-b007-v07-u1-lower-p1-cand-attempt1", "duration": 60, "users": 1, "epoch": 1797561908.2556684}
+{"event": "complete", "id": "night1-calibration-b007-v07-u1-lower-p1-cand-attempt1", "requests": 8111, "failures": 0, "rps": 135.18333333333334, "package_j": 1861.8341208174825, "package_w": 31.030568680291374}
+{"event": "start", "id": "night1-calibration-b007-v07-u1-lower-p2-cand-attempt1", "duration": 60, "users": 1, "epoch": 1797561997.3556736}
+{"event": "complete", "id": "night1-calibration-b007-v07-u1-lower-p2-cand-attempt1", "requests": 8123, "failures": 0, "rps": 135.38333333333333, "package_j": 1866.201552350074, "package_w": 31.10335920583457}
+{"event": "start", "id": "night1-calibration-b007-v07-u1-lower-p2-ref-attempt1", "duration": 60, "users": 1, "epoch": 1797562086.047201}
+{"event": "complete", "id": "night1-calibration-b007-v07-u1-lower-p2-ref-attempt1", "requests": 8485, "failures": 0, "rps": 141.41666666666666, "package_j": 1874.178308982402, "package_w": 31.236305149706702}
+{"event": "start", "id": "night1-calibration-b007-v07-u3-sham-p1-cand-attempt1", "duration": 60, "users": 3, "epoch": 1797562175.0731127}
+{"event": "complete", "id": "night1-calibration-b007-v07-u3-sham-p1-cand-attempt1", "requests": 18313, "failures": 0, "rps": 305.21666666666664, "package_j": 2591.590455144644, "package_w": 43.19317425241073}
+{"event": "start", "id": "night1-calibration-b007-v07-u3-sham-p1-ref-attempt1", "duration": 60, "users": 3, "epoch": 1797562263.3121681}
+{"event": "complete", "id": "night1-calibration-b007-v07-u3-sham-p1-ref-attempt1", "requests": 18238, "failures": 0, "rps": 303.96666666666664, "package_j": 2575.1050399690866, "package_w": 42.91841733281811}
+{"event": "start", "id": "night1-calibration-b007-v07-u1-upper-p1-cand-attempt1", "duration": 60, "users": 1, "epoch": 1797562352.1369593}
+{"event": "complete", "id": "night1-calibration-b007-v07-u1-upper-p1-cand-attempt1", "requests": 7969, "failures": 0, "rps": 132.81666666666666, "package_j": 1875.4675302244723, "package_w": 31.25779217040787}
+{"event": "start", "id": "night1-calibration-b007-v07-u1-upper-p1-ref-attempt1", "duration": 60, "users": 1, "epoch": 1797562441.6220396}
+{"event": "complete", "id": "night1-calibration-b007-v07-u1-upper-p1-ref-attempt1", "requests": 8504, "failures": 0, "rps": 141.73333333333332, "package_j": 1880.3402581475675, "package_w": 31.339004302459458}
+{"event": "start", "id": "night1-calibration-b007-v07-u1-upper-p2-ref-attempt1", "duration": 60, "users": 1, "epoch": 1797562530.0197563}
+{"event": "complete", "id": "night1-calibration-b007-v07-u1-upper-p2-ref-attempt1", "requests": 8484, "failures": 0, "rps": 141.4, "package_j": 1875.1266940273345, "package_w": 31.252111567122242}
+{"event": "start", "id": "night1-calibration-b007-v07-u1-upper-p2-cand-attempt1", "duration": 60, "users": 1, "epoch": 1797562618.80029}
+{"event": "complete", "id": "night1-calibration-b007-v07-u1-upper-p2-cand-attempt1", "requests": 7968, "failures": 0, "rps": 132.8, "package_j": 1852.5832255668938, "package_w": 30.876387092781563}
+{"event": "start", "id": "night1-calibration-b007-v07-u3-anchor-p1-ref-attempt1", "duration": 60, "users": 3, "epoch": 1797562707.3531277}
+{"event": "complete", "id": "night1-calibration-b007-v07-u3-anchor-p1-ref-attempt1", "requests": 18294, "failures": 0, "rps": 304.9, "package_j": 2584.2504832446575, "package_w": 43.07084138741096}
+{"event": "start", "id": "night1-calibration-b007-v07-u3-anchor-p1-cand-attempt1", "duration": 60, "users": 3, "epoch": 1797562796.2699454}
+{"event": "complete", "id": "night1-calibration-b007-v07-u3-anchor-p1-cand-attempt1", "requests": 17781, "failures": 0, "rps": 296.35, "package_j": 2647.1624781526625, "package_w": 44.11937463587771}
+{"event": "start", "id": "night1-calibration-b007-v07-u1-sham-p1-ref-attempt1", "duration": 60, "users": 1, "epoch": 1797562884.814946}
+{"event": "complete", "id": "night1-calibration-b007-v07-u1-sham-p1-ref-attempt1", "requests": 8502, "failures": 0, "rps": 141.7, "package_j": 1902.8450974598527, "package_w": 31.714084957664213}
+{"event": "start", "id": "night1-calibration-b007-v07-u1-sham-p1-cand-attempt1", "duration": 60, "users": 1, "epoch": 1797562973.3171008}
+{"event": "complete", "id": "night1-calibration-b007-v07-u1-sham-p1-cand-attempt1", "requests": 8486, "failures": 0, "rps": 141.43333333333334, "package_j": 1882.5226873978972, "package_w": 31.375378123298287}
+{"event": "start", "id": "night1-calibration-b007-v07-u3-upper-p1-ref-attempt1", "duration": 60, "users": 3, "epoch": 1797563061.912951}
+{"event": "complete", "id": "night1-calibration-b007-v07-u3-upper-p1-ref-attempt1", "requests": 18233, "failures": 0, "rps": 303.8833333333333, "package_j": 2575.1410061120987, "package_w": 42.91901676853498}
+{"event": "start", "id": "night1-calibration-b007-v07-u3-upper-p1-cand-attempt1", "duration": 60, "users": 3, "epoch": 1797563150.7414308}
+{"event": "complete", "id": "night1-calibration-b007-v07-u3-upper-p1-cand-attempt1", "requests": 17666, "failures": 0, "rps": 294.43333333333334, "package_j": 2652.5372781232, "package_w": 44.20895463538667}
+{"event": "start", "id": "night1-calibration-b007-v07-u3-upper-p2-cand-attempt1", "duration": 60, "users": 3, "epoch": 1797563239.809618}
+{"event": "complete", "id": "night1-calibration-b007-v07-u3-upper-p2-cand-attempt1", "requests": 17644, "failures": 0, "rps": 294.06666666666666, "package_j": 2641.9537810087204, "package_w": 44.032563016812006}
+{"event": "start", "id": "night1-calibration-b007-v07-u3-upper-p2-ref-attempt1", "duration": 60, "users": 3, "epoch": 1797563328.065737}
+{"event": "complete", "id": "night1-calibration-b007-v07-u3-upper-p2-ref-attempt1", "requests": 18165, "failures": 0, "rps": 302.75, "package_j": 2558.0734278075397, "package_w": 42.634557130125664}
+{"event": "start", "id": "night1-calibration-b007-v07-u3-lower-p1-cand-attempt1", "duration": 60, "users": 3, "epoch": 1797563417.551306}
+{"event": "complete", "id": "night1-calibration-b007-v07-u3-lower-p1-cand-attempt1", "requests": 17737, "failures": 0, "rps": 295.6166666666667, "package_j": 2601.6278900951147, "package_w": 43.36046483491858}
+{"event": "start", "id": "night1-calibration-b007-v07-u3-lower-p1-ref-attempt1", "duration": 60, "users": 3, "epoch": 1797563506.0076447}
+{"event": "complete", "id": "night1-calibration-b007-v07-u3-lower-p1-ref-attempt1", "requests": 18128, "failures": 0, "rps": 302.1333333333333, "package_j": 2549.8161504268646, "package_w": 42.49693584044774}
+{"event": "start", "id": "night1-calibration-b007-v07-u3-lower-p2-ref-attempt1", "duration": 60, "users": 3, "epoch": 1797563594.8033552}
+{"event": "complete", "id": "night1-calibration-b007-v07-u3-lower-p2-ref-attempt1", "requests": 18125, "failures": 0, "rps": 302.0833333333333, "package_j": 2555.4586572423577, "package_w": 42.590977620705964}
+{"event": "start", "id": "night1-calibration-b007-v07-u3-lower-p2-cand-attempt1", "duration": 60, "users": 3, "epoch": 1797563683.302519}
+{"event": "complete", "id": "night1-calibration-b007-v07-u3-lower-p2-cand-attempt1", "requests": 17793, "failures": 0, "rps": 296.55, "package_j": 2589.7373695634305, "package_w": 43.16228949272384}
+{"event": "start", "id": "night1-calibration-b008-v08-u1-upper-p1-ref-attempt1", "duration": 60, "users": 1, "epoch": 1797563772.7786007}
+{"event": "complete", "id": "night1-calibration-b008-v08-u1-upper-p1-ref-attempt1", "requests": 8481, "failures": 0, "rps": 141.35, "package_j": 1905.5378852933645, "package_w": 31.75896475488941}
+{"event": "start", "id": "night1-calibration-b008-v08-u1-upper-p1-cand-attempt1", "duration": 60, "users": 1, "epoch": 1797563861.120838}
+{"event": "complete", "id": "night1-calibration-b008-v08-u1-upper-p1-cand-attempt1", "requests": 7955, "failures": 0, "rps": 132.58333333333334, "package_j": 1863.414927713573, "package_w": 31.05691546189288}
+{"event": "start", "id": "night1-calibration-b008-v08-u1-upper-p2-cand-attempt1", "duration": 60, "users": 1, "epoch": 1797563950.0499256}
+{"event": "complete", "id": "night1-calibration-b008-v08-u1-upper-p2-cand-attempt1", "requests": 7973, "failures": 0, "rps": 132.88333333333333, "package_j": 1856.2103674039245, "package_w": 30.936839456732073}
+{"event": "start", "id": "night1-calibration-b008-v08-u1-upper-p2-ref-attempt1", "duration": 60, "users": 1, "epoch": 1797564039.040805}
+{"event": "complete", "id": "night1-calibration-b008-v08-u1-upper-p2-ref-attempt1", "requests": 8484, "failures": 0, "rps": 141.4, "package_j": 1873.4793260879815, "package_w": 31.22465543479969}
+{"event": "start", "id": "night1-calibration-b008-v08-u3-upper-p1-cand-attempt1", "duration": 60, "users": 3, "epoch": 1797564127.7546718}
+{"event": "complete", "id": "night1-calibration-b008-v08-u3-upper-p1-cand-attempt1", "requests": 17733, "failures": 0, "rps": 295.55, "package_j": 2628.845385517925, "package_w": 43.814089758632086}
+{"event": "start", "id": "night1-calibration-b008-v08-u3-upper-p1-ref-attempt1", "duration": 60, "users": 3, "epoch": 1797564216.887862}
+{"event": "complete", "id": "night1-calibration-b008-v08-u3-upper-p1-ref-attempt1", "requests": 18166, "failures": 0, "rps": 302.76666666666665, "package_j": 2543.8547133617103, "package_w": 42.397578556028506}
+{"event": "start", "id": "night1-calibration-b008-v08-u3-upper-p2-ref-attempt1", "duration": 60, "users": 3, "epoch": 1797564305.8034694}
+{"event": "complete", "id": "night1-calibration-b008-v08-u3-upper-p2-ref-attempt1", "requests": 18192, "failures": 0, "rps": 303.2, "package_j": 2572.6719149313867, "package_w": 42.877865248856445}
+{"event": "start", "id": "night1-calibration-b008-v08-u3-upper-p2-cand-attempt1", "duration": 60, "users": 3, "epoch": 1797564394.3194845}
+{"event": "complete", "id": "night1-calibration-b008-v08-u3-upper-p2-cand-attempt1", "requests": 17642, "failures": 0, "rps": 294.03333333333336, "package_j": 2638.7548824213445, "package_w": 43.97924804035574}
+{"event": "start", "id": "night1-calibration-b008-v08-u1-sham-p1-ref-attempt1", "duration": 60, "users": 1, "epoch": 1797564483.0518339}
+{"event": "complete", "id": "night1-calibration-b008-v08-u1-sham-p1-ref-attempt1", "requests": 8481, "failures": 0, "rps": 141.35, "package_j": 1906.0136463977396, "package_w": 31.766894106628992}
+{"event": "start", "id": "night1-calibration-b008-v08-u1-sham-p1-cand-attempt1", "duration": 60, "users": 1, "epoch": 1797564571.5352006}
+{"event": "complete", "id": "night1-calibration-b008-v08-u1-sham-p1-cand-attempt1", "requests": 8487, "failures": 0, "rps": 141.45, "package_j": 1888.3404475972056, "package_w": 31.47234079328676}
+{"event": "start", "id": "night1-calibration-b008-v08-u3-lower-p1-cand-attempt1", "duration": 60, "users": 3, "epoch": 1797564660.503753}
+{"event": "complete", "id": "night1-calibration-b008-v08-u3-lower-p1-cand-attempt1", "requests": 17882, "failures": 0, "rps": 298.03333333333336, "package_j": 2610.12109599635, "package_w": 43.50201826660584}
+{"event": "start", "id": "night1-calibration-b008-v08-u3-lower-p1-ref-attempt1", "duration": 60, "users": 3, "epoch": 1797564749.3257751}
+{"event": "complete", "id": "night1-calibration-b008-v08-u3-lower-p1-ref-attempt1", "requests": 18238, "failures": 0, "rps": 303.96666666666664, "package_j": 2558.480698041618, "package_w": 42.6413449673603}
+{"event": "start", "id": "night1-calibration-b008-v08-u3-lower-p2-ref-attempt1", "duration": 60, "users": 3, "epoch": 1797564838.0381546}
+{"event": "complete", "id": "night1-calibration-b008-v08-u3-lower-p2-ref-attempt1", "requests": 18224, "failures": 0, "rps": 303.73333333333335, "package_j": 2569.529472231865, "package_w": 42.825491203864416}
+{"event": "start", "id": "night1-calibration-b008-v08-u3-lower-p2-cand-attempt1", "duration": 60, "users": 3, "epoch": 1797564926.2247217}
+{"event": "complete", "id": "night1-calibration-b008-v08-u3-lower-p2-cand-attempt1", "requests": 17780, "failures": 0, "rps": 296.3333333333333, "package_j": 2614.9709144346416, "package_w": 43.582848573910695}
+{"event": "start", "id": "night1-calibration-b008-v08-u3-anchor-p1-ref-attempt1", "duration": 60, "users": 3, "epoch": 1797565015.0737758}
+{"event": "complete", "id": "night1-calibration-b008-v08-u3-anchor-p1-ref-attempt1", "requests": 18163, "failures": 0, "rps": 302.71666666666664, "package_j": 2559.3681372329593, "package_w": 42.65613562054932}
+{"event": "start", "id": "night1-calibration-b008-v08-u3-anchor-p1-cand-attempt1", "duration": 60, "users": 3, "epoch": 1797565104.00566}
+{"event": "complete", "id": "night1-calibration-b008-v08-u3-anchor-p1-cand-attempt1", "requests": 17684, "failures": 0, "rps": 294.73333333333335, "package_j": 2621.184712897986, "package_w": 43.686411881633106}
+{"event": "start", "id": "night1-calibration-b008-v08-u1-lower-p1-cand-attempt1", "duration": 60, "users": 1, "epoch": 1797565193.4068766}
+{"event": "complete", "id": "night1-calibration-b008-v08-u1-lower-p1-cand-attempt1", "requests": 8122, "failures": 0, "rps": 135.36666666666667, "package_j": 1892.4372131749988, "package_w": 31.540620219583314}
+{"event": "start", "id": "night1-calibration-b008-v08-u1-lower-p1-ref-attempt1", "duration": 60, "users": 1, "epoch": 1797565281.9880044}
+{"event": "complete", "id": "night1-calibration-b008-v08-u1-lower-p1-ref-attempt1", "requests": 8502, "failures": 0, "rps": 141.7, "package_j": 1891.949049308896, "package_w": 31.532484155148268}
+{"event": "start", "id": "night1-calibration-b008-v08-u1-lower-p2-ref-attempt1", "duration": 60, "users": 1, "epoch": 1797565371.0979042}
+{"event": "complete", "id": "night1-calibration-b008-v08-u1-lower-p2-ref-attempt1", "requests": 8510, "failures": 0, "rps": 141.83333333333334, "package_j": 1876.948914512992, "package_w": 31.282481908549865}
+{"event": "start", "id": "night1-calibration-b008-v08-u1-lower-p2-cand-attempt1", "duration": 60, "users": 1, "epoch": 1797565459.3881078}
+{"event": "complete", "id": "night1-calibration-b008-v08-u1-lower-p2-cand-attempt1", "requests": 8117, "failures": 0, "rps": 135.28333333333333, "package_j": 1862.4873558692634, "package_w": 31.041455931154392}
+{"event": "start", "id": "night1-calibration-b008-v08-u3-sham-p1-ref-attempt1", "duration": 60, "users": 3, "epoch": 1797565547.7872236}
+{"event": "complete", "id": "night1-calibration-b008-v08-u3-sham-p1-ref-attempt1", "requests": 18280, "failures": 0, "rps": 304.6666666666667, "package_j": 2578.2253758981824, "package_w": 42.97042293163637}
+{"event": "start", "id": "night1-calibration-b008-v08-u3-sham-p1-cand-attempt1", "duration": 60, "users": 3, "epoch": 1797565636.0977101}
+{"event": "complete", "id": "night1-calibration-b008-v08-u3-sham-p1-cand-attempt1", "requests": 18137, "failures": 0, "rps": 302.28333333333336, "package_j": 2557.513727772981, "package_w": 42.62522879621635}
+{"event": "start", "id": "night1-calibration-b008-v08-u1-anchor-p1-cand-attempt1", "duration": 60, "users": 1, "epoch": 1797565724.7796352}
+{"event": "complete", "id": "night1-calibration-b008-v08-u1-anchor-p1-cand-attempt1", "requests": 8063, "failures": 0, "rps": 134.38333333333333, "package_j": 1875.0902603380382, "package_w": 31.251504338967305}
+{"event": "start", "id": "night1-calibration-b008-v08-u1-anchor-p1-ref-attempt1", "duration": 60, "users": 1, "epoch": 1797565813.4974167}
+{"event": "complete", "id": "night1-calibration-b008-v08-u1-anchor-p1-ref-attempt1", "requests": 8498, "failures": 0, "rps": 141.63333333333333, "package_j": 1886.8299252316356, "package_w": 31.44716542052726}
+{"event": "start", "id": "night1-calibration-b009-v09-u1-upper-p1-cand-attempt1", "duration": 60, "users": 1, "epoch": 1797565902.5355287}
+{"event": "complete", "id": "night1-calibration-b009-v09-u1-upper-p1-cand-attempt1", "requests": 7947, "failures": 0, "rps": 132.45, "package_j": 1847.8145014345646, "package_w": 30.796908357242742}
+{"event": "start", "id": "night1-calibration-b009-v09-u1-upper-p1-ref-attempt1", "duration": 60, "users": 1, "epoch": 1797565991.2893522}
+{"event": "complete", "id": "night1-calibration-b009-v09-u1-upper-p1-ref-attempt1", "requests": 8499, "failures": 0, "rps": 141.65, "package_j": 1877.7509136386216, "package_w": 31.295848560643694}
+{"event": "start", "id": "night1-calibration-b009-v09-u1-upper-p2-ref-attempt1", "duration": 60, "users": 1, "epoch": 1797566080.2972033}
+{"event": "complete", "id": "night1-calibration-b009-v09-u1-upper-p2-ref-attempt1", "requests": 8483, "failures": 0, "rps": 141.38333333333333, "package_j": 1874.2128318659961, "package_w": 31.236880531099935}
+{"event": "start", "id": "night1-calibration-b009-v09-u1-upper-p2-cand-attempt1", "duration": 60, "users": 1, "epoch": 1797566169.130146}
+{"event": "complete", "id": "night1-calibration-b009-v09-u1-upper-p2-cand-attempt1", "requests": 7960, "failures": 0, "rps": 132.66666666666666, "package_j": 1848.753433790058, "package_w": 30.812557229834297}
+{"event": "start", "id": "night1-calibration-b009-v09-u3-lower-p1-cand-attempt1", "duration": 60, "users": 3, "epoch": 1797566257.2554462}
+{"event": "complete", "id": "night1-calibration-b009-v09-u3-lower-p1-cand-attempt1", "requests": 17910, "failures": 0, "rps": 298.5, "package_j": 2621.0763804763556, "package_w": 43.68460634127259}
+{"event": "start", "id": "night1-calibration-b009-v09-u3-lower-p1-ref-attempt1", "duration": 60, "users": 3, "epoch": 1797566346.10549}
+{"event": "complete", "id": "night1-calibration-b009-v09-u3-lower-p1-ref-attempt1", "requests": 18190, "failures": 0, "rps": 303.1666666666667, "package_j": 2554.418295864016, "package_w": 42.573638264400266}
+{"event": "start", "id": "night1-calibration-b009-v09-u3-lower-p2-ref-attempt1", "duration": 60, "users": 3, "epoch": 1797566434.6307416}
+{"event": "complete", "id": "night1-calibration-b009-v09-u3-lower-p2-ref-attempt1", "requests": 18151, "failures": 0, "rps": 302.51666666666665, "package_j": 2555.414952278137, "package_w": 42.59024920463562}
+{"event": "start", "id": "night1-calibration-b009-v09-u3-lower-p2-cand-attempt1", "duration": 60, "users": 3, "epoch": 1797566523.014862}
+{"event": "complete", "id": "night1-calibration-b009-v09-u3-lower-p2-cand-attempt1", "requests": 17816, "failures": 0, "rps": 296.93333333333334, "package_j": 2610.836303204298, "package_w": 43.5139383867383}
+{"event": "start", "id": "night1-calibration-b009-v09-u3-sham-p1-cand-attempt1", "duration": 60, "users": 3, "epoch": 1797566611.8751817}
+{"event": "complete", "id": "night1-calibration-b009-v09-u3-sham-p1-cand-attempt1", "requests": 18177, "failures": 0, "rps": 302.95, "package_j": 2556.4188208915293, "package_w": 42.60698034819215}
+{"event": "start", "id": "night1-calibration-b009-v09-u3-sham-p1-ref-attempt1", "duration": 60, "users": 3, "epoch": 1797566700.83131}
+{"event": "complete", "id": "night1-calibration-b009-v09-u3-sham-p1-ref-attempt1", "requests": 18169, "failures": 0, "rps": 302.81666666666666, "package_j": 2565.266972269863, "package_w": 42.75444953783105}
+{"event": "start", "id": "night1-calibration-b009-v09-u3-upper-p1-cand-attempt1", "duration": 60, "users": 3, "epoch": 1797566789.1192555}
+{"event": "complete", "id": "night1-calibration-b009-v09-u3-upper-p1-cand-attempt1", "requests": 17656, "failures": 0, "rps": 294.26666666666665, "package_j": 2633.8506309837103, "package_w": 43.89751051639517}
+{"event": "start", "id": "night1-calibration-b009-v09-u3-upper-p1-ref-attempt1", "duration": 60, "users": 3, "epoch": 1797566878.0617926}
+{"event": "complete", "id": "night1-calibration-b009-v09-u3-upper-p1-ref-attempt1", "requests": 18114, "failures": 0, "rps": 301.9, "package_j": 2551.9337577559054, "package_w": 42.53222929593176}
+{"event": "start", "id": "night1-calibration-b009-v09-u3-upper-p2-ref-attempt1", "duration": 60, "users": 3, "epoch": 1797566966.521273}
+{"event": "complete", "id": "night1-calibration-b009-v09-u3-upper-p2-ref-attempt1", "requests": 18110, "failures": 0, "rps": 301.8333333333333, "package_j": 2542.8231871686876, "package_w": 42.38038645281146}
+{"event": "start", "id": "night1-calibration-b009-v09-u3-upper-p2-cand-attempt1", "duration": 60, "users": 3, "epoch": 1797567055.6277976}
+{"event": "complete", "id": "night1-calibration-b009-v09-u3-upper-p2-cand-attempt1", "requests": 17677, "failures": 0, "rps": 294.6166666666667, "package_j": 2635.84682014212, "package_w": 43.930780335702}
+{"event": "start", "id": "night1-calibration-b009-v09-u1-sham-p1-cand-attempt1", "duration": 60, "users": 1, "epoch": 1797567144.860174}
+{"event": "complete", "id": "night1-calibration-b009-v09-u1-sham-p1-cand-attempt1", "requests": 8467, "failures": 0, "rps": 141.11666666666667, "package_j": 1901.9234025739133, "package_w": 31.69872337623189}
+{"event": "start", "id": "night1-calibration-b009-v09-u1-sham-p1-ref-attempt1", "duration": 60, "users": 1, "epoch": 1797567233.9015915}
+{"event": "complete", "id": "night1-calibration-b009-v09-u1-sham-p1-ref-attempt1", "requests": 8485, "failures": 0, "rps": 141.41666666666666, "package_j": 1893.6421171426773, "package_w": 31.560701952377954}
+{"event": "start", "id": "night1-calibration-b009-v09-u3-anchor-p1-cand-attempt1", "duration": 60, "users": 3, "epoch": 1797567323.0926669}
+{"event": "complete", "id": "night1-calibration-b009-v09-u3-anchor-p1-cand-attempt1", "requests": 17766, "failures": 0, "rps": 296.1, "package_j": 2626.7292929776013, "package_w": 43.77882154962669}
+{"event": "start", "id": "night1-calibration-b009-v09-u3-anchor-p1-ref-attempt1", "duration": 60, "users": 3, "epoch": 1797567412.5530207}
+{"event": "complete", "id": "night1-calibration-b009-v09-u3-anchor-p1-ref-attempt1", "requests": 18203, "failures": 0, "rps": 303.3833333333333, "package_j": 2567.7100458443165, "package_w": 42.79516743073861}
+{"event": "start", "id": "night1-calibration-b009-v09-u1-anchor-p1-cand-attempt1", "duration": 60, "users": 1, "epoch": 1797567500.7490394}
+{"event": "complete", "id": "night1-calibration-b009-v09-u1-anchor-p1-cand-attempt1", "requests": 8055, "failures": 0, "rps": 134.25, "package_j": 1880.2783219777048, "package_w": 31.337972032961748}
+{"event": "start", "id": "night1-calibration-b009-v09-u1-anchor-p1-ref-attempt1", "duration": 60, "users": 1, "epoch": 1797567589.297795}
+{"event": "complete", "id": "night1-calibration-b009-v09-u1-anchor-p1-ref-attempt1", "requests": 8493, "failures": 0, "rps": 141.55, "package_j": 1886.6584669314325, "package_w": 31.444307782190542}
+{"event": "start", "id": "night1-calibration-b009-v09-u1-lower-p1-cand-attempt1", "duration": 60, "users": 1, "epoch": 1797567678.3928635}
+{"event": "complete", "id": "night1-calibration-b009-v09-u1-lower-p1-cand-attempt1", "requests": 8134, "failures": 0, "rps": 135.56666666666666, "package_j": 1865.3456742316484, "package_w": 31.089094570527475}
+{"event": "start", "id": "night1-calibration-b009-v09-u1-lower-p1-ref-attempt1", "duration": 60, "users": 1, "epoch": 1797567767.5287993}
+{"event": "complete", "id": "night1-calibration-b009-v09-u1-lower-p1-ref-attempt1", "requests": 8516, "failures": 0, "rps": 141.93333333333334, "package_j": 1878.7151910923421, "package_w": 31.311919851539034}
+{"event": "start", "id": "night1-calibration-b009-v09-u1-lower-p2-ref-attempt1", "duration": 60, "users": 1, "epoch": 1797567856.563044}
+{"event": "complete", "id": "night1-calibration-b009-v09-u1-lower-p2-ref-attempt1", "requests": 8513, "failures": 0, "rps": 141.88333333333333, "package_j": 1868.2103539258242, "package_w": 31.13683923209707}
+{"event": "start", "id": "night1-calibration-b009-v09-u1-lower-p2-cand-attempt1", "duration": 60, "users": 1, "epoch": 1797567945.10795}
+{"event": "complete", "id": "night1-calibration-b009-v09-u1-lower-p2-cand-attempt1", "requests": 8139, "failures": 0, "rps": 135.65, "package_j": 1857.4271489419043, "package_w": 30.957119149031737}
+{"event": "start", "id": "night1-calibration-b010-v10-u1-upper-p1-cand-attempt1", "duration": 60, "users": 1, "epoch": 1797568034.3095515}
+{"event": "complete", "id": "night1-calibration-b010-v10-u1-upper-p1-cand-attempt1", "requests": 7986, "failures": 0, "rps": 133.1, "package_j": 1842.3778477236629, "package_w": 30.70629746206105}
+{"event": "start", "id": "night1-calibration-b010-v10-u1-upper-p1-ref-attempt1", "duration": 60, "users": 1, "epoch": 1797568122.823523}
+{"event": "complete", "id": "night1-calibration-b010-v10-u1-upper-p1-ref-attempt1", "requests": 8505, "failures": 0, "rps": 141.75, "package_j": 1868.8592855855823, "package_w": 31.147654759759703}
+{"event": "start", "id": "night1-calibration-b010-v10-u1-upper-p2-ref-attempt1", "duration": 60, "users": 1, "epoch": 1797568211.9797266}
+{"event": "complete", "id": "night1-calibration-b010-v10-u1-upper-p2-ref-attempt1", "requests": 8505, "failures": 0, "rps": 141.75, "package_j": 1862.8029696568847, "package_w": 31.046716160948076}
+{"event": "start", "id": "night1-calibration-b010-v10-u1-upper-p2-cand-attempt1", "duration": 60, "users": 1, "epoch": 1797568301.4091527}
+{"event": "complete", "id": "night1-calibration-b010-v10-u1-upper-p2-cand-attempt1", "requests": 7985, "failures": 0, "rps": 133.08333333333334, "package_j": 1851.31564033404, "package_w": 30.855260672234}
+{"event": "start", "id": "night1-calibration-b010-v10-u1-sham-p1-cand-attempt1", "duration": 60, "users": 1, "epoch": 1797568390.3347833}
+{"event": "complete", "id": "night1-calibration-b010-v10-u1-sham-p1-cand-attempt1", "requests": 8517, "failures": 0, "rps": 141.95, "package_j": 1864.5414428934455, "package_w": 31.075690714890758}
+{"event": "start", "id": "night1-calibration-b010-v10-u1-sham-p1-ref-attempt1", "duration": 60, "users": 1, "epoch": 1797568478.8101244}
+{"event": "complete", "id": "night1-calibration-b010-v10-u1-sham-p1-ref-attempt1", "requests": 8495, "failures": 0, "rps": 141.58333333333334, "package_j": 1872.9004283770919, "package_w": 31.215007139618198}
+{"event": "start", "id": "night1-calibration-b010-v10-u3-anchor-p1-cand-attempt1", "duration": 60, "users": 3, "epoch": 1797568567.0752478}
+{"event": "complete", "id": "night1-calibration-b010-v10-u3-anchor-p1-cand-attempt1", "requests": 17838, "failures": 0, "rps": 297.3, "package_j": 2627.9380504973233, "package_w": 43.79896750828872}
+{"event": "start", "id": "night1-calibration-b010-v10-u3-anchor-p1-ref-attempt1", "duration": 60, "users": 3, "epoch": 1797568655.5605235}
+{"event": "complete", "id": "night1-calibration-b010-v10-u3-anchor-p1-ref-attempt1", "requests": 18199, "failures": 0, "rps": 303.31666666666666, "package_j": 2551.4994926527143, "package_w": 42.52499154421191}
+{"event": "start", "id": "night1-calibration-b010-v10-u3-lower-p1-ref-attempt1", "duration": 60, "users": 3, "epoch": 1797568744.0231924}
+{"event": "complete", "id": "night1-calibration-b010-v10-u3-lower-p1-ref-attempt1", "requests": 18276, "failures": 0, "rps": 304.6, "package_j": 2572.4944198839366, "package_w": 42.87490699806561}
+{"event": "start", "id": "night1-calibration-b010-v10-u3-lower-p1-cand-attempt1", "duration": 60, "users": 3, "epoch": 1797568832.6349664}
+{"event": "complete", "id": "night1-calibration-b010-v10-u3-lower-p1-cand-attempt1", "requests": 17868, "failures": 0, "rps": 297.8, "package_j": 2620.7973751202226, "package_w": 43.67995625200371}
+{"event": "start", "id": "night1-calibration-b010-v10-u3-lower-p2-cand-attempt1", "duration": 60, "users": 3, "epoch": 1797568921.349067}
+{"event": "complete", "id": "night1-calibration-b010-v10-u3-lower-p2-cand-attempt1", "requests": 17853, "failures": 0, "rps": 297.55, "package_j": 2614.368583392352, "package_w": 43.572809723205864}
+{"event": "start", "id": "night1-calibration-b010-v10-u3-lower-p2-ref-attempt1", "duration": 60, "users": 3, "epoch": 1797569010.0694287}
+{"event": "complete", "id": "night1-calibration-b010-v10-u3-lower-p2-ref-attempt1", "requests": 18136, "failures": 0, "rps": 302.26666666666665, "package_j": 2554.8050248622894, "package_w": 42.580083747704826}
+{"event": "start", "id": "night1-calibration-b010-v10-u3-sham-p1-ref-attempt1", "duration": 60, "users": 3, "epoch": 1797569098.566961}
+{"event": "complete", "id": "night1-calibration-b010-v10-u3-sham-p1-ref-attempt1", "requests": 18131, "failures": 0, "rps": 302.18333333333334, "package_j": 2548.3252436444163, "package_w": 42.472087394073604}
+{"event": "start", "id": "night1-calibration-b010-v10-u3-sham-p1-cand-attempt1", "duration": 60, "users": 3, "epoch": 1797569187.2403119}
+{"event": "complete", "id": "night1-calibration-b010-v10-u3-sham-p1-cand-attempt1", "requests": 18184, "failures": 0, "rps": 303.06666666666666, "package_j": 2576.8100147135556, "package_w": 42.94683357855926}
+{"event": "start", "id": "night1-calibration-b010-v10-u1-anchor-p1-ref-attempt1", "duration": 60, "users": 1, "epoch": 1797569276.2954366}
+{"event": "complete", "id": "night1-calibration-b010-v10-u1-anchor-p1-ref-attempt1", "requests": 8496, "failures": 0, "rps": 141.6, "package_j": 1893.3068577758968, "package_w": 31.555114296264946}
+{"event": "start", "id": "night1-calibration-b010-v10-u1-anchor-p1-cand-attempt1", "duration": 60, "users": 1, "epoch": 1797569365.2713652}
+{"event": "complete", "id": "night1-calibration-b010-v10-u1-anchor-p1-cand-attempt1", "requests": 8060, "failures": 0, "rps": 134.33333333333334, "package_j": 1867.8530123196542, "package_w": 31.130883538660903}
+{"event": "start", "id": "night1-calibration-b010-v10-u1-lower-p1-cand-attempt1", "duration": 60, "users": 1, "epoch": 1797569453.5149984}
+{"event": "complete", "id": "night1-calibration-b010-v10-u1-lower-p1-cand-attempt1", "requests": 8125, "failures": 0, "rps": 135.41666666666666, "package_j": 1855.8125072941184, "package_w": 30.930208454901972}
+{"event": "start", "id": "night1-calibration-b010-v10-u1-lower-p1-ref-attempt1", "duration": 60, "users": 1, "epoch": 1797569542.6091042}
+{"event": "complete", "id": "night1-calibration-b010-v10-u1-lower-p1-ref-attempt1", "requests": 8507, "failures": 0, "rps": 141.78333333333333, "package_j": 1866.9423240311444, "package_w": 31.115705400519072}
+{"event": "start", "id": "night1-calibration-b010-v10-u1-lower-p2-ref-attempt1", "duration": 60, "users": 1, "epoch": 1797569631.497422}
+{"event": "complete", "id": "night1-calibration-b010-v10-u1-lower-p2-ref-attempt1", "requests": 8501, "failures": 0, "rps": 141.68333333333334, "package_j": 1868.8603424094617, "package_w": 31.14767237349103}
+{"event": "start", "id": "night1-calibration-b010-v10-u1-lower-p2-cand-attempt1", "duration": 60, "users": 1, "epoch": 1797569720.377881}
+{"event": "complete", "id": "night1-calibration-b010-v10-u1-lower-p2-cand-attempt1", "requests": 8116, "failures": 0, "rps": 135.26666666666668, "package_j": 1855.9790598452091, "package_w": 30.932984330753484}
+{"event": "start", "id": "night1-calibration-b010-v10-u3-upper-p1-ref-attempt1", "duration": 60, "users": 3, "epoch": 1797569808.7888706}
+{"event": "complete", "id": "night1-calibration-b010-v10-u3-upper-p1-ref-attempt1", "requests": 18285, "failures": 0, "rps": 304.75, "package_j": 2572.564393520355, "package_w": 42.876073225339255}
+{"event": "start", "id": "night1-calibration-b010-v10-u3-upper-p1-cand-attempt1", "duration": 60, "users": 3, "epoch": 1797569897.0768287}
+{"event": "complete", "id": "night1-calibration-b010-v10-u3-upper-p1-cand-attempt1", "requests": 17699, "failures": 0, "rps": 294.98333333333335, "package_j": 2639.3468200825155, "package_w": 43.989113668041924}
+{"event": "start", "id": "night1-calibration-b010-v10-u3-upper-p2-cand-attempt1", "duration": 60, "users": 3, "epoch": 1797569985.776647}
+{"event": "complete", "id": "night1-calibration-b010-v10-u3-upper-p2-cand-attempt1", "requests": 17227, "failures": 0, "rps": 287.1166666666667, "package_j": 2701.514822680503, "package_w": 45.025247044675055}
+{"event": "start", "id": "night1-calibration-b010-v10-u3-upper-p2-ref-attempt1", "duration": 60, "users": 3, "epoch": 1797570074.8552446}
+{"event": "complete", "id": "night1-calibration-b010-v10-u3-upper-p2-ref-attempt1", "requests": 18178, "failures": 0, "rps": 302.96666666666664, "package_j": 2561.968918211758, "package_w": 42.69948197019597}
+{"event": "start", "id": "night1-calibration-b011-v11-u3-lower-p1-ref-attempt1", "duration": 60, "users": 3, "epoch": 1797570163.3786523}
+{"event": "complete", "id": "night1-calibration-b011-v11-u3-lower-p1-ref-attempt1", "requests": 18127, "failures": 0, "rps": 302.1166666666667, "package_j": 2549.409568399191, "package_w": 42.49015947331985}
+{"event": "start", "id": "night1-calibration-b011-v11-u3-lower-p1-cand-attempt1", "duration": 60, "users": 3, "epoch": 1797570252.5523891}
+{"event": "complete", "id": "night1-calibration-b011-v11-u3-lower-p1-cand-attempt1", "requests": 17750, "failures": 0, "rps": 295.8333333333333, "package_j": 2604.6253014728427, "package_w": 43.41042169121405}
+{"event": "start", "id": "night1-calibration-b011-v11-u3-lower-p2-cand-attempt1", "duration": 60, "users": 3, "epoch": 1797570341.3904676}
+{"event": "complete", "id": "night1-calibration-b011-v11-u3-lower-p2-cand-attempt1", "requests": 17812, "failures": 0, "rps": 296.8666666666667, "package_j": 2605.820665150881, "package_w": 43.430344419181345}
+{"event": "start", "id": "night1-calibration-b011-v11-u3-lower-p2-ref-attempt1", "duration": 60, "users": 3, "epoch": 1797570430.0841675}
+{"event": "complete", "id": "night1-calibration-b011-v11-u3-lower-p2-ref-attempt1", "requests": 18185, "failures": 0, "rps": 303.0833333333333, "package_j": 2567.4962856024504, "package_w": 42.79160476004084}
+{"event": "start", "id": "night1-calibration-b011-v11-u3-sham-p1-cand-attempt1", "duration": 60, "users": 3, "epoch": 1797570519.0050383}
+{"event": "complete", "id": "night1-calibration-b011-v11-u3-sham-p1-cand-attempt1", "requests": 18129, "failures": 0, "rps": 302.15, "package_j": 2553.0323527008295, "package_w": 42.550539211680494}
+{"event": "start", "id": "night1-calibration-b011-v11-u3-sham-p1-ref-attempt1", "duration": 60, "users": 3, "epoch": 1797570607.402581}
+{"event": "complete", "id": "night1-calibration-b011-v11-u3-sham-p1-ref-attempt1", "requests": 18092, "failures": 0, "rps": 301.53333333333336, "package_j": 2559.5089451037347, "package_w": 42.65848241839558}
+{"event": "start", "id": "night1-calibration-b011-v11-u1-anchor-p1-cand-attempt1", "duration": 60, "users": 1, "epoch": 1797570696.278028}
+{"event": "complete", "id": "night1-calibration-b011-v11-u1-anchor-p1-cand-attempt1", "requests": 8056, "failures": 0, "rps": 134.26666666666668, "package_j": 1882.0695675611496, "package_w": 31.36782612601916}
+{"event": "start", "id": "night1-calibration-b011-v11-u1-anchor-p1-ref-attempt1", "duration": 60, "users": 1, "epoch": 1797570784.2692113}
+{"event": "complete", "id": "night1-calibration-b011-v11-u1-anchor-p1-ref-attempt1", "requests": 8516, "failures": 0, "rps": 141.93333333333334, "package_j": 1882.3457368165255, "package_w": 31.37242894694209}
+{"event": "start", "id": "night1-calibration-b011-v11-u1-lower-p1-cand-attempt1", "duration": 60, "users": 1, "epoch": 1797570873.0862436}
+{"event": "complete", "id": "night1-calibration-b011-v11-u1-lower-p1-cand-attempt1", "requests": 8119, "failures": 0, "rps": 135.31666666666666, "package_j": 1864.2719138860703, "package_w": 31.071198564767837}
+{"event": "start", "id": "night1-calibration-b011-v11-u1-lower-p1-ref-attempt1", "duration": 60, "users": 1, "epoch": 1797570962.0341089}
+{"event": "complete", "id": "night1-calibration-b011-v11-u1-lower-p1-ref-attempt1", "requests": 8506, "failures": 0, "rps": 141.76666666666668, "package_j": 1878.0092727318406, "package_w": 31.300154545530678}
+{"event": "start", "id": "night1-calibration-b011-v11-u1-lower-p2-ref-attempt1", "duration": 60, "users": 1, "epoch": 1797571050.9963028}
+{"event": "complete", "id": "night1-calibration-b011-v11-u1-lower-p2-ref-attempt1", "requests": 8501, "failures": 0, "rps": 141.68333333333334, "package_j": 1873.4106977768242, "package_w": 31.223511629613736}
+{"event": "start", "id": "night1-calibration-b011-v11-u1-lower-p2-cand-attempt1", "duration": 60, "users": 1, "epoch": 1797571139.2907498}
+{"event": "complete", "id": "night1-calibration-b011-v11-u1-lower-p2-cand-attempt1", "requests": 8135, "failures": 0, "rps": 135.58333333333334, "package_j": 1854.7521733865142, "package_w": 30.91253622310857}
+{"event": "start", "id": "night1-calibration-b011-v11-u1-sham-p1-cand-attempt1", "duration": 60, "users": 1, "epoch": 1797571227.8919399}
+{"event": "complete", "id": "night1-calibration-b011-v11-u1-sham-p1-cand-attempt1", "requests": 8513, "failures": 0, "rps": 141.88333333333333, "package_j": 1870.3782191425562, "package_w": 31.1729703190426}
+{"event": "start", "id": "night1-calibration-b011-v11-u1-sham-p1-ref-attempt1", "duration": 60, "users": 1, "epoch": 1797571316.27898}
+{"event": "complete", "id": "night1-calibration-b011-v11-u1-sham-p1-ref-attempt1", "requests": 8499, "failures": 0, "rps": 141.65, "package_j": 1871.9684474281967, "package_w": 31.199474123803277}
+{"event": "start", "id": "night1-calibration-b011-v11-u3-upper-p1-cand-attempt1", "duration": 60, "users": 3, "epoch": 1797571404.8411334}
+{"event": "complete", "id": "night1-calibration-b011-v11-u3-upper-p1-cand-attempt1", "requests": 17793, "failures": 0, "rps": 296.55, "package_j": 2635.1216717250645, "package_w": 43.918694528751075}
+{"event": "start", "id": "night1-calibration-b011-v11-u3-upper-p1-ref-attempt1", "duration": 60, "users": 3, "epoch": 1797571493.609757}
+{"event": "complete", "id": "night1-calibration-b011-v11-u3-upper-p1-ref-attempt1", "requests": 18176, "failures": 0, "rps": 302.93333333333334, "package_j": 2551.3229548744857, "package_w": 42.52204924790809}
+{"event": "start", "id": "night1-calibration-b011-v11-u3-upper-p2-ref-attempt1", "duration": 60, "users": 3, "epoch": 1797571582.0818663}
+{"event": "complete", "id": "night1-calibration-b011-v11-u3-upper-p2-ref-attempt1", "requests": 18204, "failures": 0, "rps": 303.4, "package_j": 2556.3533571623266, "package_w": 42.605889286038774}
+{"event": "start", "id": "night1-calibration-b011-v11-u3-upper-p2-cand-attempt1", "duration": 60, "users": 3, "epoch": 1797571670.555542}
+{"event": "complete", "id": "night1-calibration-b011-v11-u3-upper-p2-cand-attempt1", "requests": 17669, "failures": 0, "rps": 294.48333333333335, "package_j": 2635.361991725862, "package_w": 43.9226998620977}
+{"event": "start", "id": "night1-calibration-b011-v11-u1-upper-p1-ref-attempt1", "duration": 60, "users": 1, "epoch": 1797571758.868336}
+{"event": "complete", "id": "night1-calibration-b011-v11-u1-upper-p1-ref-attempt1", "requests": 8491, "failures": 0, "rps": 141.51666666666668, "package_j": 1904.7432628907263, "package_w": 31.745721048178773}
+{"event": "start", "id": "night1-calibration-b011-v11-u1-upper-p1-cand-attempt1", "duration": 60, "users": 1, "epoch": 1797571848.0006735}
+{"event": "complete", "id": "night1-calibration-b011-v11-u1-upper-p1-cand-attempt1", "requests": 7968, "failures": 0, "rps": 132.8, "package_j": 1866.911392506212, "package_w": 31.115189875103532}
+{"event": "start", "id": "night1-calibration-b011-v11-u1-upper-p2-cand-attempt1", "duration": 60, "users": 1, "epoch": 1797571936.8752563}
+{"event": "complete", "id": "night1-calibration-b011-v11-u1-upper-p2-cand-attempt1", "requests": 7905, "failures": 0, "rps": 131.75, "package_j": 1859.9430069588125, "package_w": 30.999050115980207}
+{"event": "start", "id": "night1-calibration-b011-v11-u1-upper-p2-ref-attempt1", "duration": 60, "users": 1, "epoch": 1797572025.7790854}
+{"event": "complete", "id": "night1-calibration-b011-v11-u1-upper-p2-ref-attempt1", "requests": 8497, "failures": 0, "rps": 141.61666666666667, "package_j": 1873.773356627673, "package_w": 31.229555943794548}
+{"event": "start", "id": "night1-calibration-b011-v11-u3-anchor-p1-ref-attempt1", "duration": 60, "users": 3, "epoch": 1797572114.121798}
+{"event": "complete", "id": "night1-calibration-b011-v11-u3-anchor-p1-ref-attempt1", "requests": 18259, "failures": 0, "rps": 304.31666666666666, "package_j": 2584.1001470424235, "package_w": 43.06833578404039}
+{"event": "start", "id": "night1-calibration-b011-v11-u3-anchor-p1-cand-attempt1", "duration": 60, "users": 3, "epoch": 1797572203.2886972}
+{"event": "complete", "id": "night1-calibration-b011-v11-u3-anchor-p1-cand-attempt1", "requests": 17776, "failures": 0, "rps": 296.26666666666665, "package_j": 2634.19965358451, "package_w": 43.90332755974183}
+{"event": "start", "id": "night1-calibration-b012-v12-u3-sham-p1-ref-attempt1", "duration": 60, "users": 3, "epoch": 1797572291.7831972}
+{"event": "complete", "id": "night1-calibration-b012-v12-u3-sham-p1-ref-attempt1", "requests": 18201, "failures": 0, "rps": 303.35, "package_j": 2573.706658385694, "package_w": 42.8951109730949}
+{"event": "start", "id": "night1-calibration-b012-v12-u3-sham-p1-cand-attempt1", "duration": 60, "users": 3, "epoch": 1797572380.0079994}
+{"event": "complete", "id": "night1-calibration-b012-v12-u3-sham-p1-cand-attempt1", "requests": 18170, "failures": 0, "rps": 302.8333333333333, "package_j": 2568.27519075945, "package_w": 42.8045865126575}
+{"event": "start", "id": "night1-calibration-b012-v12-u1-anchor-p1-cand-attempt1", "duration": 60, "users": 1, "epoch": 1797572468.3416698}
+{"event": "complete", "id": "night1-calibration-b012-v12-u1-anchor-p1-cand-attempt1", "requests": 8052, "failures": 0, "rps": 134.2, "package_j": 1882.6109472252429, "package_w": 31.376849120420715}
+{"event": "start", "id": "night1-calibration-b012-v12-u1-anchor-p1-ref-attempt1", "duration": 60, "users": 1, "epoch": 1797572557.5505922}
+{"event": "complete", "id": "night1-calibration-b012-v12-u1-anchor-p1-ref-attempt1", "requests": 8492, "failures": 0, "rps": 141.53333333333333, "package_j": 1885.6551286578178, "package_w": 31.4275854776303}
+{"event": "start", "id": "night1-calibration-b012-v12-u3-lower-p1-ref-attempt1", "duration": 60, "users": 3, "epoch": 1797572646.8227575}
+{"event": "complete", "id": "night1-calibration-b012-v12-u3-lower-p1-ref-attempt1", "requests": 18222, "failures": 0, "rps": 303.7, "package_j": 2577.96843085438, "package_w": 42.96614051423967}
+{"event": "start", "id": "night1-calibration-b012-v12-u3-lower-p1-cand-attempt1", "duration": 60, "users": 3, "epoch": 1797572735.5404418}
+{"event": "complete", "id": "night1-calibration-b012-v12-u3-lower-p1-cand-attempt1", "requests": 17876, "failures": 0, "rps": 297.93333333333334, "package_j": 2638.567381322384, "package_w": 43.97612302203973}
+{"event": "start", "id": "night1-calibration-b012-v12-u3-lower-p2-cand-attempt1", "duration": 60, "users": 3, "epoch": 1797572824.6729643}
+{"event": "complete", "id": "night1-calibration-b012-v12-u3-lower-p2-cand-attempt1", "requests": 17782, "failures": 0, "rps": 296.3666666666667, "package_j": 2625.3219599090517, "package_w": 43.755365998484194}
+{"event": "start", "id": "night1-calibration-b012-v12-u3-lower-p2-ref-attempt1", "duration": 60, "users": 3, "epoch": 1797572913.765774}
+{"event": "complete", "id": "night1-calibration-b012-v12-u3-lower-p2-ref-attempt1", "requests": 18168, "failures": 0, "rps": 302.8, "package_j": 2568.074184976518, "package_w": 42.8012364162753}
+{"event": "start", "id": "night1-calibration-b012-v12-u3-upper-p1-ref-attempt1", "duration": 60, "users": 3, "epoch": 1797573002.7860343}
+{"event": "complete", "id": "night1-calibration-b012-v12-u3-upper-p1-ref-attempt1", "requests": 18142, "failures": 0, "rps": 302.3666666666667, "package_j": 2572.773426912725, "package_w": 42.87955711521208}
+{"event": "start", "id": "night1-calibration-b012-v12-u3-upper-p1-cand-attempt1", "duration": 60, "users": 3, "epoch": 1797573091.30787}
+{"event": "complete", "id": "night1-calibration-b012-v12-u3-upper-p1-cand-attempt1", "requests": 17619, "failures": 0, "rps": 293.65, "package_j": 2635.3935199566185, "package_w": 43.92322533261031}
+{"event": "start", "id": "night1-calibration-b012-v12-u3-upper-p2-cand-attempt1", "duration": 60, "users": 3, "epoch": 1797573179.8844612}
+{"event": "complete", "id": "night1-calibration-b012-v12-u3-upper-p2-cand-attempt1", "requests": 17644, "failures": 0, "rps": 294.06666666666666, "package_j": 2643.7206133790314, "package_w": 44.06201022298386}
+{"event": "start", "id": "night1-calibration-b012-v12-u3-upper-p2-ref-attempt1", "duration": 60, "users": 3, "epoch": 1797573268.390554}
+{"event": "complete", "id": "night1-calibration-b012-v12-u3-upper-p2-ref-attempt1", "requests": 18118, "failures": 0, "rps": 301.96666666666664, "package_j": 2560.0659044720232, "package_w": 42.66776507453372}
+{"event": "start", "id": "night1-calibration-b012-v12-u1-lower-p1-cand-attempt1", "duration": 60, "users": 1, "epoch": 1797573357.048402}
+{"event": "complete", "id": "night1-calibration-b012-v12-u1-lower-p1-cand-attempt1", "requests": 8112, "failures": 0, "rps": 135.2, "package_j": 1898.8105269670486, "package_w": 31.646842116117476}
+{"event": "start", "id": "night1-calibration-b012-v12-u1-lower-p1-ref-attempt1", "duration": 60, "users": 1, "epoch": 1797573445.5334077}
+{"event": "complete", "id": "night1-calibration-b012-v12-u1-lower-p1-ref-attempt1", "requests": 8479, "failures": 0, "rps": 141.31666666666666, "package_j": 1887.9479649178684, "package_w": 31.465799415297806}
+{"event": "start", "id": "night1-calibration-b012-v12-u1-lower-p2-ref-attempt1", "duration": 60, "users": 1, "epoch": 1797573534.5508137}
+{"event": "complete", "id": "night1-calibration-b012-v12-u1-lower-p2-ref-attempt1", "requests": 8489, "failures": 0, "rps": 141.48333333333332, "package_j": 1892.0154116004705, "package_w": 31.533590193341176}
+{"event": "start", "id": "night1-calibration-b012-v12-u1-lower-p2-cand-attempt1", "duration": 60, "users": 1, "epoch": 1797573623.3760839}
+{"event": "complete", "id": "night1-calibration-b012-v12-u1-lower-p2-cand-attempt1", "requests": 8116, "failures": 0, "rps": 135.26666666666668, "package_j": 1865.704602058977, "package_w": 31.095076700982947}
+{"event": "start", "id": "night1-calibration-b012-v12-u3-anchor-p1-ref-attempt1", "duration": 60, "users": 3, "epoch": 1797573712.2712028}
+{"event": "complete", "id": "night1-calibration-b012-v12-u3-anchor-p1-ref-attempt1", "requests": 18297, "failures": 0, "rps": 304.95, "package_j": 2584.521760571748, "package_w": 43.0753626761958}
+{"event": "start", "id": "night1-calibration-b012-v12-u3-anchor-p1-cand-attempt1", "duration": 60, "users": 3, "epoch": 1797573800.785692}
+{"event": "complete", "id": "night1-calibration-b012-v12-u3-anchor-p1-cand-attempt1", "requests": 17761, "failures": 0, "rps": 296.01666666666665, "package_j": 2638.9903229884803, "package_w": 43.983172049808005}
+{"event": "start", "id": "night1-calibration-b012-v12-u1-upper-p1-cand-attempt1", "duration": 60, "users": 1, "epoch": 1797573890.0606782}
+{"event": "complete", "id": "night1-calibration-b012-v12-u1-upper-p1-cand-attempt1", "requests": 7956, "failures": 0, "rps": 132.6, "package_j": 1879.9708613231778, "package_w": 31.33284768871963}
+{"event": "start", "id": "night1-calibration-b012-v12-u1-upper-p1-ref-attempt1", "duration": 60, "users": 1, "epoch": 1797573978.4860616}
+{"event": "complete", "id": "night1-calibration-b012-v12-u1-upper-p1-ref-attempt1", "requests": 8488, "failures": 0, "rps": 141.46666666666667, "package_j": 1887.635343246162, "package_w": 31.460589054102698}
+{"event": "start", "id": "night1-calibration-b012-v12-u1-upper-p2-ref-attempt1", "duration": 60, "users": 1, "epoch": 1797574066.7897623}
+{"event": "complete", "id": "night1-calibration-b012-v12-u1-upper-p2-ref-attempt1", "requests": 8487, "failures": 0, "rps": 141.45, "package_j": 1878.4649744927883, "package_w": 31.307749574879804}
+{"event": "start", "id": "night1-calibration-b012-v12-u1-upper-p2-cand-attempt1", "duration": 60, "users": 1, "epoch": 1797574154.8530886}
+{"event": "complete", "id": "night1-calibration-b012-v12-u1-upper-p2-cand-attempt1", "requests": 7959, "failures": 0, "rps": 132.65, "package_j": 1857.3069466985762, "package_w": 30.955115778309604}
+{"event": "start", "id": "night1-calibration-b012-v12-u1-sham-p1-ref-attempt1", "duration": 60, "users": 1, "epoch": 1797574243.5733492}
+{"event": "complete", "id": "night1-calibration-b012-v12-u1-sham-p1-ref-attempt1", "requests": 8489, "failures": 0, "rps": 141.48333333333332, "package_j": 1876.5861700624228, "package_w": 31.276436167707047}
+{"event": "start", "id": "night1-calibration-b012-v12-u1-sham-p1-cand-attempt1", "duration": 60, "users": 1, "epoch": 1797574332.2635655}
+{"event": "complete", "id": "night1-calibration-b012-v12-u1-sham-p1-cand-attempt1", "requests": 8494, "failures": 0, "rps": 141.56666666666666, "package_j": 1864.9441316723824, "package_w": 31.082402194539707}
+restored 1797574437.5304587

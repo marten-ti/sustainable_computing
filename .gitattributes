@@ -1,1 +1,4 @@
 /PAPER.pdf binary
+
+# Preserve measured records and the hash-frozen CSV schedule byte for byte.
+/research/validity/**/*.csv -text whitespace=cr-at-eol

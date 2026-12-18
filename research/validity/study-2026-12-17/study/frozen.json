@@ -1,0 +1,19 @@
+{
+  "k": {
+    "u1_lower": 148,
+    "u1_upper": 219,
+    "u3_lower": 136,
+    "u3_upper": 203,
+    "anchor": 176,
+    "sham": 0
+  },
+  "seed": 20261218,
+  "slopes": {
+    "1": 0.0002658466092549418,
+    "3": 0.0002874743161322658
+  },
+  "frozen_epoch": 1797548723.703513,
+  "development_sha256": "87e318c8d047a41e647f0319afebb8eb9228ce35de4e3ab613b5b2c2996498ba",
+  "plan_sha256": "993e79d026dbd127c5aa55ddba448ceb6d1a0653b3524c87936b77cd1fd7ff1f",
+  "protocol_sha256": "56b86448636b7339af490b54565c709ac655a05f16d8ed82abd482acba340370"
+}

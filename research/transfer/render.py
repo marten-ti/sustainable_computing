@@ -6,7 +6,7 @@ import sys
 import typst
 
 repo=Path(__file__).resolve().parents[2]
-url='https://github.com/marten-ti/sustainable_computing/blob/codex/workload-transfer-2026-12-16/'
+url='https://github.com/marten-ti/sustainable_computing/blob/codex/control-validity-2026-12-17/'
 quote=lambda s:json.dumps(s,ensure_ascii=False)
 style=r"""
 #set page(paper:"a4",margin:(x:20mm,top:21mm,bottom:21mm),
@@ -15,7 +15,7 @@ style=r"""
   #line(length:100%,stroke:.55pt+rgb("a4bfca"))]},
   footer:context {set text(8.5pt,fill:rgb("356576"))
   [#line(length:100%,stroke:.55pt+rgb("a4bfca")) #v(3pt)
-  17 DECEMBER 2026 #h(1fr) #counter(page).display("1 / 1",both:true)]})
+  18 DECEMBER 2026 #h(1fr) #counter(page).display("1 / 1",both:true)]})
 #set text(font:"Libertinus Serif",size:12pt,fill:rgb("1b3444"),lang:"en")
 #set par(leading:.63em,justify:false)
 #set block(spacing:10pt)
@@ -54,6 +54,10 @@ def make_table(lines):
     cols=len(rows[0])
     sizes={3:'(1.0fr,2.4fr,2.1fr)',5:'(.75fr,1fr,2.15fr,1.3fr,1.3fr)',
         6:'(.6fr,.7fr,1.2fr,1.05fr,1.05fr,1.95fr)',7:'(.6fr,.7fr,.85fr,.85fr,.85fr,1.2fr,1.3fr)'}[cols]
+    if rows[0][0]=='Allocation of calibration cost':
+        sizes='(2.2fr,1.3fr,1.3fr)'
+    if rows[0][1]=='K':
+        sizes='(.7fr,.6fr,2.4fr,.8fr,1.45fr)'
     cells=',\n'.join('[#text(size:9.6pt,weight:"%s",fill:rgb("%s"),%s)]'%(
            'bold' if i==0 else 'regular','ffffff' if i==0 else '17394e',quote(value))
            for i,row in enumerate(rows) for value in row)
@@ -87,4 +91,4 @@ def render(source):
 if __name__=='__main__':
     source=render((repo/'PAPER.md').read_text())
     target=Path(sys.argv[1]) if len(sys.argv)>1 else repo/'PAPER.pdf'
-    typst.compile(source.encode(),root=str(repo),output=str(target),timestamp=1797490847)
+    typst.compile(source.encode(),root=str(repo),output=str(target),timestamp=1797576000)

@@ -1,0 +1,32 @@
+{
+  "blocks": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "trace_seconds": 25904.00001335144,
+  "trace_j": 942340.175126,
+  "max_direct_gap_s": 1.0046093463897705,
+  "wraps": 4,
+  "max_native_gap_s": 2.0,
+  "throttles": 0,
+  "max_temperature_c": 80.0,
+  "peak_cpu": 0.7846763541360082,
+  "valid_arms": 288,
+  "above_smoke_ceiling": 3,
+  "requests": 3791082,
+  "checkouts": 758235,
+  "max_mix_range": 3,
+  "journey_mismatches": 1,
+  "median_abs_delta_pct": 0.010725450440024487,
+  "max_abs_delta_pct": 0.14500608013927607
+}
