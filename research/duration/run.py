@@ -67,7 +67,9 @@ def main():
                     break
                 time.sleep(3)
             assert (RUN/'design.ready').exists()
-            if (RUN/'validity.json').exists():
+            if (RUN/'replication.json').exists():
+                from replication import conduct
+            elif (RUN/'validity.json').exists():
                 from validity import conduct
             elif (RUN/'transfer.json').exists():
                 from workload import conduct
