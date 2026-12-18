@@ -1,0 +1,13 @@
+{
+  "max_gap_s": 2.0,
+  "max_rapl_gap_s": 1.00313401222229,
+  "wraps": 2,
+  "throttles": 0,
+  "max_temperature_c": 81.0,
+  "peak_cpu": 0.7880364108473985,
+  "valid_arms": 169,
+  "above_smoke_ceiling": 4,
+  "journey_mismatches": 1,
+  "median_abs_delta_pct": 0.013527730118589876,
+  "max_abs_delta_pct": 0.1363740881729747
+}

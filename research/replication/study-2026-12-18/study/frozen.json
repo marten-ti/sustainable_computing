@@ -1,0 +1,23 @@
+{
+  "k": {
+    "lower": 136,
+    "upper": 203,
+    "anchor": 176,
+    "sham": 0
+  },
+  "seed": 2026121802,
+  "slots": [
+    1797584400,
+    1797591600,
+    1797598800,
+    1797606000
+  ],
+  "hashes": {
+    "calibration-plan.csv": "ab0730ccd945537ef3342ed1fd8d5cb24bde38805d721999fd90756915bfae63",
+    "probe-plan.csv": "c4677e2f4fa7c45d6423a2c0f58d414f4b18b69d95157712eedc246dcfc937bd",
+    "validation-plan.csv": "8dc146e4215d47fb5126b2a9c7316cf18c64c567e1a04d503e6f9a65ccb7889a"
+  },
+  "protocol_sha256": "bf3f0720f022c6e5682539b537f8d9766a842fdcfc4f7960d804296e015fff93",
+  "inference_sha256": "b594e05859947c4f2b9a7784f0dc1b95ee67016679997849e81674cd3abe9162",
+  "frozen_epoch": 1797581123.7750757
+}

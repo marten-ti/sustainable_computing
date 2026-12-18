@@ -1,0 +1,18 @@
+utc,message
+2026-12-18T09:00:01.485Z,write block started
+2026-12-18T09:00:04.439Z,write block completed
+2026-12-18T09:00:04.586Z,Creating checkpoint
+2026-12-18T09:00:06.611Z,WAL checkpoint complete
+2026-12-18T11:00:01.485Z,write block started
+2026-12-18T11:00:04.778Z,write block completed
+2026-12-18T11:00:04.990Z,Creating checkpoint
+2026-12-18T11:00:06.880Z,WAL checkpoint complete
+2026-12-18T11:00:14.354Z,compact blocks
+2026-12-18T13:00:01.485Z,write block started
+2026-12-18T13:00:04.848Z,write block completed
+2026-12-18T13:00:05.034Z,Creating checkpoint
+2026-12-18T13:00:07.391Z,WAL checkpoint complete
+2026-12-18T15:00:01.486Z,write block started
+2026-12-18T15:00:04.351Z,write block completed
+2026-12-18T15:00:04.523Z,Creating checkpoint
+2026-12-18T15:00:06.924Z,WAL checkpoint complete

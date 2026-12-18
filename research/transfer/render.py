@@ -6,7 +6,7 @@ import sys
 import typst
 
 repo=Path(__file__).resolve().parents[2]
-url='https://github.com/marten-ti/sustainable_computing/blob/codex/control-validity-2026-12-17/'
+url='https://github.com/marten-ti/sustainable_computing/blob/codex/daytime-replication-2026-12-18/'
 quote=lambda s:json.dumps(s,ensure_ascii=False)
 style=r"""
 #set page(paper:"a4",margin:(x:20mm,top:21mm,bottom:21mm),
@@ -91,4 +91,4 @@ def render(source):
 if __name__=='__main__':
     source=render((repo/'PAPER.md').read_text())
     target=Path(sys.argv[1]) if len(sys.argv)>1 else repo/'PAPER.pdf'
-    typst.compile(source.encode(),root=str(repo),output=str(target),timestamp=1797576000)
+    typst.compile(source.encode(),root=str(repo),output=str(target),timestamp=1797606400)

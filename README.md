@@ -1,14 +1,14 @@
 # How long is long enough? Energy benchmarking for CI/CD
 
-**18 December 2026 · [Read the paper](PAPER.md) · [PDF](PAPER.pdf) · [Decision audit](research/validity/AUDIT.md) · [Data](research/validity/study-2026-12-17/) · [Reproduce the analysis](research/validity/REPRODUCE.md)**
+**18 December 2026 · [Read the paper](PAPER.md) · [PDF](PAPER.pdf) · [Daytime report](research/replication/REPORT.md) · [Measurements](research/replication/study-2026-12-18/) · [Reproduce the analysis](research/replication/REPRODUCE.md)**
 
-**Neither 30 nor 45 seconds is validated for a blocking CI check.** The apparent three-shopper advantage at 45 s rests on four discordant cases. The original software change had an uncertain energy effect near the 5% threshold.
+**Neither 30 nor 45 seconds is validated for a blocking CI check.** At three shoppers the earlier standalone comparison produced 3/9 and 5/9 alerts on the same intervention. Only four matched cases disagreed. Establishing what that intervention actually costs is central to interpreting alert counts.
 
-A [new control study](research/validity/PROTOCOL.md) tested workload-specific changes in 288 fresh 60 s runs at fixed 1 Hz. At three shoppers the +4.05% and +6.11% controls passed the primary criteria, but the upper interval exceeded the allowed range when adjacent time blocks were combined. At one shopper the upper change reached +5.38%, short of the target. An exploratory review found that five runs overlapping database maintenance with compaction ranked highest in their respective comparison groups. All five remain in the analysis.
+At fixed 1 Hz the three-shopper controls targeting +4% and +6% gave +4.05% and +6.11% overnight. In 144 new daytime runs they gave +4.47% and +6.65%. The upper estimate exceeded the [predefined](research/replication/PROTOCOL.md) 6.50% ceiling. **We stopped before short-duration validation.** Calibration alone cost 537.7 kJ of CPU package energy. No new detection rate or break-even point can be inferred.
 
-The next priority is to replicate the three-shopper controls on independent days and test the monitoring hypothesis prospectively. Earlier study records remain available.
+In 24 separately scheduled runs on unchanged software, all four monitoring events showed higher energy per order than nearby comparisons after adjustment. The mean was +1.51% (descriptive 95% interval −0.35% to +3.41%). None of the twelve pairs triggered a 5% alert. The next priority is to separate workload history from variation across days.
 
-[Standalone workload study](research/transfer/study-2026-12-16/) · [Earlier 1 Hz study](research/duration/study-2026-12-15/REPORT.md) · [Initial adaptive campaign](research/adaptive/campaign-2026-12-14/REPORT.md) · [Original poster](docs/POSTER.md)
+[Overnight control audit](research/validity/AUDIT.md) · [Standalone workload study](research/transfer/study-2026-12-16/) · [Earlier 1 Hz study](research/duration/study-2026-12-15/REPORT.md) · [Initial adaptive campaign](research/adaptive/campaign-2026-12-14/REPORT.md) · [Original poster](docs/POSTER.md)
 
 ## November 2026 pilot archive
 
